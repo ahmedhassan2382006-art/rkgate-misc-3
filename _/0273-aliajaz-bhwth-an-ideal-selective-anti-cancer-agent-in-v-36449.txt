@@ -111,7 +111,7 @@ Phosphate-buffered-saline (PBS) 1s a phosphate-buffered physiological saline
 solution that 1s calclum- and magnesium-free solution’ 
 
 
-Trypsin: ال‎ 
+Trypsin: ال 
 
 
 An Ideal Selective Anti-Cancer Agent In Vitro: [¬ Tissue Culture Study of Human Lung Cancer Cells 5 
@@ -161,7 +161,7 @@ atmosphere of 5% CO) at 37°C.
 
 Cells were grown 1n 25 cm polystyrene flasks and passage biweekly. Cells 
 suspended in PBS, centrifuged, re-suspended 1n culture medium MEM as de- 
-scribed previously ا‎ 
+scribed previously ا 
 
 
 Tissue Culture Experiments 
@@ -298,12 +298,12 @@ dia containing the examined substrate with different concentrations for 24 h
 (Fı1g. 3-5), also the cancer cells became very rare when grown in PM 701 for 
 
 
-E‏ اد“ 
-Has So‏ 
-٠ 2 e‏ 9 
+E اد“ 
+Has So 
+٠ 2 e 9 
 
 
-'§ e. کن‎ 
+'§ e. کن 
 
 ` iY 
 
@@ -329,7 +329,7 @@ stained with Coomassie blue:
 control cells that were incubated in MEM media (B). 
 
 
-Fic. 5. a cells A549 imaged after i for 24 h in و‎ PM 701: 
+Fic. 5. a cells A549 imaged after i for 24 h in و PM 701: 
 (A) (x 20), (B) (x 40) note that the cells degenerated after surrounded 
 by the new media (lines) and nuclei appreared to be damaged (arrows). 
 
@@ -345,8 +345,8 @@ age (B).
 10 F.A. Khorshid et al. 
 
 
-N‏ 1 -. کک کے - 2 a e‏ ا 
-Fıc. 7. Shows cancer cells incubated in PM 701 for 96 h: the upper first, second,‏ 
+N 1 -. کک کے - 2 a e ا 
+Fıc. 7. Shows cancer cells incubated in PM 701 for 96 h: the upper first, second, 
 
 
 and third dishes with subsequent conc. (~1, filtered and non-filtered sub- 
@@ -354,8 +354,8 @@ strates); the lower dishes for —4, —3, and —2 conc. of examined substrates
 
 
 ا اد 
-Fıc. 8. Cancer cells A549 1maged after incubation in (-3 PM 705) for 96 h,‏ 
-note the loss of cells from the field (x 40).‏ 
+Fıc. 8. Cancer cells A549 1maged after incubation in (-3 PM 705) for 96 h, 
+note the loss of cells from the field (x 40). 
 
 
 long period (120 h) as shown (Fig. 6). The long period of incubation of cells in 
@@ -378,8 +378,8 @@ An Ideal Selective Anti-Cancer Agent In Vitro: [- Tissue Culture Study of Human 
 
 
 ا ! ا 
-و E LY at‏ ۱ ھ 1 x OS‏ 
-Fıc. 9. Normal fibroblasts incubated in PM 701: (A) for 24 h; (B) for 96 h;‏ 
+و E LY at ۱ ھ 1 x OS 
+Fıc. 9. Normal fibroblasts incubated in PM 701: (A) for 24 h; (B) for 96 h; 
 
 
 notice the well spreading cells with obvious well developed cy- 
@@ -476,7 +476,7 @@ A549 with PM701
 
 
 "(4-) ھ4 
-Control‏ —4— 
+Control —4— 
 
 
 1 2 3 4 5 
@@ -733,7 +733,7 @@ An Ideal Selective Anti-Cancer Agent In Vitro: I[— Tissue Culture Study of Hum
 E 
 
 
-فاتن عبد الرحمن خورشيد'ء و صباح صالح مشرف'٠‏ و نجوى توفيق حفني ' 
+فاتن عبد الرحمن خورشيد'ء و صباح صالح مشرف'٠ و نجوى توفيق حفني ' 
 أ قسم الأحياء و أ قسم الجراحة » كلية الطب » 
 و "وحدة زراعة أنسجة الخلايا » مركز ا ملك فهد للبحوث الطبية 
 جا ا د ا 
@@ -745,9 +745,9 @@ E
 الأعضاء الجيوية. و في هذا البحث تم استخدام تقنية زراعة الخلايا 
 لدراسة تاثير المادة (701 2۸11) على نمو خلايا رئة الإإنسان السرطانية 
 (4549) ومقارنة تأثير هذه المادة على تصرفات الخلايا السرطانية وتأثيرها 
-على الخلايا الطبيعية المزروعة من جلد لإإنسان human skin fibr0-(‏ 
+على الخلايا الطبيعية المزروعة من جلد لإإنسان human skin fibr0-( 
 .). وقد أظهرت الادة المدروسة فعالية فى القضاء على الخلايا 
-Ee E‏ 
+Ee E 
 ويؤدي إلى تحللها وموتها. وفي نفس الوقت أظهرت هذه المادة تأثيرا 
 مغذيا على الخلايا الطبيعية المزروعة من جلد الإنسان مما يدل على الأثر 
 العلاجي لهذه المادة بمحاربتها للخلايا السرطانية فقط» ودلت النتائج على 

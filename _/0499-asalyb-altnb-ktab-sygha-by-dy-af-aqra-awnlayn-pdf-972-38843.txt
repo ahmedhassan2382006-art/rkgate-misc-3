@@ -7,7 +7,7 @@ Ng§fFrafo 2003 UG/APE of Y UGHFanIE
 اهداف ورل النمية 
 
 
-a A E a‏ تخليل جوانبها المختلفة إلى جمهور واسع من القرّاء 
+a A E a تخليل جوانبها المختلفة إلى جمهور واسع من القرّاء 
 بخرض توسیع دائرة معرفتهم وتوفير جسر بين نظربات التنمية وأدواتها المعقدة من ناحية » ومغزاها ومدلوطما العملي الفسبة 
 لصانعي القرار والمهتمين بهذه القضااء من ناحية أخرى. وني هذا الإطار تشكل ساسلة جسر التمية إسهاما من المعهد العربي 
 
@@ -216,7 +216,7 @@ Sl, 8
 
 
 MAPE = ( ١ (7*0 
-را‎ 
+را 
 MAD = ÜMAD COPü! | OAFIf O AQZ 2 
 SS 2 8 
 MSD = "= / ÛMsSD COP yedi Adz 3 
@@ -299,7 +299,7 @@ PELRIE
 .2594.93 = COPÜÛ! | OIE O AHdZ :BEo!f ef KE IGFG* 
 .5283 = COPü! +| OME! CÊ O Adz :O THE IiGfG* 
 .2191.15 = COPÜÛ! | OIE O HdZ :S Î lglg IGfG* 
-n ا‎ Is 
+n ا Is 
 NCEA .+ dH dK fe5OÖ5HD LHBOIKES yùûd#ù 
 +d f Î HFA aePrK jAj > @ KO Ûf 
 1 Fors IDF U HH 
@@ -335,7 +335,7 @@ Yt = (107 6MS.25270 + 4.6797770 .8810477*t)
 
 
 ا 
-S ABET [FL SEES PU‏ 
+S ABET [FL SEES PU 
 
 
 HEA RE NEHE 2 
@@ -364,14 +364,14 @@ t=m+1,m+2,..,n-m ÃAÛ0<mx<n ÃAtpDF JAS ANjh LB ®
 
 
 + و + 
-1= وہ ۰ 392 2 E‏ 
+1= وہ ۰ 392 2 E 
 
 
 :KfARj 5 ù! t+eofdK@ AQdZ .2 
 
 
 + و + و + وو + 
-J92 E)‏ ¥90 8 = (5) ,5 
+J92 E) ¥90 8 = (5) ,5 
 
 
 OoŞiDneRî Kidadš AOKI Hptteofdt KO AHdF!!G O5NI} LoüdEafgi nK 
@@ -417,7 +417,7 @@ nè
 س 
 
 
-يا ننا ط۳إ O | < | Ol‏ 
+يا ننا ط۳إ O | < | Ol 
 
 
 aR 
@@ -515,13 +515,13 @@ DPF OL HEULyH! ated cofd Ad2 RzK LAH BIOFIHN FER .Hl dz
 :OGG OZEAf ated] tofu AHd2 zKLHNZA 
 
 
-S ر 1ہ ۳ ,۹۷ کے 2ال‎ 2 
+S ر 1ہ ۳ ,۹۷ کے 2ال 2 
 °8 4 8 
 T=3,4,...,(0-2) 
 : Api arq!f atedfl| aofafa Ad é2 
 
 
-N E AS RL‏ ا 
+N E AS RL ا 
 
 
 || IL DE ü || RELUGE LEF IU LHNHGpYE 4T o +AAEK fea yk 
@@ -608,14 +608,14 @@ SPAKE DL_HHEB tollgpDDA ZAZA ofA + ZÎQ DEER : 4 Fn
 
 
 y, = a+ Bı :dezùùT f KHeap! | PONE GR +ù !fE 2ù fjK: 5 HUN 
-y, = 22.2+ 0.6529411 آ:‎ HA oj 
+y, = 22.2+ 0.6529411 آ: HA oj 
 
 
 KfeTal FPR GK JoHg GengLd :HAf O5! SAF KfeTaE HR f : 6 UN 
 . efa E IO EEODSU FERE A+ ZAF 
 
 
-y= ج‎ Ü17 laf LBYyAÛF yalî O5K GiuEioHAF :ID Z 
+y= ج Ü17 laf LBYyAÛF yalî O5K GiuEioHAF :ID Z 
 Y(17) = ( (22.2 + 0.652941(17) ) * 46.43) / 10 
 
 
@@ -756,7 +756,7 @@ vu
 
 
 # للاطلاع على الأعداد السابقة مكئكم الرجوع إلى العنوان الإلكاروني التالي : 
-http://www.arab-api.org/develop_1.htm‏ 
+http://www.arab-api.org/develop_1.htm 
 
 
 17 

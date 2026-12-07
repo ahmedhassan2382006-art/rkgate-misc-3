@@ -100,7 +100,7 @@ eosque salutet!
 قائمة برهآنه ِن اجل ان ف رسم الصورة الثانية قد تبين ان القاتم 
 الزوايا الذى حيط به خطا بد دج مع المربع الكائن من خط «ج 
 مساو للمربع الكائن يِن خط دد وظاهر ايضا ان المربع الكائن 
-من خط «ج مساو للمربع الكائن من خط ١ا‏ والقائم الزوايا الذى 
+من خط «ج مساو للمربع الكائن من خط ١ا والقائم الزوايا الذى 
 حيط به خطا بد دج مساو للمربع الكائن يِن خط اد فجموع 
 المربعين الكائنين من خطى اد اه مساو للمربع الكائن من خط 
 «د فبين بحسب ما بينا فى الشكل المتقدم ان زاوية «اد قائية ثخط 
@@ -111,14 +111,14 @@ eosque salutet!
 دج مساويًا للمربع الكائن من خط اد فان زاوية داه قاثمة برهانه 
 من اجل ان ف رسم الصورة الثالة قد تبين ان القاتم الزوايا الذى 
 حيط به خطا بد دج مع البربع الكانن من خط ءج مساو للمربع 
-الكائن من خط «د ومربع «ج مساو لمربع خط ١ا‏ لانهما متساويان 
+الكائن من خط «د ومربع «ج مساو لمربع خط ١ا لانهما متساويان 
 وفرضنا على ان القاتّم الزوايا الذى عيط به خطا بد دج مساو 
 للمربع الكائن من خط اد فالقائم الزوايا الذى حيط به خطا بد 
 دج مع المربع الكائن من خط دج مساو لجبوع المربعين 
-الکائنین من خطى ١‏ اد لكنا قد بينا ان القاثم الزوايا الذى 
+الکائنین من خطى ١ اد لكنا قد بينا ان القاثم الزوايا الذى 
 حيط به خطا بد دج مع المربع الكائن يِن خط ج مساو للمريع 
-الکائن من خط دد فوع المربعین الکائنین من خطى ١ا‏ اد 
-مساو للمربع الکاڻن من خط ١د‏ بحسب برعان مز ِن ١‏ تكون 
+الکائن من خط دد فوع المربعین الکائنین من خطى ١ا اد 
+مساو للمربع الکاڻن من خط ١د بحسب برعان مز ِن ١ تكون 
 
 
 145 س 
@@ -134,12 +134,12 @@ bus lineis BD, DG compre-
 hensum aequale est qua- 
 
 
-٠ lineae AD, summa ك‎ a 
+٠ lineae AD, summa ك a 
 
 uorum quadratorum dua- SW 8B 
 rum linearum 4D, AE 
 
-aequalis est quadrato lineae ا4‎ 
+aequalis est quadrato lineae ا4 
 
 ED. Quare ex eo, quod 
 
@@ -159,13 +159,13 @@ quia inter se aequales sunt, et supposuimus, rectangulum duabus
 lineis BD, DG comprehensum aequale esse quadrato lineae AD, 
 rectangulum duabus lineis BD, DG comprehensum cum quadrato 
 lineae EG aequale erit summae III 
-duorum quadratorum duarum ظط‎ 
+duorum quadratorum duarum ظط 
 
 
 linearum EA, AD. Sed iam >¢ C0 
 
 
-demonstrauimus , rectangulum ی‎ 
+demonstrauimus , rectangulum ی 
 duabus lineis BD, DG compre. 32 
 
 hensum cum quadrato lineae LG T7 
@@ -182,13 +182,13 @@ HED; itaque summa duorum
 لتقبيب الداثرة فان الحط الملاقى للداثرة ممماس للداثرة ونعيذ 
 الصورة الاولى من الصور الشلث المتقذمة فاقول اذا كانت نقطة د 
 خارجة من داثرة اد وخرج منها خطان احدصما كط دجب وھر 
-يقطع الداثرة والاخر كط اد ينتهى الى تقبيبها الى نقطة ١‏ وكان 
+يقطع الداثرة والاخر كط اد ينتهى الى تقبيبها الى نقطة ١ وكان 
 القاثم الزوايا الذى بيط به خطا بد دج مساويا للمربع الكاثن 
-من خط آد فان خط اد يماس داثرة آب على نقطة ١‏ برهانه انا 
+من خط آد فان خط اد يماس داثرة آب على نقطة ١ برهانه انا 
 نصل خط اد فين اجل ان خط بج قل انقسم بنصفين على نقطة 
 ة وزین فى طوله خط جل فان القاثم الزوايا الذى بيط به خطا 
 بد دج مع المربع الكائن ين خط 5ج مساو للمربع الكائن مِن 
-خط «د لكن مربع خط ءج مساو لمربع خط ١ا‏ والقاثم الزوايا الذى 
+خط «د لكن مربع خط ءج مساو لمربع خط ١ا والقاثم الزوايا الذى 
 حيط به خطا بد دج مساو للمربع الكائن من خط دا فالقائم الزوايا 
 الذى حيط بح خطا بد دج مع المربع الكائن من خط 3ج مساو 
 لجموع المربعين الكاتنين مں خطی دا ان وتد ڪنا بنا ان 
@@ -197,8 +197,8 @@ HED; itaque summa duorum
 «د اذن مساو لجموع البربعين الکائنين من خطى اه اد ڪل 
 مثلث يكون جموع المربعين الكائنين من الخطين اللذين بجيطان 
 باحد زواياه مساويا لمربع الخط الذى يوتر تلك الزاوية فان قلك 
-الزاوية قائمة وذلك بين ببرعان مز من ١‏ فزاوية ءاد اذن قاثمة 
-خط رج من Ea‏ داثرة على 4 2 ذلك 
+الزاوية قائمة وذلك بين ببرعان مز من ١ فزاوية ءاد اذن قاثمة 
+خط رج من Ea داثرة على 4 2 ذلك 
 
 
 143 س 
@@ -231,7 +231,7 @@ metri circulli ad angulos ) 1
 rectos ducuntur, circulum 
 contingunt; quod ex III, 15 
 manifestum est. Ergo linea 
-AD circulum AB in puncto , p ب : ا‎ 8 
+AD circulum AB in puncto , p ب : ا 8 
 4A contingit. Q. r. e. d. E 
 
 lam uero ad eam for- » 
@@ -255,7 +255,7 @@ rectus est.
 مساويا للمربع الكائن يِن خط دد لان زاوية «زد قائمة فالقاتم 
 الزوايا الذى عيط به خطا بد دج مع المربع الكائن ِن خط 
 «ج مساو للمربع الكائن من خط دد وعموع المربعين الكائنين 
-من خطى ١ا‏ اد ايضا مساو للمربع الكاثن من خط دد والمساوية 
+من خطى ١ا اد ايضا مساو للمربع الكاثن من خط دد والمساوية 
 لشى واحد فهى متسارية فجموع المربعين الكائنين من خطى ها 
 اد مساو للقاتم الزوايا الذى عيط بى خطا بد دج مع المربع 
 الکائن من خط 5ج ومن اجل ان خط «ج+ مساو لخط ها فان 
@@ -316,7 +316,7 @@ Quoniam pugctum D extra circulum 4D (scr. 4B] positum est,
 
 
 40[ — 
-مو من | لان زاوية دزد قاثمة فالقائم الزوايا الذى يط به خطا r.‏ 50 )' 
+مو من | لان زاوية دزد قاثمة فالقائم الزوايا الذى يط به خطا r. 50 )' 
 بد دج مع المربع الكائن من خط هج اذن مساو للمربع الكائن 
 من خط دد وین اجل ان خط اد یماس دائرة اب على نقطة | وقد 
 خر من نقطة | الى المرکز خط اہ على زوایا قائہة فبحسب برهان 
@@ -324,16 +324,16 @@ Quoniam pugctum D extra circulum 4D (scr. 4B] positum est,
 اد وقد كنا بيّنا ان القاثم الزوايا الذى يط به خطا بد دج مع 
 المربع الكائن من خط «+ مساو للمربع الكائن ِن خط د« فالقاتم 
 الزوايا الذى حيط به خطا بد دج مع المربع الكائن من خط 5ج 
-اذن مساو لجموع المربعين الكائنين من خطى ١ا‏ اد وين اجل 
-ان خط ١ا‏ مساو خط دج فان مربعیهما متساویان فاذ! اسقطناهما 
+اذن مساو لجموع المربعين الكائنين من خطى ١ا اد وين اجل 
+ان خط ١ا مساو خط دج فان مربعیهما متساویان فاذ! اسقطناهما 
 من الجهتين بقن القاثم الزوايا الذى جيط به خطا بد دج مساويا 
 لليربع الكائن من خط اد وذلك ما اردنا ان نبين .. وايضا فانا 
 ننزل ان داترة اب على الوضع الثالث ونقطة د خارجة عنها وقل 
 خرج منها الى الدائرة خط[ا] دجب دا اما خط دجب فان يقطعها 
-وينتهى الى اخمصها الى نقطة ب وامَّا خط دا فيماسها على نقطة ١‏ 
+وينتهى الى اخمصها الى نقطة ب وامَّا خط دا فيماسها على نقطة ١ 
 فاقول ان القاثم الزوايا الذى بيط به خطا بد دج مساو للمربع 
 الكائن من خط اد برهانه انا نستڪرج المركز وليكن نقطة 5 
-وأخرج خطوط ده هج ١ا‏ وخر من نقطة ء خط دز ونقسم خط بج 
+وأخرج خطوط ده هج ١ا وخر من نقطة ء خط دز ونقسم خط بج 
 علی زوایا قائہة فبین بجسب برھان ج من ج انه نقسی× بنصفین 
 غخط بج قل انقسم بنصفين على نقطة ز وقد زيل فى طول خط 
 
@@ -393,10 +393,10 @@ BD, DG comprehensum cum quadrato lineae GZ quadrato li-
 دج مساويًا للمربع الكائن من خط آد وذلك ما اردنا ان نبيّن .. 
 وايضا فانا ننزل داثرة اب على الوضع الثغانى وان علامة د مفروضة 
 خارجها وقد خرج منها خط دجب يقطع الداثرة وينتهى الى 
-اخمصها وخط اد يماسها على نقطة ١‏ فاقول ان القاثم الزوايا الذى 
+اخمصها وخط اد يماسها على نقطة ١ فاقول ان القاثم الزوايا الذى 
 حيط به خطا بد دج مساو للمربع الکاڻن من خط اد برهانه 
 انا نستخرج مركز( الدائرة كما بين ببرعان | يِن ج ولخرج 
-خطوط دہ ١ا‏ «ج ونخرج من نقطة » الى خط جب عمود دز كما بين 
+خطوط دہ ١ا «ج ونخرج من نقطة » الى خط جب عمود دز كما بين 
 اخراجه ببرهان یب من افظاھر بیا بین ببرهان ج من ج ان 
 بنصفین وقد رید ف طوله خط جد فبێّن ببرعان ومن ب ان 
 القائم الزوايا الذى يط بء خطا بد دج مع المربع الكائن يِن 
@@ -404,13 +404,13 @@ BD, DG comprehensum cum quadrato lineae GZ quadrato li-
 من خط زه مشت رکا کان القاتم الزوايا الذی يط بد خطا بد دج 
 مع البربعين الكائنين من خطى جز زه مساويا لليربعين الكائنين 
 ون خطی رة زد لكن جموع المربعين الکاثنین من خطى زه رج 
-مساو للمربع الكائن من خط ١ج‏ فالقائم الزوايا الذى جيط ب 
+مساو للمربع الكائن من خط ١ج فالقائم الزوايا الذى جيط ب 
 خطا بد دج مع المربع الكائن ين خط «ج مساو لجموع المربعين 
 الكائنين من خطى زه زد لكن يوع المربعين الكائنين يِن 
 خطی زه زد مساو للمربع الكائن يِن خط دد وذلك بین ببرعان 
 
 
-1) Uerba quae sunt من الجهتين‎ in margine addita. 
+1) Uerba quae sunt من الجهتين in margine addita. 
 3) In margine additum. 
 
 
@@ -468,9 +468,9 @@ ex I, 46 manifestaum est, quoniam angulus EZD rectus est;
 خطان احذھہا یقطعھا وجوز علی(' مرکزھا وینتهی الى عحيطها وعر 
 خط دجب والاخر يماسها على نقطة آ وعر خط دا فاقول ان القاتم 
 الزوايا الذى يط بد خطا بد دج مساو للمربع الکاتں من خط 
-اد برهانه انا ننزل ان مركز الداثرة علامة 5 ونخرج ١ا‏ ر ی 
+اد برهانه انا ننزل ان مركز الداثرة علامة 5 ونخرج ١ا ر ی 
 برعان یز من ھ ان زاوية داه قاثية وذلك لاں خط اد فرض مماسًا 
-للداثرة على نقطة ١‏ وقل خرج من نقطة ١‏ الى مركز الداترة خط اه 
+للداثرة على نقطة ١ وقل خرج من نقطة ١ الى مركز الداترة خط اه 
 البربعين الكاثنين من خطى اد اه مساو للمربع الكائن ين خط 
 طول خط جد فانه بحسب برعان [و] ِن [ب] يكون القاثم .الزوايا 
 الذى حيط به خطا بد دج مع المربع الكائن من خط جه مساويا 
@@ -478,11 +478,11 @@ ex I, 46 manifestaum est, quoniam angulus EZD rectus est;
 خط ده مساو لجموع المربعين الكائنين ين خطى دا أه 
 فالقاثم الزوايا الذى حيط به خطا بد دج مع المربع الكائن مِن 
 خط جه مساو لجموع المربعين الكاتنين مږں خطی اد اد لکن 
-البربع الكائن من خط اه مساو( للبربع الكائن ِن خط «ج فادا ‏ 
+البربع الكائن من خط اه مساو( للبربع الكائن ِن خط «ج فادا  
 
 
 1) In margine additum. 
-2) Librarius scripsit, deinde deleuit: لجو ع‎ 
+2) Librarius scripsit, deinde deleuit: لجو ع 
 
 
 135 ب 
@@ -608,7 +608,7 @@ relinquitur rectangulum duabus li-
 الکائنین من خطی ےز حد مساو للمربع الكاتن من خط زد 
 فالقائم | وایا الذى عيط بد خطا ب5 ان م المربع الکاتں من 
 خط دز مساو للمربع الکاتن من خط زد وقد کتا بینا ان القاتم 
-الزوايا الذى حيط به خطا جه ١ا‏ مع المربع الكاثن من خط 5ز 
+الزوايا الذى حيط به خطا جه ١ا مع المربع الكاثن من خط 5ز 
 من خط زه بقی القاتم الزوايا الذی جيظ بد خطا جه ها مساو 
 للقاثم الزوايا الذى يط به خطا به «د وذلك ما اردنا ان نبين 
 وايضا في الصورة السادسة تقاطع وترا اج بد على نقطة 5 وليس 
@@ -661,7 +661,7 @@ quadrato lineae EZ etiam quadrato
 lineae ZD aequale esse; itaque quadrato lineae ZE subtracto 
 
 
-1) ب‎ ¢2 in margine additum. 
+1) ب ¢2 in margine additum. 
 17* 
 
 
@@ -675,17 +675,17 @@ lineae ZD aequale esse; itaque quadrato lineae ZE subtracto
 ان بے مساو خط ےد وخط جط مساو خط اط فین اجل ان 
 خط اج قل انقسم بنصفين على نقطةۃ ط وبقسمیں عتلفین على 
 نقطة « فبعسب برهان « من ب( يكون القاتم الزوايا الذى خيط 
-به خطا جه ١ا‏ مع المربع الكاثن من خط طه مساويا للمربع 
+به خطا جه ١ا مع المربع الكاثن من خط طه مساويا للمربع 
 الكائن ين خط طا فاذا اخذنا المربع الكائن يِن خط زط 
 مشتركا كان القائم الزوايا الذى حيط به خطا جه ءا مع جموع 
 البربعين الكاتنين من خطى طه طز مساويا لجموع المربعين 
 الكائنين يِن خطى اط طز لكن يوع المربعين الكائنين يِن 
 خطى طه طز مساو للمربع الكائن ِن خط زه فالقاثم الزوايا الذى 
-حيط به خطا جه ١ا‏ مع البربع الكائن من خط زه مساو لجموع 
+حيط به خطا جه ١ا مع البربع الكائن من خط زه مساو لجموع 
 المربعين الكائنين من خطى زط طا لكن جرع المربعين 
 الكاتنين من خطی زط طا مساو للمربع الكائن من خط زد 
 المساوى خط زا لان زاوية اطز قائمة وذلك بين ببرعان مو مِن ا 
-فالقاتم الزوايا الذى حيط به خطا جه ١ا‏ مع المربع الكائن مِن 
+فالقاتم الزوايا الذى حيط به خطا جه ١ا مع المربع الكائن مِن 
 خط زه مساو للمربع الكائن من خط زد وايضاً فان خط بد قد 
 انقسم کہا بینا بنصفین على علامۃة ے وبقسیین عتلفین على 
 علامة ء فالقاتم الزوايا الذى حيط به خطا به «د مع المربع 
@@ -731,7 +731,7 @@ angulum duabus lineis GE, EA comprehensum cum summa duo-
 rum quadratorum duarum linearum OE, OZ aequale erit summae 
 
 
-1) Librarius uerba falso repetita لکن سب برعان‎ deleuit. 
+1) Librarius uerba falso repetita لکن سب برعان deleuit. 
 17 
 
 
@@ -812,9 +812,9 @@ duorum quadratorum duarum linearum ZH, HD aequalis est
 — 1296 
 
 
-٠‏ لليربع الكائن يِن خط زد وايضا فيسب برهان مو من ١‏ فان 
+٠ لليربع الكائن يِن خط زد وايضا فيسب برهان مو من ١ فان 
 جموع المربعین الکائنین من خطی ےز ےہ مساو للمربع الکائن من 
-خط زه(' فالقاتم الزوايا الذى حيط به خطا جه ١ا‏ مع المربع الكاثن 
+خط زه(' فالقاتم الزوايا الذى حيط به خطا جه ١ا مع المربع الكاثن 
 من خط زہ(' مساو للمربع الکائن ن خط زد .. وايضا فان خط 
 بد قد انقسم بنصفين على نقطة ر وبقسبين عتلفين على نقطة 
 هد فبڪسب برهان ه من ب فان القاثم الزوايا الذى حيط بد خطا 
@@ -822,7 +822,7 @@ duorum quadratorum duarum linearum ZH, HD aequalis est
 خط زد فالقائم الزوايا الذى يط ده خطا به «د مع المربع الكائن 
 من خط زه اذن مساو للقائم الزوايا الذى حيط به خطا جه ها مع 
 المربع الكائن من خط زه فاذا القينا المربع الكائن من خط زه 
-المشترك بقى القائم الزوايا الذى حيط به خطا جه ١ا‏ مساويا 
+المشترك بقى القائم الزوايا الذى حيط به خطا جه ١ا مساويا 
 للقائم الزوايا الذى بيط به خطا به دد وذلك ما اردنا اں نبیں .'. 
 رأيضا فى الصورة الرابعة تقاطع ورا آج بد على غير البركز لكن 
 قطع احد هما الاخر بنصفين فنغرل ان خط بد قاطع اج بنصفين 
@@ -868,9 +868,9 @@ puncto E in duas partes inaequales diuisa ex II, 5 rectangulum
 duabus lineis BE, ED comprehensum Iii 
 cum quadrato lineae ZE quadrato li- 
 neae ZD aequale est; rectangulum igi- 
-tur duabus lineis HE, ED Com preher: 0 SS 8ب‎ 
+tur duabus lineis HE, ED Com preher: 0 SS 8ب 
 sum cum quadrato lineae ZE rectangulo N 
-duabus lineis GE. EA comprehenso cum ر‎ 
+duabus lineis GE. EA comprehenso cum ر 
 quadrato lineae ZE aequale erit. Itaque 
 quadrato lineae ZE communi subtracto 
 
@@ -881,8 +881,8 @@ quadrato lineae ZE communi subtracto
 — 134 
 
 
-احسب برعان مو من ١‏ فان المربع الكائن ين خط از مساو لجموع 
-البربعين الكائنين من خطى زه ١ا‏ فالقاثم الزوايا الذى حيط ب 
+احسب برعان مو من ١ فان المربع الكائن ين خط از مساو لجموع 
+البربعين الكائنين من خطى زه ١ا فالقاثم الزوايا الذى حيط ب 
 خطا به د مع المربع الكائن يِن خط زه مساو لجموع البربعين 
 الكائنين من خطى زه ها فاذا اسقطنا المربع الكائن ِن خط زه 
 بقى القاثم الزوايا الذى حيط به خطا به «د مساويا للمربع 
@@ -898,11 +898,11 @@ quadrato lineae ZE communi subtracto
 على نقطة ه فببرعان ه من ب يكون القاتم الزوايا الذى حيط به 
 خطا جہ ہا مع البربع الکائن ہن خط ےہ مساویا للمربع الكاثن 
 من خط اے وناخن مربع خط زے مشترکًا فالقائم الزرایا الذی 
-حيط ب خطا جہ ١ا‏ مع البربعین الکائنین ن خطی ہے زے مسار 
+حيط ب خطا جہ ١ا مع البربعین الکائنین ن خطی ہے زے مسار 
 لجموع المربعین الکائنین من خطی زے ےا لکن بحسب برعان 
 مو ہن ا( فان جوع البربعین الکائنین ہن خطی زے ےا مساو 
 للمربم الكائن من خط زد المساوى لخط را فالقائثم الزوايا الذى 
-حیط بد خطا جہ ١ا‏ مع المربعین الکائنین ِن خطی ہے زے مسار 
+حیط بد خطا جہ ١ا مع المربعین الکائنین ِن خطی ہے زے مسار 
 
 
 — 123 — 
@@ -954,13 +954,13 @@ duorum quadratorum duarum linearum ZE, EA aequale erit. Qua-
 ED comprehensum rectangulo duabus lineis 4 KL, WG comprehenso 
 aequale est. Q. n. e. d. 
 
-) In margine clarius scriptum. *) In cod.: الزاوبة‎ 
+) In margine clarius scriptum. *) In cod.: الزاوبة 
 
 
 16* 
 
 
-— [2g س‎ 
+— [2g س 
 
 
 لهما جميعا على المركز واما ان يكون احدهما يمر بالمركز ويْقاطع 
@@ -974,8 +974,8 @@ aequale est. Q. n. e. d.
 عليها آبجد يتقاط فيها القطران على مركز « فاقول ان القاثم 
 الزوايا الذى يط به قسما اه «ج مساو للقاثم الزوايا الذى حيط 
 بچ قسما پ5 دد برهان من اجل ان نقطة 5 مرکز لداثرة ابجد 
-فالخطوط الاربعة متساوية ١ا‏ ,«ب «ج هد لانها خرجت من البركز 
-الى الحيط فالقاتم الزوايا الذى يط به قسما اه ٠ج‏ مساو للقاتم 
+فالخطوط الاربعة متساوية ١ا ,«ب «ج هد لانها خرجت من البركز 
+الى الحيط فالقاتم الزوايا الذى يط به قسما اه ٠ج مساو للقاتم 
 الزوايا الذى حيط به خطا به «د وذلك ما اردنا ان نبين .. 
 وایضا فان ف الصورة الثاني قاطعَ قطر بد وتر اج بنصفین على 
 نقطة » فظاهر ببرعان + من ج انهما يتقاطعان على زوايا قائهة 
@@ -996,14 +996,14 @@ manifestum est, angulum B@H
 
 angulo alterno, qui in seg- 
 
-mento BAG positus sit, aequa- 2ن۵‎ ıB 
+mento BAG positus sit, aequa- 2ن۵ ıB 
 lem esse. Sed angulum BG H 
 
-angulo DEZ aequalem con- , اخ‎ 
+angulo DEZ aequalem con- , اخ 
 
 struximus. Itaque angulus in # 
 
-segmento BAG positus an- ط٥ ج‎ € CC 
+segmento BAG positus an- ط٥ ج € CC 
 gulo DEZ aequalis est. Ergo iam a circulo A4BG@ segmentum 
 BAG abscidimus, quod angulum angulo DEZ aequalem capit. 
 Q. n. e. d. 
@@ -1051,7 +1051,7 @@ prehenso aequale esse.
 البین(' ببرعان لا ِن ج ان زاوية بجح مساوية للزاوية التى 
 تقع فى قطعة باج المبادلة لها لكنا( عبلنا زاوية بجح مساويةً 
 لزاوية دز فالزاوية التى فى قطعة باج مساوية لزاوية داز فقد 
-فصلنا من داترة اج ILE‏ باج تقل زاوی مساویة لزاوية ٥5ر‏ 
+فصلنا من داترة اج ILE باج تقل زاوی مساویة لزاوية ٥5ر 
 الشكل الرابع والقلتون من المقالة الثالثة 
 
 كل وترين يتقاطعان ف داثرة فان السطح القاتم الزوايا الذى 
@@ -1060,8 +1060,8 @@ prehenso aequale esse.
 قسمة الاخر .'. هذا التقاطع له ست جهات اما ان يكون التقاطم 
 
 
-1) Sic correctum; seriba mihi videtur prius scripsisse: خظين‎ 
-8) Sic in margine correctum. lyibrarius prius scripsit: لكنها‎ 
+1) Sic correctum; seriba mihi videtur prius scripsisse: خظين 
+8) Sic in margine correctum. lyibrarius prius scripsit: لكنها 
 
 
 3) Cfr. Al-Thusium. Ed. Rom. p. 87. 
@@ -1123,7 +1123,7 @@ et a puncto contactus linea @GB ducta est, circulum extra cen-
 ق وببعل قا تمر بنقطتی يِن خط اف ر الحط 
 
 
-الق ی و ن زا E OS‏ ج 
+الق ی و ن زا E OS ج 
 یکون خط اف مماسا لداثرة اب ِن خارج وین اجل ان خط اف 
 يماس داثرة اب وقد خرج من نقطة المماسة خط اب فقطع الداثرة 
 على غير المركز فان ببرعان لا من ج تكون الزارية التى ققع ق 
@@ -1144,7 +1144,7 @@ et a puncto contactus linea @GB ducta est, circulum extra cen-
 زاوية مساوية لزاوية معلومة فننزل ان الداثرة المعلومة داثرة ايج . 
 
 
-دز ان نہیں کیف ‏ ت من 7 
+دز ان نہیں کیف  ت من 7 
 
 
 1) Repetitum. 
@@ -1183,15 +1183,15 @@ punctum B lineae 4B angulum A4 BQ angulo BA4Q aequalem con-
 — 116 — 
 
 
-بالصورة الثانية فنعبل على نقطة ١‏ ِن خط اب الثاني زاوية مسارية 
+بالصورة الثانية فنعبل على نقطة ١ ِن خط اب الثاني زاوية مسارية 
 زاوية بال ونقيم على نقطة آ ِن خط ال خط آم عمودًا عليه فظاهر 
 ان زاوية لام قاتماة وزاوية ماب حادة ثم نعيل على نقطة ب يِن 
 خط اب زاویة ابم مساویة لزاویة ںام فين اجل ان مثلت امب 
 زاويتاه اللتان فوق القاعدة متساويتان فان بحسب برهان و من أ 
-يكون خط م٠‏ مساويا خط مب فاذن الدائرة الخطوطة على مركز 
+يكون خط م٠ مساويا خط مب فاذن الدائرة الخطوطة على مركز 
 م وببعل ما تجوز على نقطتی اب ولا يقطع من خط ال ولا الحط 
 الذی على استقامته شيا لانها متى قطعت منه شيا كان الخط 
-المستقيم القاثم على طرف قطر م٠‏ على زوايا قاثمة يقع داخل الداثرة 
+المستقيم القاثم على طرف قطر م٠ على زوايا قاثمة يقع داخل الداثرة 
 وقد بين بېرعان یه من ج ان یقع خارج الداثرة وان ماس 
 للداثرة خط ال اذن ماس للداثرة وين اجل ان خط ال يماس 
 داثرة اب وقد خرج من النقطة التى(' عليها المياسة خط اب 
@@ -1201,7 +1201,7 @@ punctum B lineae 4B angulum A4 BQ angulo BA4Q aequalem con-
 على خط اب ف الصورة الثانية قطعة اب الصغرى تقبل زاوية مساوية 
 لزاوية طك المنفرجة وذلك ما اردنا ان نبين .. وبقى ان نبين 
 كيف نعيل على خط اب الثالث قطعة داثرة تقبل زاوية مساوية 
-لزاوية نسعءع الحادة فنعيل على خط اب على نقطة ١‏ زاوي ب‌اف 
+لزاوية نسعءع الحادة فنعيل على خط اب على نقطة ١ زاوي ب‌اف 
 
 
 1) Repetitum. 
@@ -1261,7 +1261,7 @@ descriptus per duo puncta A4, B transit nec omnino a linea AL
 على خط بد و على الذى على استقامته . 
 
 
-الشكل الثانى والتلنون م المقالة الثالثة ‏ 
+الشكل الثانى والتلنون م المقالة الثالثة  
 
 
 رید ان نبین كيف نُقیم على خط مستقيم معلوم قطعَة من 
@@ -1277,8 +1277,8 @@ descriptus per duo puncta A4, B transit nec omnino a linea AL
 
 ونرسم على نقطة ز وببعل زا وزب داثرة اب فين اجل ان مركز داثرة 
 اب على خط اب فان خط آب قطر لِداثرة اب والقطر يقسم الداثرة 
-e ٠‏ ف e‏ المقالة ® فكل واحلة 
-TT N EE‏ قاتیة فنصف 
+e ٠ ف e المقالة ® فكل واحلة 
+TT N EE قاتیة فنصف 
 الداثرة الذى على خط اب يقبل إا وية] مل زاوية جده القاثمة ونتلو 
 
 
@@ -1293,13 +1293,13 @@ TT N EE‏ قاتیة فنصف
 
 aequalis constructus ut angulus 
 
-BGD cadit, manifestum est, 8ب‎ 
+BGD cadit, manifestum est, 8ب 
 centrum circuli esse in puncto 
 
 D, et segmentum ABG semicir- 
 
-culum esse. Sin angulus ad ٣چ‎ 
-punctum @ angulo DBG aequalis ا ان اھ‎ 
+culum esse. Sin angulus ad ٣چ 
+punctum @ angulo DBG aequalis ا ان اھ 
 constructus extra segmentum A4 BG 
 
 cadit ut angulus BGA, centrum 
@@ -1347,24 +1347,24 @@ clare exposuit, quod uult.
 دبج تقع خارے قطعة اب ج کزاوية ب‌جه فان مركز الداثرة يقع (' 
 حارج ته آب کن : 5 القطعة نصف 
 داخل قطعة اج کزاویة بجز فان مرکز الداترة بقع داخل قطعة 
-ابج على نقطة ز(* فيظهر لنا ان القطعة المفروضة اعظم من نصف ‏ 
+ابج على نقطة ز(* فيظهر لنا ان القطعة المفروضة اعظم من نصف  
 داثرة فاذن قد تبين كيف نتم القِطعَة( المفروضة اين رقع المركز 
 على اج او دإخله او خارجه وذلك ما اردنا ان نبين .. قال المفسر 
 قسم قوس اج بنصفین لیظهر ان وتر قوس اب مساو لوتر قوس بج 
 لان لو قسم خط اج بنصفين لكان يقتضى الشكل التاسع والعشرين 
 وعو ڪيف نقسم قوسا معلومة بنصفين وما ڪان يظهر له ان 
-وتر قوس اب مساو لوتر قوس بج الا e i i‏ اب ج 
+وتر قوس اب مساو لوتر قوس بج الا e i i اب ج 
 بنصفين فبالواجب جعل هذا الشكل بعل ذلك الشكل وانما اراد 
-ان يبين ان الزاوية التى عند ١‏ مساوية للزاوية التى عند ج اذا 
+ان يبين ان الزاوية التى عند ١ مساوية للزاوية التى عند ج اذا 
 
 
-1) In margine: الشيح ويتو م فی خط أ‎ Jlë Dixit uir doctissimus, 
+1) In margine: الشيح ويتو م فی خط أ Jlë Dixit uir doctissimus, 
 
 
 eum lineam 4k E 
 
 
-e : 3) In margine: »| اليج ويتوهم حم فی خط‎ Jlë Dixit uir doctissimus, 
+e : 3) In margine: »| اليج ويتوهم حم فی خط Jlë Dixit uir doctissimus, 
 
 
 eum lineam 4Z supposuisse. 
@@ -1444,7 +1444,7 @@ angulo DBG aequalem construimus. Si angulus angulo DBG
 ف قطعتى الداثرة المتبادلتين وذلك ما اردنا ان نبين فان كان 
 خط زب قطر الداثرة فين البين ان كل واحد من الزاويتين 
 اللتين عن جنبتي قاتمة ومساوية لكل واحدة من الزاويتين 
-اللتين تقعان فى نصف الداثره .٠.‏ شكل لايرن اذا كانت تطعة 
+اللتين تقعان فى نصف الداثره .٠. شكل لايرن اذا كانت تطعة 
 
 
 ين داثرة معلومة نريد ان نبين كيف نتم الداثرة التى القطغة:,... 
@@ -1466,7 +1466,7 @@ erecta est linea AD, et SRS
 angulus A4 DB rectus est, 2. 
 etiam angulus ADH rec- 2 
 tus est; quod ex I, 13 +® FH 
-manilestum est. Ergo ح اا‎ 
+manilestum est. Ergo ح اا 
 
 
 angulo, qui arcu con- ۵D 
@@ -1536,7 +1536,7 @@ Quoniam segmentum AZB semicirculus est, ex IIl, 30 al:
 برهان انا نعلم على قوس زب علامة اين وقعت منها(' فننزل انها 
 
 
-1) In textu فان‎ erasum. 
+1) In textu فان erasum. 
 
 
 — [0(7 
@@ -1614,7 +1614,7 @@ producimus. Quoniam angulus ADB reclus est, chorda BD
 من نصفِ داثرة فان الزاوية المستقيمة الخطين الواقعة ') على 
 
 
-') In textu فيها‎ erasum. 
+') In textu فيها erasum. 
 
 
 — 105 
@@ -1635,7 +1635,7 @@ AB arcui AGC aequalis erit.
 
 Ergo arcum BAG in puncto 
 A in duas partes aequales diui- : 
-dimus. Q. n. e. d. ن‎ D 8 
+dimus. Q. n. e. d. ن D 8 
 
 
 Al| 
@@ -1693,7 +1693,7 @@ EB, ED, inter se aequales erunt, et triangulus K4 D aequicru-
 داترة وزاویة ازد ف قطعة ازد وعی اصغر ہن نصف داثرة فاقول ان 
 زاوية أزد منفرجة وزاوية داب حاذة وزاوية ادب قاثمة برهانه افا 
 خرج قطر اب ونستخرج البركز وعر نقطة ط وتَصِل فن اجل 
-ان نقطة د مركز للداثرة وقد خرج منها ال الحيط خطوط ١ا‏ دب 
+ان نقطة د مركز للداثرة وقد خرج منها ال الحيط خطوط ١ا دب 
 ەد فھی اذں متساویة فیثلث داد متساوی الساقین فببرهان ه من 
 
 
@@ -1745,7 +1745,7 @@ Demonstrare uolumus, quo modo datum arcum in duas par-
 tes aequales diuidamus. 
 
 
-') Sic a librario correctum pro: > من‎ ۹ (III, 26). Scr. I, 4. 
+') Sic a librario correctum pro: > من ۹ (III, 26). Scr. I, 4. 
 
 
 — 102g 
@@ -1791,7 +1791,7 @@ lem esse. Itaque arcus
 
 EZ arcui KEK aequalis 4 
 erit, maior minor. 
-Quod absurdum est J ك‎ F 
+Quod absurdum est J ك F 
 
 
 neque fieri potest. Itaque angulus B@O@ neque minor est angulo 
@@ -1846,9 +1846,9 @@ libus a circulis inter
 وفیهما وترا بج دز متساویان فاقول ان قوسی بج دز مقساویتان 
 برعانه انا نستخرج المرکزین ولیکونا نقطتی طے ونخرج منھما 
 خطوط طب ط ج ح° حز فمن اجل ان داترتی باج ددز متساویتان 
-نان خطی بط ط+ج مساویان لخطی sے‏ ےز وخط ب + فرض مساویا 
-حط دز فبڪسب برعان ے من ١‏ تكون زاوية بطج مساوية لزاوية 
-جز نین اجل ان داثرتی ابج ددز متساویتان وعلی مرکزی هما u.‏ 45 
+نان خطی بط ط+ج مساویان لخطی sے ےز وخط ب + فرض مساویا 
+حط دز فبڪسب برعان ے من ١ تكون زاوية بطج مساوية لزاوية 
+جز نین اجل ان داثرتی ابج ددز متساویتان وعلی مرکزی هما u. 45 
 زاویتا بطج دےز المتساویتان فان بحسب برعان کہ ہن ۳ تکون 
 قوس بج مساویة لقوس دز راذا اسقط من الدوائر المتساوية قطع 
 متساوية فان القطع الباقية تكون متساوية فقوس باج ايضا مساو :: 
@@ -1857,18 +1857,18 @@ libus a circulis inter
 _ 99 
 
 
-BHG — EOZ, ex l, 4 basis BG basi EZ aequalis est. Et‏ ے 
-quoniam duo anguli BH@, EOZ ad duo centra positi sunt et‏ 
-duo anguli B4@, EDZ ad duos ambitus, ex III, 19 angulus‏ 
-BHG angulo BAG‏ 
-et angulus EOZ an-‏ 
-gulo EDZ duplo‏ 
-maior est; quare‏ 
+BHG — EOZ, ex l, 4 basis BG basi EZ aequalis est. Et ے 
+quoniam duo anguli BH@, EOZ ad duo centra positi sunt et 
+duo anguli B4@, EDZ ad duos ambitus, ex III, 19 angulus 
+BHG angulo BAG 
+et angulus EOZ an- 
+gulo EDZ duplo 
+maior est; quare 
 
 
 BAG — EDZ. 
 Uerum segmentum L/S 2N 
-BAG segmento 2( سر۹‎ N بپ‎ B 
+BAG segmento 2( سر۹ N بپ B 
 EDZ simile est, 
 quoniam utrumque duorum circulorum inter se aequalium sunt. 
 Et quoniam duae lineae BG, EZ inter se aequales sunt, et in 
@@ -1909,7 +1909,7 @@ angulo EHZ minor sit. Ad punctum AH lineae EH ex 1, 23 ani:
 —_ 98 
 
 
-من ١‏ تکون قاعدة بج مثل قاعدةۃ دز ویں اجل ان زاویتی 
+من ١ تکون قاعدة بج مثل قاعدةۃ دز ویں اجل ان زاویتی 
 تح ج طز على البركزين وزاویتی باج دز على الحيطين فنحسب 
 برعان یط من + تکون زاوية بے + ضعف زاوية باج وزاوية «طز 
 
@@ -1923,7 +1923,7 @@ angulo EHZ minor sit. Ad punctum AH lineae EH ex 1, 23 ani:
 متساوية وذلك ما اردنا ان نبین '.' 
 
 
-ے ‏ ا ل ل ل ل ا وھ لے ل س - 
+ے  ا ل ل ل ل ا وھ لے ل س - 
 
 
 اذا كانت ف دواثر متساوية زوايا على قسى متساوية فالزوايا 
@@ -1944,11 +1944,11 @@ neae EG, EB, EA inter se aequales sunt. Ergo ex puncto E
 radio EA circulum supplemus. Q. n. e. d. 
 
 
-I1I II 1‏ 
+I1I II 1 
 اول تانی ثالث 
-A4‏ أ4 أ4 
-B‏ بک | کے e Gd‏ 
-B8‏ بپ فك 
+A4 أ4 أ4 
+B بک | کے e Gd 
+B8 بپ فك 
 
 
 Hanc propositionem postposuit Hero eamque propositionem 
@@ -1985,12 +1985,12 @@ duae lineae BH, HG duabus lineis EO, OZ aequales sunt, et
 
 ےم ین ۱ فان زاویة بان اعظم من زاوية ابد فنعمل على نقطة ب 
 من خط اب زاوی مساویة لراوية بان ولتکن زاوية ابه وخرج 
-خط اد یلقی خط به على نقطة « وتخرج خط «ج فلان زاوية ‏ 
-مساوية لزاویة ب فان خط ١ا‏ مساو لخط دب وبمثل ما بينا نبين 
-ان خط ج مساو لخط د فالخظوط الثلثة متساوية «+(5) دب ١ا‏ فعلى 
-نقطة 5 وببعل ١ا‏ نتم الداثرة وذلك ما اردنا ان نبين .. هذا الشكل 
+خط اد یلقی خط به على نقطة « وتخرج خط «ج فلان زاوية  
+مساوية لزاویة ب فان خط ١ا مساو لخط دب وبمثل ما بينا نبين 
+ان خط ج مساو لخط د فالخظوط الثلثة متساوية «+(5) دب ١ا فعلى 
+نقطة 5 وببعل ١ا نتم الداثرة وذلك ما اردنا ان نبين .. هذا الشكل 
 اخرة ايرن وجعله الشكل الواح والثلثين لانه قصدَ للبرعان 
-علی× ف صورة وأاحدة i‏ 
+علی× ف صورة وأاحدة i 
 
 
 الشكل الخامس والعشرون من المقالة الثالثة 
@@ -1999,10 +1999,10 @@ duae lineae BH, HG duabus lineis EO, OZ aequales sunt, et
 الزوايا البتساوية التى ف الدواتر النتساوية فانها على قسى 
 متساوية على الحيطات كانت او على س مثالد ان اب+ 
 فاقول قوس تت مساوية ا دز 0 انا عى قوسی 
-n aE‏ ا ن 
+n aE ا ن 
 
 
-لان بد مشل ۵< وده In margine atramento rubro: a‏ )1 
+لان بد مشل ۵< وده In margine atramento rubro: a )1 
 فضلعا بد 8 مشل ضلعی حن 0ک وزاوية بده مشثل زاویة جد 
 
 
@@ -2060,7 +2060,7 @@ ut cum linea BE in puncto E cconurrat, et lineam EG ducimus.
 —_ 94 
 
 
-دا فظاعر بحسب برعان ٣‏ من ۳ ان مركز الداثرة على خط نا( 
+دا فظاعر بحسب برعان ٣ من ۳ ان مركز الداثرة على خط نا( 
 فلان خط دا ييز بالمركز فهو اطول الخطوط يها التى تخرج مِن 
 نقطة د ال حيط قطعة باج وذلك بین ببرهان ز من ج قط دا 
 زاوية ابد اعظم من زاویة باد فنعیل على( نقطة ب من خط اب 
@@ -2090,7 +2090,7 @@ sit. Uerum segmentum DHZ segmento DEZ maius est, quod. ei
 EH 
 
 
-2Z ر‎ ۵D 
+2Z ر ۵D 
 simile est. Quod absurdum est neque fieri potest. Itaque seg- 
 mentum 4BG@ segmento DEZ aequale est. Eodem modo de- 
 monstratio fit, si.arcus DHZ intra arcum DEZ cadit. 
@@ -2185,7 +2185,7 @@ mento DEZ simile sit. lam in Ill], 22 demonstratum est, fieri
 non posse, ut in eadem linea recta duo segmenta duorum circu- 
 
 
-قال النريزى فاں قال قائل اند قوم فی جهتی :4 ع2۲ ]١‏ (* 
+قال النريزى فاں قال قائل اند قوم فی جهتی :4 ع2۲ ]١ (* 
 ختلفتین فأن كانت قطعة ادب الاعظم فى الجهة الاخرى مِن 
 خط اب فانا متى اقمنا على خط أب فى جهة قطعة اجب قطعة 
 مساوية لقطعة أدب فضلت على قطعة اجب وصار وضعُها هذا 
@@ -2223,11 +2223,11 @@ reuertetur, quod geometra demonstrauit.*)
 ابج على قِطعَة ددز ولم تفضل ايضا احدهما على الأخرى لانهما 
 فلننزل انھا وقعت اولا خارجًا کقوس دےز فقطعة دےز تشب قِطعة 
 وأاحد مستقر قطعتان متشابهتان من داترتین احد مہا | عظم 
-من الاخرى e‏ أ se‏ دحز اعظم من فطع ددز وی ك رد e‏ بها هن| 
+من الاخرى e أ se دحز اعظم من فطع ددز وی ك رد e بها هن| 
 
 
-قال. س حد القطعتين البتشابهتين ان In margine est:‏ )1 
-5 ن 8 iS‏ 0 2 
+قال. س حد القطعتين البتشابهتين ان In margine est: )1 
+5 ن 8 iS 0 2 
 عى التى نسبتها الى دواثرها نسبة واحدة وليس المتشابهة 
 کالہتساوی منهما فرق كما ذكرفاه . 
 
@@ -2261,7 +2261,7 @@ Hero dixit1): Haec quoque propositio per propositionem
 praecedentem' demonstratur. 
 
 
-B‏ پا € ج 
+B پا € ج 
 
 
 Propositio XXII libri tertii. 
@@ -2275,7 +2275,7 @@ Nam si fieri potest, ut ita posita sint, supponamus, ea esse
 segmenta AFB, ADB, quorum segmentum ADB maius sit. Linea 
 AG ducta et in directum ad punctum OD producla duas lineas 
 B@, BD ducimus. lam quoniam segmentum 4GB segmento 
-ADB simile est. angulus AGB ن‎ D 
+ADB simile est. angulus AGB ن D 
 angulo ADB aequalis eril, quo - 
 niam arcus inter se similes an- 
 gulis inter se aequalibus oppositi 
@@ -2318,7 +2318,7 @@ A4)
 اعظم منها هذا خلف غير مُبكن فليس يقوم إذن على خط واحد 
 
 
-1)) In cod.: مساویتان‎ 
+1)) In cod.: مساویتان 
 
 
 _. 87 
@@ -2434,7 +2434,7 @@ lorum coniunctorum, quos nominauimus.
 Ergo demonstratum est, omnes angulos < @ 
 
 
-م B8‏ ا 
+م B8 ا 
 
 in eodem segmento positos inter se 0 
 
@@ -2515,7 +2515,7 @@ arcu BOG cadat, duplo maiorem.
 Demonstratio. Punctum E centrum circuli est; itaque 
 EB — EO; quare Z EBO = EOB. Angulus igitur HEO extrin- 
 secus positus duplo maior est angulo EOB. Rursus EO = EG 
-et ے‎ EOG = EGO; itaque angulus ZEO anugulo EOG duplo 
+et ے EOG = EGO; itaque angulus ZEO anugulo EOG duplo 
 maior erit. Summa igitur duorum angulorum HEO, ZEO angulo 
 BOG duplo maior erit. Sed ex I, l5 erit Z GEB — HEZ. "lam 
 si angulum GEB subtrahimus, et pro eo angulum HEZ ei aequa- 
@@ -2534,7 +2534,7 @@ gulo HEZ angulo GOB duplo maiores. Et manifestum est, sumpto
 والمقدمة التى يجب تقدييها والشكل الموضوع لها هر هذا الزاوية 
 التى على مركز كل داثرة هى ضعف الزاوية التى على حيطها اذا 
 كانت قاعدتهما جميعًا قوسًا واحدة والزوايا الباقية التى على المركز 
-٠‏ وى قتبة الاربع القوائم ضعف الزاوية التى على الحيط ف القوس 
+٠ وى قتبة الاربع القوائم ضعف الزاوية التى على الحيط ف القوس 
 التى ترتر الزاوية التى على المركز فلتكن الزاوية التى على المركز 
 زاوية جهب والتى على الحيط زاوية جاب وخرج خطى به جه على 
 استقامتھما الى حيط الداثرۃ الى نقطنی ےز وخرج خطی جط طب 
@@ -2551,7 +2551,7 @@ gulo HEZ angulo GOB duplo maiores. Et manifestum est, sumpto
 اسقطنا زاوية جب واخذنا بدلها زاویة ح5ز بقیت زاویتا 5< زەب 
 مع زاویة ەز ضِعف زاوية جطب وظاهر ان زاوية بطج+ حيث 
 فرضناها من قوس بطج فان زوایا جەح حاز زەب الشلت اذا 
-giz Significat angulos, qui super‏ المركبة على القوس la nagi":‏ )ا 
+giz Significat angulos, qui super المركبة على القوس la nagi": )ا 
 
 
 arcu construct! sunt. 
@@ -2575,7 +2575,7 @@ quam angulus GAB obtinet, linea 4D cum linea DB in direc-
 duplo maiorem esse. 
 
 Sin positio anguli ad ambitum AD 
-positi ea est, quam obtinet angulus ب‎ B 
+positi ea est, quam obtinet angulus ب B 
 GDB, linea GD lineam EB secante, 
 lineam DEZ ducimus. Quoniam igi- N 
 tur ED — EB, erit Z EDB — EBD. e 
@@ -2603,7 +2603,7 @@ rem in omni positione ostendi, cauillationesque aduersariorum
 igitur »omnem«< significat. 
 
 
-3) Gher. Crem. (I. 1.): »possibile«. Aperte pro منکر‎ legit .ممکن‎ 
+3) Gher. Crem. (I. 1.): »possibile«. Aperte pro منکر legit .ممکن 
 11 
 
 
@@ -2618,10 +2618,10 @@ igitur »omnem«< significat.
 خرج خط دز فين اجل ان خط دد مساو خط دب فان زاویة «دب 
 مساوية لزاوية «بد فزاوية بدز الى هى خارج مثلث دبد ضعف 
 زاوية ەدب وايضا فان خط دد مساو خط 5ج فزاویة دج مساوية 
-۰ جد 2 9 ضعف e‏ «دج فاذا اسقطناعہا بقيیت 
-خزا EE‏ البقولة 0 
+۰ جد 2 9 ضعف e «دج فاذا اسقطناعہا بقيیت 
+خزا EE البقولة 0 
 برھانا عاما لان ان لم یبرن على ما سنبرهنه لم ییکنا ان نبرهن 
-٠‏ بعلَه س ۳ غ ما ۹ 04 فقط 
+٠ بعلَه س ۳ غ ما ۹ 04 فقط 
 کان ا 5 0 ی ا 2 
 
 
@@ -2632,7 +2632,7 @@ linea @D circulum 4B contingit et a puncto contactus linea
 recta ad centrum ducta est, scilicet linea BE, ex III, 17 linea 
 BE ad lineam @D perpendicu- 
 
-laris erit, et ے‎ EBG rectus. lam A 
+laris erit, et ے EBG rectus. lam A 
 
 autem supposuimus, angulum 4BG@ 
 rectum esse. Itaque angulus A4 BG@ 
@@ -2668,7 +2668,7 @@ duorum angulorum DAB, DBA angulo
 DAB duplo maior est, ex I, 32 angulus + @Q 
 BDE duobus angulis D4B, DBA aequalis 
 erit; quare angulus BDE duplo maior est N 
-angulo BAD. Et eadem ratione demonstra- ر‎ qd 
+angulo BAD. Et eadem ratione demonstra- ر qd 
 bitur, angulum GDE angulo G4D duplo 
 maiorem esse. Totus igitur angulus BD@ 
 
@@ -2684,7 +2684,7 @@ A|
 على خط اب لا ییکن غیره فان امکن فلننزل ان المركز نقطة « 
 ونصل دب فين اجل ان خط جد يماس داثرة اب وقد خرج من 
 النقطة التى عليها المماسة خط مستقيم الى المركز وهو خط به 
-فان خط ب« عمود على خط جد اوذلك بہرهان ١۷‏ من ۳( فزاویة 
+فان خط ب« عمود على خط جد اوذلك بہرهان ١۷ من ۳( فزاویة 
 دبج قائمة وقد كنا فرضنا زاوية أب ج قاثمة فزاوية ابج مساوية 
 تكون نقطة « مركزا لداثرة أب ولا غيرها من النقط التى ليست على 
 خط اب فمركز الداثرة اذن على خط اب وذلك ما اردنا ان نبین .. 
@@ -2731,7 +2731,7 @@ EZB rectus est, angulus EBZ recto minor erit, quoniam ex lI,
 niam ex I], 19 sub angulo maiore latus maius subtendit, latus 
 BE latere EZ maius erit. Sed punctum Z extra circulum est; 
 itaque EZ > EB, et linea EB mi- 
-nor linea EZ maiore maior. Quod ا4‎ 
+nor linea EZ maiore maior. Quod ا4 
 absurdum est. 
 
 Ergo fieri non potest, ut aut 
@@ -2758,7 +2758,7 @@ linea AB, neque aliter fieri posse. Nam, si fieri potest, suppO-
 namus, centrum esse punctum E. E, B coniungimus. Quoniam 
 
 
-1) Uerba quae sunt فان زاویة‎ repetita. *) Repetitum. 
+1) Uerba quae sunt فان زاویة repetita. *) Repetitum. 
 
 
 — 76 _ 
@@ -2776,7 +2776,7 @@ namus, centrum esse punctum E. E, B coniungimus. Quoniam
 زاویة (' «بز اصغر من قاثہة لان كل زاويتين من زوايا المثلث 
 اصغر من زاویتین قائمتین وذلك بین ببرعان یز من ۱ وین اجل 
 ان الزاوية العُظمى وترها الضلع الاطرَلُ بحسب ما بيّن ببرهان يط 
-من ١‏ يكون ضلع به اعظمأ من ضلع دز ونقطة ز خارج الداثرة 
+من ١ يكون ضلع به اعظمأ من ضلع دز ونقطة ز خارج الداثرة 
 خط دز اعظم من خط دب فيكون خط دب الاصغر اعظم من خط 
 دز الاعظم هذا خلف فليس يمكن اذن ان يكون خط دز عموذًا 
 على خط جد ولا غيره من الخطوط (* سوى الحط الذى يصل بين 
@@ -2830,7 +2830,7 @@ sint, eas duas lineas inter se aequales esse. Q. n. e. d.
 1) Repetitum. 
 
 
-*) In codice: بماسهانها‎ 
+*) In codice: بماسهانها 
 
 
 10* 
@@ -2841,23 +2841,23 @@ sint, eas duas lineas inter se aequales esse. Q. n. e. d.
 
 اخراجَة ببرهان ن | ولیکن خط زے فین البین حسب برعان 
 یھ من ج اں خط زح بقع خارج داتثرة بج وهو ار للداترة 
-ونصل ہیں نقطتی دے e‏ 
+ونصل ہیں نقطتی دے e 
 ونصِل نقطتی آ ط خط اط فلان خط دا مساو لخط دے لانھما 
 خرجا يِن المركز الى الحيط وخط دز مثل خط دط و اد 
 دط مساویان لخطی ےد دز ڪل ضلع مساو لنظیره رزاوية ادط 
-مشتركة لليثلثين فان جسب برعان د يِن ١‏ تكون قاعلة اط 
+مشتركة لليثلثين فان جسب برعان د يِن ١ تكون قاعلة اط 
 مساویۃ لقاعدة ےز ومثلٹ ادط مسار لمثلٹ دز وساثر الزوایا 
 مشل ساتر الزوايا زاوية(' اطد مساوية لزاوية حزد لکن زاوية حزد 
 قائہة فزاوية دطا اذن قاتية فقد خرج من نقطة ط التی عى طرف 
 قطر داثرة بج خط طا على زاوية قاثمة وقد تبین ببرهان يه من 
 + ان الط الحارج من طرف قطر الداثرة على زاوية قاثمة يماس 
-الدائرة نحط اط اذن مُباس للدائرة فقد خرج يِن نقطة ‏ 
+الدائرة نحط اط اذن مُباس للدائرة فقد خرج يِن نقطة  
 المفروضة الى داثرة بج المفروضة خط اط يماس الداثرة وذلك ما 
 اردنا ان نبين قال ايرن ان كانت النقطة المفروضة داخل الداثرة 
 لم یکن ان يخرج منها خط يماس الداثرة لان الط يقطع الداثرة 
 وان كانت على الخط الحيط اخرج الداثرة من النقطة 
 المفروضة ثم يقام على تلك النقطة و فیکوں ذلك العمود و 
-ا حط المماس . وان اردنا ان ي ج خطین من نقطة ١‏ 
+ا حط المماس . وان اردنا ان ي ج خطین من نقطة ١ 
 الى حيط داثرة بج ا فانا تخرج خط ز على الاستقامة 
 ) الى نقطة ڪ ونصل بين نقطتى دڪ خط دڪ يقطع الداترة على 
 نقطة ل ونصل خط ال فبيّن بحسب ما برعن الرياضى ان خط ال 
@@ -2908,14 +2908,14 @@ lus acutus est, angulo, cui magnitudo est.< Apud Gher. Crem. (p. 129,
 l. 28) est: ». .. non minuitur a recto angulo, qui est edz, cum an- 
 gulo, cui sit quantitas.« Credo, ordinem modo uerborum Arabi- 
 
-: مه اأ هت هه‎ 
-corum mutatum esse, et ita legendum esse: القاتية بزاوية لها‎ 
+: مه اأ هت هه 
+corum mutatum esse, et ita legendum esse: القاتية بزاوية لها 
 
 
 10 
 
 
-7٩9‏ س 
+7٩9 س 
 
 
 بسنت الزاوية الاخرى الداخلة وذلك ان زاوية ەدر لا( كانت قائہة 
@@ -2933,7 +2933,7 @@ corum mutatum esse, et ita legendum esse: القاتية بزاوية لها‎
 
 
 نریل ان نبين كيف لخر ين نقطة مفروضة خطا مستقيما 
-يماس داثرة مفروضة فننزل ان النقطة المغروضة نقطة ١‏ والداثرة 
+يماس داثرة مفروضة فننزل ان النقطة المغروضة نقطة ١ والداثرة 
 المفروضة داثرة بج فنسټخرج مركز الداثرة وليكن نقطة د ونصل 
 بین نقطتی د | خط دا يقطع الداثرة على نقطة ز ونجعل نقطة د 
 مرکزا وخط ببعل دا( داترة اد ونقیم على نقطة ز من خط ان 
@@ -2986,18 +2986,18 @@ uiduntur nisi lineis rectis, quae eos secant. Sed quum angulus
 KDZ secari non possit, non erit angulus acutus; nam omnes 
 anguli acuti diuiduntur. Sed eo nomine eum adpellauit, quod 
 res postulauit, propter reliquum angulum interiorem, scilicet quia 
-ے‎ EDZ rectus est, et inter lineam GD et DZ perpendicularem 
+ے EDZ rectus est, et inter lineam GD et DZ perpendicularem 
 arcus GA cadit et angulus KDZ abscinditur, cui magnitudo non 
 est; relinquitur igitur angulus interior, qui diametro GD et arcu 
 
 
-o‏ ,ت 
+o ,ت 
 
 
-العظمى يوترها الضلع الاعظم وذلك بحسب برهان يط يِن ١‏ يكون 
+العظمى يوترها الضلع الاعظم وذلك بحسب برهان يط يِن ١ يكون 
 خط اد اعظم من خط «ط لکن خط »د مساو لخط »ك لانهما 
 خرجا من المرکز الى الحيط خط دك اذن اعظم يِن خط «ط 
-ك E‏ ا 
+ك E ا 
 الخارجة اصغر ِن ڪل زاوية حادة وان زاویة «دك الل اخلة اعظم 
 مں کل زاریة حانة برعان ان لو کانت زاوية [ڪادز الجا رجة مشل 
 زاوي حادة 5 او اعظم من حانة لكان يقع بین قوس اڪد وبين 
@@ -3008,17 +3008,17 @@ o‏ ,ت
 رج من طرف قر على زاوية قاتمة فان مماس للداترة 
 ما ر ان نبین . قال النینى ل النریزی اراد اا ات زار 
 ك ا ان ( ڪان قسھة الزوایا انما نکر ا 
-O ys‏ 0 تکن براوية 
+O ys 0 تکن براوية 
 حاذة لان الزوايا الحاذة كلها تنقسم فسماها باسم اضطرد الامر الي 
 
 
-1) In textu: خطی‎ 
+1) In textu: خطی 
 
 
 3) Primum librarius scripsit: 4۵0 
 
 
-8) Primum librarius scripsit: الزوية‎ 
+8) Primum librarius scripsit: الزوية 
 
 
 —_- 6y 
@@ -3048,7 +3048,7 @@ posse.
 Nam, si fieri potest, ut intra circulum cadat, sit ut linea 
 DA. Linea EA ducta triangulus AED aequicrurius erit; nam 
 EA — ED, quia utraque a centro ad ambitum ducta est; quare 
-ex I, Š ے‎ EAD — EDA. Sed angulum LED 4 rectum supposui- 
+ex I, Š ے EAD — EDA. Sed angulum LED 4 rectum supposui- 
 mus; quare etiam angulus EAD rectus est. Itaque in triangulo 
 EAD duo anguli recti sunt. Quod fieri non potest, quoniam 
 iam in I, 17 demonstrauimus, in quouis triangulo summam duo- 
@@ -3078,7 +3078,7 @@ spectant (p. 71).
 طرف القطر خط على زاوية قائية وعو خط دز فاقول انه يقع خارج 
 الداثرة لا يكن غير ذلك فان امكن ان يقع ف داخل الداثرة 
 لان خط ها مثل خط دد لانهما خرجا من المركز الى الحيط 
-فببرعان دہ من أ تکون زاوية داد مساوية لزاوية os‏ لکن زاوڍة «دا 
+فببرعان دہ من أ تکون زاوية داد مساوية لزاوية os لکن زاوڍة «دا 
 فرضناها قاثمة فزاوية ءاد اذن قائمة فمثلث ءاد فی زاويتان 
 قاتمتان وذلك غير مبکن لان قد تبین ببرھان یز من | اں کل 
 زاویتین من زوایا کل مثلتث اذا جمعتا اصغر من قاثمتین فقل 
@@ -3092,7 +3092,7 @@ spectant (p. 71).
 1) In margine clarius scriptum. 
 
 
-خا القطر والقطر In codice:‏ )# 
+خا القطر والقطر In codice: )# 
 
 
 42. 
@@ -3134,7 +3134,7 @@ linea GD, quae diametrus est, linea EZ maior erit.
 
 Rursus quoniam duae lineae K&, KO duabus lineis KH, 
 KO aequales sunt, quia a centro ad ambitum ductae sunt, et 
-ے‎ KO > HKO, ex I, 24 basis 50 basi HO maior erit. Sed 
+ے KO > HKO, ex I, 24 basis 50 basi HO maior erit. Sed 
 50 — EZ; itaque linea EZ, quae centro propior est, maior. erit 
 linea OH, quae ab eo remotior est. lam autem demonstrauimus, 
 diametrum circuli @D linea EZ maiorem esse. Ergo manifestum 
@@ -3188,7 +3188,7 @@ esse. Lineam BD ducimus eamque in
 puncto A in duas partes aequales di- 
 uidimus. [Linea] 4K ad ambitum cir- 
 culi ad punctum H [scr. @| producta 
-dico, centrum circuli in linea AG esse. بپ‎ 8 ۵D 
+dico, centrum circuli in linea AG esse. بپ 8 ۵D 
 
 Demonstratio. Triangulus 4B D 
 aequicrurius est; quare ex I,  Z ABD 
@@ -3217,7 +3217,7 @@ tiore maior.
 
 
 *) Haec non intellego; sed eadem habet Gherardus p. 128, 2--3. 
-1) In figura codicis desunt litterae Û, :ن ,ع‎ Û bis scriptum. 
+1) In figura codicis desunt litterae Û, :ن ,ع Û bis scriptum. 
 
 
 9 
@@ -3259,7 +3259,7 @@ tiore maior.
 
 EA aequalis est. Rursus quoniam ex I, 321) Z EAG = EDB., 
 et duo latera ED, DZ duobus lateribus EA, 4Z aequalia sunt, 
-ex I, 4 erit ے‎ DEZ— AEZ. Erat autem EB = EG.) Et iam 
+ex I, 4 erit ے DEZ— AEZ. Erat autem EB = EG.) Et iam 
 demonstratum est, angulum B EO angulo GEO aequalem esse ; linea 
 igitur EO communi sumpta duo latera EC, E® duobus lateribus 
 BE, EO aequalia erunt. Et z [G]EO =: BGO |scr. BEO]; itaque 
@@ -3280,7 +3280,7 @@ posse, ut centrum aut in com-
 muni sectione duarum linearum 
 
 
-قلت انا ویمکن ان يبرن بوج× اخر احس In margine est:‏ ) 
+قلت انا ویمکن ان يبرن بوج× اخر احس In margine est: ) 
 من هذا وعو ان زاوية دجا مساوية لزاوية دبد وضلع اج قل 
 تبیں اند مشل ضلع دب وجعل زاوية دا مشترڪة فببرهان 
 ڪو من ۱ يکون ضلع »د مثل ضلع ءا تم جعل 5ز مشترڪا 
@@ -3308,9 +3308,9 @@ tum est, DZ aequalem esse 4Z. Itaque ex l1, 8  DEZ— AEZ.
 دج اب المتساویان وقد تبین ان راویة دجا مشل راویة دبا فان 
 زاوية دجب باسرها مساوية لزاوية آب < ماسرها فاذن بحسب برهان 
 ومن | یکون مثلث جب متساوی الساقین ساق ءج مثل ساق 
-هب وقد فرضنا 5ج مل آب فیکون ١د‏ الباقی مل ١آ‏ وايضاً من 
+هب وقد فرضنا 5ج مل آب فیکون ١د الباقی مل ١آ وايضاً من 
 اجل ان زاوية ءاج مساوية لزاوية «دب وذلك بحسب برهان لب مِن 
-| وضلعا ەد دز متل ضلعی ١ا‏ از فبحسب برھان د من | تکون 
+| وضلعا ەد دز متل ضلعی ١ا از فبحسب برھان د من | تکون 
 اوية دز مساوية لزاوية أدز خط دب اذن مساو لخط 5ج وزاوية 
 بط قل تبیں انها مساوية لزاوية [إجەط] وناخ خط 5ط مشترڪا 
 وضلعا جه «ط مساويان لضلعى به «ط وزاوية [ج]ەط مساوية 
@@ -3383,7 +3383,7 @@ suimus autem, esse DG — AB. Ergo quae relinquitur, LD lineae
 بخطی اج دب فالزوایا المتبادلة اذن متساوية فزاوية | مساوية لزاوية 
 
 ج وزأوية ن د مساویة لزاوية ب ب وقاعلة اآں مساوية لقاعدة دج فحسب 
-برهان ڪرو من ١‏ يكون ضلع اه مساويا لضلع «ج وضلع «ج مساويا 
+برهان ڪرو من ١ يكون ضلع اه مساويا لضلع «ج وضلع «ج مساويا 
 لضلع دد نخطا اج بد تقاطعا على انصافهما على نقطة ه فبين 
 ببرعان د من ج ان مرکز ر على خطی اج بد فالیرکز اذن 
 نقطة ه وذلك ما اردنا ان نبین .. وننزل ایضاآً ان خطی اب جد 
@@ -3638,16 +3638,16 @@ H© basi HK aequalis erit. Quae
 ف داثرة اب خطا جد دز وعما متساویان فاقول ان بعدهیا يِن 
 المركز متساو برهانه انا نستخرج مركز الداثرة ڪيا بين اخراجه 
 وخرج من نقطة ح ال خطی جد دز عمودی ےط ڪڪ ڪيا بين 
-اخراجهیا ببرهان يب مِن ١‏ فين اجل انه وقع ف داثرة اب خطا 
+اخراجهیا ببرهان يب مِن ١ فين اجل انه وقع ف داثرة اب خطا 
 جد کز وقد خرج من المرکز الیھما عمودا ےط ےک فبین ببرھان 
 طد وڪ مثل ڪز فين اجل ان ضلع ےج مثل ضلع ےه وضلع 
 دج مل ضلع زه وقاعلة ےد مساویة لقاعدة حز فانه بجسب برعان 
-ج من ١‏ تکون زاوية دج مساوية لزاوية 3 وین اجل ان خط 
+ج من ١ تکون زاوية دج مساوية لزاوية 3 وین اجل ان خط 
 جد مثل خط دز فان ايضا فهيا متساوية حط جط اذن مسار خط 
 اڪ وح + مشل ح5 وقد تبین ان زاوية طجح مساوية لزاوية وڪ 
 
 
-) In codice: šAنعأ|قل مساوية لزاوية‎ 
+) In codice: šAنعأ|قل مساوية لزاوية 
 
 
 0 ب 
@@ -3751,14 +3751,14 @@ gunt nisi in [uno] puncto. Q. n. .e. d.
 Hero dixit. Propositionem praeuiam praemittimus, qua in 
 propositione XII opus est. 
 
-Linea recta ambitum circuli in pluri- مط‎ 
+Linea recta ambitum circuli in pluri- مط 
 bus punctis quam duobus non secat. Nam 
 si fieri potest, linea recta AG circulum DAG 
 in pluribus punctis quam duobus secet, uelut 
 in punctis 4A, B, @. Centrum circuli ex III, 
 
 1 sumimus, sitque punctum E. Lineas E4, 
-EB, EG ducimus. Quoniam linea A4BG ® e ا4‎ 
+EB, EG ducimus. Quoniam linea A4BG ® e ا4 
 una linea recta est, et angulus EBA extra ۰ 
 
 
@@ -3783,22 +3783,22 @@ vB ۵D
 خط مستقيم لا يقطع حيط داثرة على اكثر من علامتين فان 
 امكن فليقطع خط اج المستقيم داثرة داج على اكثر ِن علامتين 
 اعنی على علامات | ب ج ونستخرج مركز الداثرة كما بين( 
-اساخراج بېرھان | من ج ولیکن ذقطة 5 ونصل خطوط ١ا‏ دب «ج 
+اساخراج بېرھان | من ج ولیکن ذقطة 5 ونصل خطوط ١ا دب «ج 
 فين اجل ان خط ابج خط واحد مستقیم وزاوية دبا خارج مثلث 
 دبج فان بحسب برهان یو من ۱ تکون زاوية( «با اعظم من 
 إاوية «جب لكن زاوبة با مساوية لزاوية «اب وذلك بين بحسب 
 
 
-مساو لضلع ءا فان بجسب [برهان] ه ِن ١‏ تكون زاوية «اب مساوية 
-e a o‏ 4 . 
+مساو لضلع ءا فان بجسب [برهان] ه ِن ١ تكون زاوية «اب مساوية 
+e a o 4 . 
 
 مستقيم لا يقطع حيط داترة على اكتر من علامتين وذلك ما اردنا 
 
 ان نبین 2 فان قال قاقل ان مرکز الداترة ییکن ان یکون على 
 
 
-9 ذل‎ erasum. 
-3) Pro uerbo fh“ eraso in margine est زاوية‎ 
+9 ذل erasum. 
+3) Pro uerbo fh“ eraso in margine est زاوية 
 
 
 ZOKH. Duas 
@@ -3851,7 +3851,7 @@ erunt. Itaque linea EG maior erit [linea] ZD; quare linea
 
 هما البركزان ليس يُيكن ان وز على موضع مِن المواصع الأ على 
 نقطة ج الموضع الذى علي تماس الداترتان و ذلك ما اردنا 
-e‏ 
+e 
 
 
 “©—ج کک 
@@ -3880,7 +3880,7 @@ e‏
 ا 
 
 
-Exemplificatio. Duo cir- Aا‎ 
+Exemplificatio. Duo cir- Aا 
 cull AB, AG in puncto A4 inter 
 se contingunt, et centrum circuli 
 AB punctum E est, circuli uero 
@@ -3889,7 +3889,7 @@ rectam, quae per duo puncta E,
 N transeat, in punctum A cadere. 
 Neque enim aliter fieri potest.*) 
 Sed si fieri potest, ut per centra 
-horum duorum transeat et in aliud بپ‎ 8B 
+horum duorum transeat et in aliud بپ 8B 
 punctum ac punctum contactus cadat, cadat ut linea EZHO. Dua- 
 bus lineis AK, AZ ductis ex JI, 20 duo latera AZ, ZE coniuncta 
 latere AE maiora erunt. Sed linea 4Z lineae ZH aequalis est, 
@@ -3931,16 +3931,16 @@ sed cum minore damno demonstrationis.
 از زه جموعین اعظم من ضلع اه لکن خط از مساو خط زح 
 لانهما خرجا ين المركز الى الحيط وخجعل خط دز مشتركا خط 
 
-دے اذن اعظم ین خط ٢ا‏ وخط ها مثل خط «ط لانها خرجا يِن 
-ا الل الحيط خط a‏ اذن اعظم ہن خط دط الاصغر اعظم 
-e ADE‏ 
+دے اذن اعظم ین خط ٢ا وخط ها مثل خط «ط لانها خرجا يِن 
+ا الل الحيط خط a اذن اعظم ہن خط دط الاصغر اعظم 
+e ADE 
 قال أن الرياضى فرض فف عدا الشكل ا 8 
 ين داخل فنبيْن نحن ذلك وان كانت المماسة من خارج فلنفرض 
 دائرتی اب جد تتماسان على نقطة ج وليكن مركز دائرة اب نقطة 
 ن ومركز داثرة جد نقطة 5 فاقول ان الخط المستقيم الذى جوز على 
 نقطتی دن يبر بنقطة ج برهانه انه لا یکن غيره فان امكن 
 ا 
-SEM‏ ے وخر خط ی جز est‏ 
+SEM ے وخر خط ی جز est 
 ام ہیں فاع رج کی خط چ مسار لط ج رس ساو 
 خط زج فجموع خطی زج جح مساو لجوع خطی ےک زط فاذن 
 جموع خطى ڪڪ زط اعظم ين خط زح الاصغر اعظم ين الاعظم 
@@ -3997,7 +3997,7 @@ eorum transit, in contactum eorum cadit.
 على نقطة ن فنقطة ن مرکز لداترتی اب جد وقد تبن ببرهان 5 
 
 
-فليس ي٨كن‏ ان تقاطع داثرة داثرة الا فى موضعين وذلك ما اردنا 
+فليس ي٨كن ان تقاطع داثرة داثرة الا فى موضعين وذلك ما اردنا 
 ان نبین .. 
 
 قال ايرن نبين هذا بالشكل التاسع فنقول ان امكن ان 
@@ -4018,7 +4018,7 @@ eorum transit, in contactum eorum cadit.
 حیث قتماسان مثاله ان داثرتی آب ج تتماشان على نقطة آ و مرکز 
 داثرة اب نقطة « ومركز داثرة آج نقطة ن فاقول ان الحط المستقيم 
 الذى يجوز على نقطتى( دن يقع على نقطة | لا ييكن غيره فان 
-bêi¦طš In textu:‏ )2 الحيطها In textu:‏ )1 
+bêi¦طš In textu: )2 الحيطها In textu: )1 
 
 
 3Yr. 
@@ -4084,7 +4084,7 @@ circulorum AB, GD in linea AB erit.
 لا یکن ان تقاطعَ داثرة داثرة أخری على اڪثر يِن موضعين 
 فان امکن فلتقاطع داثرة اب داثرة جد على اکثر من علامتين 
 اب جد یقطعان خطی دز زے على زوایا قاثہة بجسب ما بین ببرهان 
-یا من ١‏ فین اجل ان خط زے ف داثرتی اب جد وقل قسم 
+یا من ١ فین اجل ان خط زے ف داثرتی اب جد وقل قسم 
 بنصفين على علامة ل وأخرج عليه خط( آلب على زاوية قاثية 
 فڪسب ما بينا ف (° برعان ط من ج فان مرکز داثرتی اب جد 
 على خط اب .. وایضا فان خط 5ز وقع ف داثرتی اب جد وقل | 
@@ -4131,10 +4131,10 @@ circuli producimus, quae sint duae lineae 4@, KM. Quoniam
 eA 
 
 
-قال الشة لان 1 2 الذى حيط بک >خhطÎl In margine est:‏ )1 
+قال الشة لان 1 2 الذى حيط بک >خhطÎl In margine est: )1 
 
 
-ذا دة اذا آنا سم على ل5 خرج 8 a a‏ حيط بد خطا 
+ذا دة اذا آنا سم على ل5 خرج 8 a a حيط بد خطا 
 فسم على دز خرج دح اعظم ین دے والسطکان 
 
 
@@ -4152,7 +4152,7 @@ diuisorem secundo minorem esse. :
 السطح الذى حيط به خطا اه «د مع البربع الكائن يِن خط ده 
 مساو للسطح الذى يط بد خطا اد ده وكذلك السطحم الذى 
 خبط جذ خط حر رد مع اربع الان من خط در مار لطم 
-SSE GS CS a SS SE‏ 
+SSE GS CS a SS SE 
 اد دہ مسار للسطح الذی یط بد خطا ےد دز وقل بینا ان خط 
 اد اعظم من خط ےد لان اترب الى المرکز خط دہ اذن اصغر من 
 خط دز وذلك ما اردنا ان نبین .' 
@@ -4212,20 +4212,20 @@ duae lineae 4D, DZ comprehendunt, aequale erit. lam autem
 
 
 iS UGS as 
-| خارے ملت هڪط وراوية مڪط هة فان بحسب برعان يو من‎ 
-تکون زاوية دط اعظء من زاوية كط غراوية دوط اذن ممنقرجة‎ 
-وكذلك يتبين ان زاوية درط منفرجة متلا دط درط منفرجا‎ 
-الراوية وڪل زاوية منفرجة قان مربع الضلع الدى يوت ر الرأوية‎ 
-المنفرجة مساو ! ع المربعين الکاتنین من الضلعين العيطين‎ 
-بالزاوية المففرجة م تټصعف اليح الذى حيط بد احد الضلعين‎ 
-على استقامة العمود والجحط‎ E بالراوية المنغرجة‎ e 
-مساو لمربع خط دط وكذلك جموع‎ E a 
-مربعی خطی دز رط مع ضعف السطح الذی یط بء خطا دز زل‎ 
-مساو لمربع خط دط فجموع مربعى خطى دز زعا مع ضعف السطح‎ 
-ضعف السطح الذی يط ب خطا ده ڪڪ قبن اجل ان «ڪ مسار‎ 
-خطا ده «ك مساويا للسطح الذى حيط بء خطا ده ها وكذلك‎ 
-ضعف السطح الذى حيط به خطا دز زل مسار للسطح الذى جيط‎ 
-الكائن من خط ده مساو للسطح الذى حيط به خطا ےز زد مع‎ 
+| خارے ملت هڪط وراوية مڪط هة فان بحسب برعان يو من 
+تکون زاوية دط اعظء من زاوية كط غراوية دوط اذن ممنقرجة 
+وكذلك يتبين ان زاوية درط منفرجة متلا دط درط منفرجا 
+الراوية وڪل زاوية منفرجة قان مربع الضلع الدى يوت ر الرأوية 
+المنفرجة مساو ! ع المربعين الکاتنین من الضلعين العيطين 
+بالزاوية المففرجة م تټصعف اليح الذى حيط بد احد الضلعين 
+على استقامة العمود والجحط E بالراوية المنغرجة e 
+مساو لمربع خط دط وكذلك جموع E a 
+مربعی خطی دز رط مع ضعف السطح الذی یط بء خطا دز زل 
+مساو لمربع خط دط فجموع مربعى خطى دز زعا مع ضعف السطح 
+ضعف السطح الذی يط ب خطا ده ڪڪ قبن اجل ان «ڪ مسار 
+خطا ده «ك مساويا للسطح الذى حيط بء خطا ده ها وكذلك 
+ضعف السطح الذى حيط به خطا دز زل مسار للسطح الذى جيط 
+الكائن من خط ده مساو للسطح الذى حيط به خطا ےز زد مع 
 
 
 496 ت 
@@ -4277,7 +4277,7 @@ AD
 
 
 ان خط اد اقرب الى نقطة ز من خط دہ فان عمود زے اصغر من 
-2 عمود زط اجل ان مربع خط eC‏ ر 
+2 عمود زط اجل ان مربع خط eC ر 
 اید فو اترو 
 دح حز مسلاو] لجموع مربعی دط طز لکن مربع خط ح اصغر 
 ہن مربع خط طز فاذ! اسقطنامما بقی مربع خ[ط دے] اعظم من 
@@ -4285,7 +4285,7 @@ AD
 خط ز5 [لانهم)) خرجا من المركز الى الحيط لكن جموع مربعی 
 خطی زے اے مساو لمربع خط از وجموع مربعی خطی زط طہ مسار 
 [لمربع] خط زه فجمرع مربعی خطی زط طه اذا مساو لجمرع مربعی 
-اسقطناعہا بقی E‏ 
+اسقطناعہا بقی E 
 ا ا ای ای و ی 
 
 
@@ -4354,7 +4354,7 @@ parum discrepat.
 ممکن ان خر من نقطةۃ ج ال تقبیب سے حط اخر مساو حط 
 اجل ان مقلت جمف قل خرج من طرق ضلع من اضلاعه خطا 
 جع ع والفقى راا دال الت غق حعطة ع فين البين 
-بحسب برعان ڪا من ١‏ ان [خط] جف مع خط فم اعظم من خط 
+بحسب برعان ڪا من ١ ان [خط] جف مع خط فم اعظم من خط 
 جع مع خط عم لکن خط مف مساو خط مع لانهماخرجا من المركز 
 الى الحيط فاذا اسقطناعما بقى خط جف اعظم من خط جع وكنا 
 فرضناعما متساویین وعذا خلف غیر مہکن فقل تبین انه غیر 
@@ -4371,7 +4371,7 @@ parum discrepat.
 من د الل دائرة ابج خطين اخرين مستقيمين عن جنبتى القطر 
 وعما خطا دا ده وخط دا اقرب الى البرکز من خط ده فاقول ان 
 خط اد اعظم من خط ده برهان انا نستخرج مركز الدائرة كما بينا 
-اخراجَةُ ببرعان ١‏ من ١‏ وليكن نقطة ز وتخرج من نقطة زالى خطى 
+اخراجَةُ ببرعان ١ من ١ وليكن نقطة ز وتخرج من نقطة زالى خطى 
 اد ده عمودی زح زط کما تبین اخراجد ببرهان یب من ا نین اجل 
 
 
@@ -4421,8 +4421,8 @@ demonstralum est, fieri non posse, ut a puncto G ad ambitum
 ر3 
 
 
-وg‏ - 
-د ِن ١‏ تكون قاعدة جه مساوية لقاعدة جى وكذلك لو اردنا ان 
+وg - 
+د ِن ١ تكون قاعدة جه مساوية لقاعدة جى وكذلك لو اردنا ان 
 خرج خطین اخرین یکون الذی يتلو خط جب مساويا خط جز 
 والرابع مساويا خط جا لعبلنا على نقطة م ِن خط جم زاويتين 
 مشل زاویتی جمز جم ثم نصل بين نقطة ج وبين طرف الخط 
@@ -4497,7 +4497,7 @@ lineae angulum constructum comprehendentis.
 - 30 
 
 
-فبڪسب برهان كل يِن ١‏ تكون قاعلة جه اعظم يِن قاعدة جز 
+فبڪسب برهان كل يِن ١ تكون قاعلة جه اعظم يِن قاعدة جز 
 وكذلك يتبيّن ان خط جز اعظم ِن خط جا فقد تبيّن ان اعظم 
 الحطوط جد وان جه الاقرب الى جد اعظم من جز الابعل وان جز 
 اعظم من +! فاقول ايضا ان خط جط الذى هو ابعل من خط جد 
@@ -4516,7 +4516,7 @@ lineae angulum constructum comprehendentis.
 من نقطة + خطوط عن جنيتى خط جد تقطع الداثرة وتلقى 
 اخمصضها ڪل خطين خطين نظيرين منها متساويان برهانه انا 
 نعبل على نقطة م من خط جم زاوية مثل زاوية جمه ڪما بين 
-عبلها ببرعان ‏ يِن | ولتکن زاوية جوب فلان خط مب مساو 
+عبلها ببرعان  يِن | ولتکن زاوية جوب فلان خط مب مساو 
 خطی جم م5 وزاوية جمب عملت مساوية لزاوية جمه فبڪسب برعان 
 
 
@@ -4567,7 +4567,7 @@ Eodem modo demonstrabimus, lineam GZ linea GA maiorem
 بين النقطة وبين القطر وآما الحطوط الاخر نيا كان منها يقطع 
 الداثرة ويلقى اخمصها فان ما قرب منها من قطر الداثرة فهر 
 اعظم ميا بعل عنها وما كان منها لا يقطع الداثرة ولكن يلقى 
-A E E A‏ 
+A E E A 
 وقد ينرج من تلك النقطة عن جنبتى القطر الى الداثرة خطان 
 ين الى تالقى اخبكها وين التى تلقى حدبتها متساويان 
 مثالد انا نفرض داترة اب ونفرض (من) نقطة + خارجها ولخرج 
@@ -4579,7 +4579,7 @@ A E E A‏
 اعظم مما قرب من واقصر الخطوط كلها خط جے وقد تخرج [من] 
 + عن جنبتى خط جد الذى هو القطر خطوط تقطع الداثرة وتلقى 
 اخمصها یکون خطان منهم عن جنبتى القطر متساريين برعانه 
-انا خرج خطوط ۲٣‏ مز م» نخطوط ٣آ‏ مز مه م مقساوية لانها 
+انا خرج خطوط ۲٣ مز م» نخطوط ٣آ مز مه م مقساوية لانها 
 خرجت ين المركز الى الحيط وين اجل ان كل مثلثِ فان 
 ڪل ضلعين يِن اضلاعه اذا جمعا [ڪانا] كط واحلِ هر اعظم من 
 الضلع الثالث فبعسب برعان ك يِن | فان خط جم مع خط مه 
@@ -4644,7 +4644,7 @@ uexam partem eius perueniunt, inter se aequales sunt.
 اا کارت ےا اوی وتا ف وت ی ی ی 
 ان مربع دط اعظم ین مربع دے فاذا اسقطناعما بقی مربع اح 
 اعظم ین مربع زط خط اے اذا اعظم ِن خط زط وقد بینا ان 
-خط دے اعظم ین خط «ط نط ١ا‏ اذن اعظم ِن خط دز وذلك 
+خط دے اعظم ین خط «ط نط ١ا اذن اعظم ِن خط دز وذلك 
 ما اردنا ان نبین .. وقال ایرن ايضا فان كان الخط الذى يخرج 
 ِن علامة د عمودا على خط دز لا يقع على خط دز لكن على الحط 
 البتصل به على استقامةٍ ڪعمودِ د فين اجل ان خط دز مساو 
@@ -4653,14 +4653,14 @@ uexam partem eius perueniunt, inter se aequales sunt.
 دح حز مساویان لمربعی وط طا لکن مربع دے(' اعظم من مربع 
 حط فانا اسقطناعما بقى مربع اط اعظم من مربہ جر اط 
 اذن اعظم ِن خط زے فاذا اسقطنا من خط ےز خط ےہ وزدنا 
-على خط اط خط طه فين البين ان جبيع خط ١ا‏ اعظم يِن خط 
+على خط اط خط طه فين البين ان جبيع خط ١ا اعظم يِن خط 
 
 اذا فرضت نقطة خار ج داثرة واخر ج منها الى الداثرة خطوط 
 مستقيمة احذها يجوز على المركز والاخر كيف ما وقعت من حيط 
 الداثرة فان اعظمها هو الذى جوز على المركز واصغرها الذى يصل 
 
 
-1) In textu: مربعی‎ 
+1) In textu: مربعی 
 
 
 2) In margine recte scriptum. In textu: jg sed erasum. 
@@ -4714,7 +4714,7 @@ drato HD aequale est quadrato ZO© cum quadrato OD. Sed iam
 *) Def. 5. 
 
 
-E‏ ا 
+E ا 
 
 
 خلف غير ممکن وبیثل هلا البرهان .بتبين اند لا ییکں [ان 
@@ -4724,22 +4724,22 @@ E‏ ا
 البعيدة عن بان صير الخطين ف جهة واخدة من المركز فان فرص 
 لنا خطان مں جنبتی المركز احد مما اقرب اليد من الاخر فافا 
 نبین ان اقربهما اليد اعظم من ابعد هما عن بهذا العمل .. 
-نفرض ۳ ابج وقطرعا بج E‏ د ونفرض على بج نقطة 
-ه ورج م منھا ال الحيط ١ا‏ د ز س ls‏ اقرب ال البركز من از 
+نفرض ۳ ابج وقطرعا بج E د ونفرض على بج نقطة 
+ه ورج م منھا ال الحيط ١ا د ز س ls اقرب ال البركز من از 
 فاقول ان 5 اعظم من از برهانه انا خرج من 3 عمودی دح دط 
 وخطی دا دز فلان اد اقرب الى المركز من زه فبحسب مصادرة له 
 البقالة يكون عمود(* دط اعظم يِن عمود دى فبربع خط دط اعظم 
 من مربع خط دح فمن اجل ان س ن زاریتی دطه دےہ 
 قاتمة فببرعان مو من أ فان مربع دط مع مربع طه مساو لمربع د5 
 پک ت وت و ت ا و ت و 
-ا ا ر اور و ا و a‏ 
-اعظم من مربع دح فیبقی اذن مربع دح اعظم ٣ن‏ ر ەط قط 
-ڈے اذن اعظم ہن خط sط‏ . . وایضا فلان زاویتی اد زد ڪل 
+ا ا ر اور و ا و a 
+اعظم من مربع دح فیبقی اذن مربع دح اعظم ٣ن ر ەط قط 
+ڈے اذن اعظم ہن خط sط . . وایضا فلان زاویتی اد زد ڪل 
 واحذلة منهما قاتہة فببرعان مو من ۱ یکون مربع زط مع مربع طد 
 رچ دز وع ا ت فرج جه اوا لرن اون ا 
 
 
-1) Uerba quae sunt غير ڈڻ‎ falso repetita librarius ipse erasit. 
+1) Uerba quae sunt غير ڈڻ falso repetita librarius ipse erasit. 
 *) Falso repetitunmı, 
 
 
@@ -4794,8 +4794,8 @@ _ 99
 
 
 برهانه افا خرج من نقطة | الی] قوس دكج خطوطا مستقيمة مساوية 
-لخطوط ١ا‏ دى دز فنعبل على نقطة ط يِن خط ط ج راوية مثل زاوية 
-اطہ کما بینا عبلّه ببرعان ‏ من ۱ ولتکن زاوية بطه ونعبل علیها 
+لخطوط ١ا دى دز فنعبل على نقطة ط يِن خط ط ج راوية مثل زاوية 
+اطہ کما بینا عبلّه ببرعان  من ۱ ولتکن زاوية بطه ونعبل علیها 
 ایضا زاویة مغل زاویة ےطہ وننزل انها زاوبة كط وايضا زاوية مل 
 زاوية زطه ولتکن زاوية لطه وخر خطوط دب هڪ دل فين اجل 
 ان نقطة ط مركز الداترة فان خطوط طا طك طل تكون متساوية 
@@ -4811,7 +4811,7 @@ _ 99
 مساوية ا ّح دز غير خطوط دب هڪ دل فان امکن فلنخرج مشل 
 خط دم ونصل مط خط طم مساو خط طا لانهما اخرجا من المركز 
 الى الحيط فناخل خط «ط مشتركا نخطا مط طه مساويان لخطى 
-اط طد وقاعلة دم مساوية لقاعدة ١ا‏ فبحسب برعان ح من | تکون 
+اط طد وقاعلة دم مساوية لقاعدة ١ا فبحسب برعان ح من | تکون 
 زاوية مطه مساوية لزاوية اطة لكنا عبلنا زاوية بطة مساوية لزاوية 
 اطه فزاوية مطه اذن مساوية لزاوية بط العظمى مثل الصغرى هذا 
 
@@ -4831,11 +4831,11 @@ scilicet lineam EG, breuis-
 
 
 simam uero lineam ED, 2 
-ceterarum autem quae کد ب‎ 
+ceterarum autem quae کد ب 
 puncto © propior sit, remOo- eM E 3 
 
 tiore maiorem. Dico, lineam 2 TINS 
-EZ linea EH maiorem et F؛‎ NA 
+EZ linea EH maiorem et F؛ NA 
 
 
 lineam EH linea EA maio- 
@@ -4866,12 +4866,12 @@ lam dico, a puncto E ad utramque partem diametri, scilicel
 
 
 قطرعا جد ونفرض عليه نقطة لا قكرن على البركز ولتكن نقطة » 
-E CS E‏ خطوطا کم 
-شنا وکیف وقعت ولتکن خطوط ١ا‏ دح دز فاقول ان اطول هذه 
+E CS E خطوطا کم 
+شنا وکیف وقعت ولتکن خطوط ١ا دح دز فاقول ان اطول هذه 
 الخطوط كلها الخط الذى عليه البركز وعو خط ج واقصرها خط 
 «د والباقية فما قرب منها من نقطة ط فهو اعظم مها بع عنها .. 
-اا اعظم يِن خط ١ا‏ 
-e e i r‏ طے طا فین اجل ان 
+اا اعظم يِن خط ١ا 
+e e i r طے طا فین اجل ان 
 نقطة ط مركز فان خط طز مساو خط طح وناخذ خط «ط مشتر کا 
 طا دط طز مساویان لخطی دط طح وزاوية «طز اعظم من 
 زاوية «طے فبڪسب برعان کد من ۱ فان خط دز اعظم من خط 
@@ -4879,13 +4879,13 @@ e e i r‏ طے طا فین اجل ان
 «ج وخط 5ط مع خط طز اعظم مِن خط دز وذلك ببرعان ڪ مِن | 
 خط دج اذن اعظم من خط دز وقد تبین ان خط دز اعظم من 
 خط دے وبیشل ھذا البرعان والاستشھاں یتبین ان خط ہے اعظم 
-ہن خط ١ا‏ وایضا فان خطی اہ «ط اعظم من خط اط لکن خط 
+ہن خط ١ا وایضا فان خطی اہ «ط اعظم من خط اط لکن خط 
 أ مساو لخط دط فاذا خطا آه «ط اعظم من خط دط فاذا استقطنا 
 خط دط [اله|شترڪك بقى خط اه اعظم من خط دد فقد تبيّن ان اطول 
-هذه الخطوط كلها خط «ج الذى على [علي .١ء؟]‏ المركز [و]اصغرها 
+هذه الخطوط كلها خط «ج الذى على [علي .١ء؟] المركز [و]اصغرها 
 تمام القطر الذى هر خط دد والباقى فما قرب من المركز اعظم 
 میا بعل عنه اعنی [ان] قل تبین ان خط دز اعظم من خط دے 
-رخط ةح اعظم من خط اد .. a CE a gi‏ 
+رخط ةح اعظم من خط اد .. a CE a gi 
 جنبتى القطر الذى عو خط دج الى حيط الدائرة خطان متساويان 
 
 
@@ -4910,7 +4910,7 @@ ADG; inter se secant in duobus punctis A, G@. 0
 Dico, duos circulos AZG, ADG idem cen- 
 trum non habere. 
 Demonstratio. Si fieri potest, idem 9 2D 
-habeant centrum, quod punctum E esse ا4ے‎ 
+habeant centrum, quod punctum E esse ا4ے 
 
 
 supponimus. A puncto A ad punctum 4A li- 
@@ -4958,11 +4958,11 @@ _ 18
 اذا تقاطعت داترتان فانهما لیستا على مرکز واحد متاله ان 
 داثرتی ازج ادج تقاطعتا على نقطتی اج فاقول ان داترتی ازج ادج 
 لیستا علی مرکز واحد برعانه انه ان امکن فلیکن مرکزهما واحدا 
-وننزل اند نقطة 5 وخر ج من نقطة د الى نقطة ١‏ خط ها فين البين 
+وننزل اند نقطة 5 وخر ج من نقطة د الى نقطة ١ خط ها فين البين 
 انه قد انتهى الي حيط الداثرتين جییعا ونخرج خط دد الى حيط 
 داثرة آدج كيف اتفق اخراجه فمن اجل ان نقطة ه مركز داثرة ازج 
-یکون خط ١ا‏ مساويا خط 5ز وايضا فين اجل ان نقطة 5 مركز 
-لداثرة ادج یکون خط ١ا‏ مساویا حط دد وقد تبین ان خط دا 
+یکون خط ١ا مساويا خط 5ز وايضا فين اجل ان نقطة 5 مركز 
+لداثرة ادج یکون خط ١ا مساویا حط دد وقد تبین ان خط دا 
 مساو لخط دز والمساوية لشى واحد فهى متساوية خط «د اذن 
 مساو خط دز الاعظم مثل الاصغر هذا خلف غير ممكن وذلك ما 
 اردنا ان نبین 
@@ -4976,7 +4976,7 @@ _ 18
 رخطان فقط عن جنبتى القطر متساويان متاله ان دائرة أابجد 
 
 
-E‏ س 
+E س 
 
 
 ducimus. Quoniam linea recta @/I a puncto @, quod centrum 
@@ -5009,7 +5009,7 @@ ponamus, eos centrum ) habere. Li-
 neam AD ducimus. lam si linea DB 
 a punclo D ad: circulum AB utcum- 
 que ducitur, quoniam punctum D cen- 
-trum est circuli 4F, manifestum erit, با‎ Bp 
+trum est circuli 4F, manifestum erit, با Bp 
 lineam AD lineae DG aequalem esse. 
 Rursus quoniam punctum D centrum est circuli 4B, et ab eo ad 
 ambitum duae lineae 4D, DB ductae sunt, linea 4D lineae DG 
@@ -5041,7 +5041,7 @@ A
 ان داثرتی اب اج قل تماستا علی نقطۂ | فاقول انهما لا تکونان على 
 مرکز وأاحد. .. برەان ان امکن ان تکونا على مرکز واحد فلننرل انها 
 
-e‏ درج اد شرج من نقطة د خطا ای e‏ اڀ 
+e درج اد شرج من نقطة د خطا ای e اڀ 
 فين البین ان خط اد مساو لخط [د]ج وايضا فلان نقطة د مركز 
 لداثرة اب وقد خرج منها خطان الى الحيط وعما خطا أد [دب] 
 غخط اد اذن مساو لخط دج والمساوية لشىء واحد فهى متساوية 
@@ -5083,7 +5083,7 @@ ductae, in duas partes aequales inter se non secant.
 Exemplificatio. Duae lineae GD, EZ in puncto H in cir- 
 culo 4B inter se secant non per centrum ductae. Dico, eas in 
 duas partes aequales inter se non secare, nec hoc fieri posse. 
-Nam si fieri posset, ut, etsi ا4‎ 
+Nam si fieri posset, ut, etsi ا4 
 per centrum ductae non sint, altera 3D SE 
 alteram in duas partes aequales 
 secent, secent inter se in duas 
@@ -5096,7 +5096,7 @@ tum H.
 
 Centrum circuli ex III, 1 sumi- 
 mus, quod sit puncltum @, et inter 
-duo puncta ©, H lineam rectam OH ر‎ 
+duo puncta ©, H lineam rectam OH ر 
 
 
 ت ل س 
@@ -5108,12 +5108,12 @@ duo puncta ©, H lineam rectam OH ر‎
 قد قطع خط جد على نقطة د على زوايا قاثية فاقول أنه قد قطعه 
 بنصفين برهان اں مشثلٹ جزد متساوی الساقیں ساق زد مشل 
 ساق زج لانهما خرجا يِن المركز الى الحيط فجسب برعان ه 
-من ١‏ فان زاوية زجد مساوية لزاوية زدج وقد ڪنا بينا ان زاوية 
+من ١ فان زاوية زجد مساوية لزاوية زدج وقد ڪنا بينا ان زاوية 
 جز القائمة مغل زارية دهز فزاریتا زجه زهج مساویتان لزاویتی زد 
 زەد فڪسب برعان لب من ۱ تبقی راوية جزه مساوية لزاوية دزه 
 فاذا اخذ‌نا خط زه مشترڪا فاته یکون ضلعا جز زه مساویین 
 لضلعی دز زه وزارية جزم قد تبین انها مثل زاوبة دزه فبڪسب 
-برعان د من ١‏ تكون قاعلة جه مثل قاعلة ده فقل تبین ان خط 
+برعان د من ١ تكون قاعلة جه مثل قاعلة ده فقل تبین ان خط 
 آب قد قطع خط جد بنصفين وذلك ما اردنا ان نبین .' 
 
 
@@ -5175,9 +5175,9 @@ _ 19
 
 جهدز متساوی الساقین لان ساق جز مساو لساق زد لانهما 
 خرجا من المركز الى الحيط فزاوية زجه مل زاوية زده وحسب بر 
-من ١‏ فان زاوية زهج الخارجة من مثلث زرده اعظم من زاوية زده 
+من ١ فان زاوية زهج الخارجة من مثلث زرده اعظم من زاوية زده 
 الداخلة فزاوية زهج اذا اعظم من زاوية زجه لكن بحسب برعان 
-بط من ١‏ يكون قلع رج الموتر للزارية الفظبق اعطم ين فلن 
+بط من ١ يكون قلع رج الموتر للزارية الفظبق اعطم ين فلن 
 #ز الموتر للزاوية الصغرى لكن خط زج مساو حط زب خط زب اذا 
 
 
@@ -5196,14 +5196,14 @@ _ 19
 زج زد فلان خط جه مثل خط دد وناخذٰ «ز مشترکا فان خطی 
 جه دز مثل خطی ده دز [فقإاعدة جز مثل قاعدة در لانهما خرجا 
 ن المركز الي الحيط فحسب برعان ے من | تصير زاوية جدز 
-(مس|اوية لزاوية دز وحسب مصادرة ١‏ اذا قام خط مستقيم على 
+(مس|اوية لزاوية دز وحسب مصادرة ١ اذا قام خط مستقيم على 
 خط مستقيم فكانت الزاويتان الاإتان عإن جنبتى الحط القاتم 
 
 
 357. 
 
 
-e. کڪ‎ 
+e. کڪ 
 
 
 iam demonstratum est, angulum GEH rectum esse; itaque minor 
@@ -5241,7 +5241,7 @@ dat, ut linea ZED. Sumpto
 igitur ex prima propositione TOS 
 
 
-huius libri!) centro circuli > @ 2ن‎ 
+huius libri!) centro circuli > @ 2ن 
 supponimus esse punctum Z. SO 
 Punctis @, Z et punclis Z, D 
 
@@ -5362,7 +5362,7 @@ et uterque angulus rectus. Ergo angulus G EO rectus erit. Sed
 مشترکا یکون خطا جه «ط مثل خطی ده «ط ولان نقطة ط 
 رسمت على انها مركز الداترة جب ان یکون خط ط ج مثل خط طد 
 فببرھان ے من | فان زاوية جەط مساوية لزارية دەط راذا قام خط 
-paene prorsus euanuerunt‏ ان یکون عير نطخ Uerba quae sunt‏ )1 
+paene prorsus euanuerunt ان یکون عير نطخ Uerba quae sunt )1 
 
 
 et in imo margine recentiore manu repetuntur. 
@@ -5434,7 +5434,7 @@ atramento scripta, postea, nisi fallor, inserta sunt,
 والقطعتان الباقيتان تسمّى كل واحدة منهما هلالية .. فتمت 
 المصادرة 
 
-(١اذا‏ جاز خط مستقيم على داثرة يماسها من خارجها ولا 
+(١اذا جاز خط مستقيم على داثرة يماسها من خارجها ولا 
 يقطع منها شياء فانه يقال له المماس للداثرة.. واذا كانت الذواثر 
 تماش بعضها بعضا ولا تقطع واحدة منها الأخرى فان يقال له 
 المتماسة .. واذا كانت ف الدوائر خطوط فكانت الاعمدة القى 
@@ -5512,7 +5512,7 @@ funditur. Uerba, quae sunt: » Hero dixit<, ibi omissa sunt.
 حيط الداثرة .. وزاوية القطعة هى التى اذا علم على قوس القطعة 
 نقطة ما وأخرج منها الي نهايتى قاعدة القطعة خطان مستقيمان 
 احاطا بها واذا ڪان الخطان الحيطان بالزاوية بحيطان بقوس 
-فاں د تلك الداترة [الزاوية [scr.‏ تق الحر KE‏ على تلك القوس . 
+فاں د تلك الداترة [الزاوية [scr. تق الحر KE على تلك القوس . 
 قطاع ر الشكل الذى یط بح کک 
 يعنی بالقویں التی توتر الزاوية القطاء ائنان ب ما # 
 روسها على المراكز ومنها ما يكون روسها على الحيطات فامّا التى 
@@ -5564,8 +5564,8 @@ Maiore spatio a centro ea distat, ad quam perpendicularis ducta
 maior est.) 
 
 
-1 . ة‎ e َ . . 0 
-) In margine est: الخطوط یراد بها الاوتار ا غير‎ sd His lineis 
+1 . ة e َ . . 0 
+) In margine est: الخطوط یراد بها الاوتار ا غير sd His lineis 
 nihil aliud ac chordas significat. 
 1*7 
 
@@ -5598,7 +5598,7 @@ Digitized by Google
 
 
 ا 
-CODEX LEIDENSIS‏ 
+CODEX LEIDENSIS 
 .099,1 
 
 
@@ -5665,7 +5665,7 @@ Yj
 mo 
 7 
 @ 
-اہ‎ 
+اہ 
 
 
 HHUHHIUUHIHINUN 
@@ -5696,7 +5696,7 @@ OEDIPUS
 1 
 چ 
 ت 
-١‏ 
+١ 
 . 
 3 
 - 
@@ -5706,21 +5706,21 @@ OEDIPUS
 ` 
 2 
 2 
-z‏ 
-3z‏ 
-١‏ 
+z 
+3z 
+١ 
 2 
 ` 
 5 
 2 
 . 
-HH‏ 
+HH 
 - 
 ٍ 
 3 
 
 
-LE PU‏ ا 
+LE PU ا 
 
 
 aware ann— wueuanoeenauanvwvwa“se 
@@ -5739,35 +5739,35 @@ SIDIUGEOOPOIDOITECUABEMISEDTIUIIUDEDABSSDUODUOPEPDIDBIBLESEDBISSNsadseobasedsspi
 
 
 °9 
-ت‎ ms ap nD ۴ 
+ت ms ap nD ۴ 
 + 
 ٤ 
 4 ۳ 
 ۰ 
 . ۳ 
-م‎ 
+م 
 1 
-او‎ 
+او 
 . - 
 e 
 3 0: 
 » ۹ 
-پآ‎ 
+پآ 
 . ~e 
 0 
 1 - 
-ھے‎ 
+ھے 
 1 
-ك‎ 
+ك 
 - . 
 9 e f> «> 
-اة‎ 
+اة 
 1 
 1 
 . 4 
-ج‎ 
+ج 
 7 
-ك‎ 
+ك 
 N. 
 7 1 
 1 n 

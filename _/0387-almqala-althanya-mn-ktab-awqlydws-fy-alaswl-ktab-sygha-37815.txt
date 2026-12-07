@@ -59,16 +59,16 @@ aADHEEO://DO0OKS 0000 LE. COM
 
 
 | 
-> ەح‎ 
+> ەح 
 1 4 
 . 
-لے‎ ۵ 7 
-ea. ا‎ ١ 
+لے ۵ 7 
+ea. ا ١ 
 1 # : 
-ف ھ‎ 
-1 ت‎ 
-ت‎ 
-ف ا‎ 
+ف ھ 
+1 ت 
+ت 
+ف ا 
 K 
 3 
 2 
@@ -84,7 +84,7 @@ r /
 < ٤ 
 - 
 © 9 
-¬ د‎ . 
+¬ د . 
 3 
 5. 
 ‌ 
@@ -107,7 +107,7 @@ mg gag
 
 
 Ui ۳ / 
-د‎ 
+د 
 
 
 HYUN 
@@ -121,20 +121,20 @@ I]
 ۰ 
 . ا 
 0 7 
-a‏ 1 
+a 1 
 0 3 
 . آ ۹“ 
-١‏ 0 
-E‏ 1 
-i‏ 
-li,‏ 
+١ 0 
+E 1 
+i 
+li, 
 - 
 0 2 
-mM‏ 4 
-ر RAY‏ ` 
+mM 4 
+ر RAY ` 
 1 
-د ٣‏ 
-٤‏ 
+د ٣ 
+٤ 
 / 8 
 
 
@@ -162,7 +162,7 @@ ONUN: ACHE
 Q A 
 
 أ3 
-ESS‏ 
+ESS 
 ا ا 
 
 
@@ -236,8 +236,8 @@ iE Google
 جنبتی القطر فان جميع ذلك يسمى العَلمَ 
 
 
-1) Atramento rubro supra scriptum ; in textu: باحدی زوایاه‎ 
-?) Atr. rub. supra sc.: چاجی‎ 
+1) Atramento rubro supra scriptum ; in textu: باحدی زوایاه 
+?) Atr. rub. supra sc.: چاجی 
 
 
 Liber Sten Euclidis de elementis. 
@@ -274,19 +274,19 @@ S3S0908
 ڪل خطين مستقيبين يقسم احد هيا باقسام ڪم ڪانت 
 فان ( السطح الذى حيط به الخطان مساو جماعة السطوے التی 
 ا اا ا ا 
-E EEE‏ 
-لجياعة السطوع التى حيط بها خط ١‏ واقسام بن ده 5ج برهانه 
+E EEE 
+لجياعة السطوع التى حيط بها خط ١ واقسام بن ده 5ج برهانه 
 انا نقيم على نقطة ب عبود بز وليڪن مساويا خط ۱ ڪيا 
-بيتا عمل ببرعان الشكل المضاف الى يا ِن ١‏ وجيز على نقطة 
+بيتا عمل ببرعان الشكل المضاف الى يا ِن ١ وجيز على نقطة 
 خط زح موازیا خط ب+ ومساریا لہ کہا بین ببرعان لا ین | 
-وبمثل هذا البرعان نخر خطرط دط ١ک‏ جے موازیۃ خط بز 
-PO e Ee :‏ 
-فسطع جز حيط |[ بڃ] جطا ١‏ بج وعو مساو لجياعة السطوح 
+وبمثل هذا البرعان نخر خطرط دط ١ک جے موازیۃ خط بز 
+PO e Ee : 
+فسطع جز حيط |[ بڃ] جطا ١ بج وعو مساو لجياعة السطوح 
 الثلثة جڪ ەط دز ااا الاضلاع لکن سطع جڪ يط € 
 خطا جه ڪڪ وسطم «ط حيط به خطا ون دط وسطح دز حيط به 
 خطا دب بز وڪل واحد يِن خطوط جڪ »ڪڪ دط ب 
-e Rn‏ 
-خطا ١‏ بج فقد نبين ان السطح الذى حيط به خطا | بج 
+e Rn 
+خطا ١ بج فقد نبين ان السطح الذى حيط به خطا | بج 
 مساو لجماعة السطوح التی حيط بها خط ۱ وڪل واحد من 
 اقسام بد ده «ج وذلك ما اردنا ان نبين زيادة ومثال هذا 
 
@@ -325,18 +325,18 @@ neae A aequales sunt; itaque
 summa spatiorum G@K, EO, 
 
 DZ recta 4 et partibus BD, 7 
-DE, EG comprehenditur. Et C Kڪ 6ط‎ “( 
+DE, EG comprehenditur. Et C Kڪ 6ط “( 
 
 
-فاں تلبینں احدھہا ف الاخر مثل تلبین الذى لم In margine:‏ )1 
-Laterculus‏ يقسشم فی فى جمیع اقسام الحط المقسوم فسا قا 
+فاں تلبینں احدھہا ف الاخر مثل تلبین الذى لم In margine: )1 
+Laterculus يقسشم فی فى جمیع اقسام الحط المقسوم فسا قا 
 
 
 (u.I p.173 not.) alterius in alteram multiplicatae aequalis est laterculo 
 lineae non sectae in singulas partes lineae sectae multiplicatae. 
 
 
-( 1n c0d.: بک‎ 
+( 1n c0d.: بک 
 
 
 EE E 
@@ -454,7 +454,7 @@ Demonstratio. In linea 4B ex I, 45 quadratum con-
 struimus, quod sit quadratum BD, et a puncto G lineam lineis 4D, 
 BE parallelam ducimus, quae quo modo ducenda sit, in I, 31 
 demonstrauimus, sitque linea GZ; itaque duo spatia AZ, GE 
-parallelogramma sunt. Et spatium DG پا‎ 8 
+parallelogramma sunt. Et spatium DG پا 8 
 lineis DA, AQ, spatium ZB [lineis] ZG, 
 
 GB comprehenditur. Est autem GZ — 
@@ -467,7 +467,7 @@ linea A4@, @B comprehenditur, et summa
 
 duorum spatiorum D@, ZB aequalis est 
 
-quadrato DB in linea AB descripto. sp ر2‎ ۵D 
+quadrato DB in linea AB descripto. sp ر2 ۵D 
 Ergo iam demonstratum est, quadra- 
 
 tum rectae 4B aequale esse summae duorum Oi quae 
@@ -489,8 +489,8 @@ perfecta Al-Tusi addit: »Eodem modo res demonstratur, si partes
 plures quam duo sunt.< 
 
 
-3) In margine: فان تلبین اط ف جح اقسام× مشثل تلبین‎ 
-الخحط ق د سک‎ Laterculus lineae in omnes partes suas mulliplicatae 
+3) In margine: فان تلبین اط ف جح اقسام× مشثل تلبین 
+الخحط ق د سک Laterculus lineae in omnes partes suas mulliplicatae 
 aequalis est laterculo lineae in se multiplicatae. 
 
 
@@ -502,7 +502,7 @@ Q#*
 
 ڪانت علي نقطة ج فنريد ان نبيّن نبین ان مربع اب مساو للسطم 
 ال چت بخ ا پچ م انی اناس چب به خطا أب 
-اج ۔ ۔۔۔۔۔۔ ان یتو خط اب خطین متساویین احدعما E‏ 
+اج ۔ ۔۔۔۔۔۔ ان یتو خط اب خطین متساویین احدعما E 
 والآخر غير منقسم فين البين ان الخطين يكونان متساويين 
 نيكون السطح الذى حيط به عذان الحطان المتساويان مساويًا 
 لمربع احدهما نليڪن مساویا لمربع اب فيم[ا ڊاینا ببرهان ۱ من 
@@ -517,15 +517,15 @@ Q#*
 الشكل القالت ين المقالة التائية. 
 
 
-الذى حيط بح ا ڪل ot‏ الس reh‏ الذى 
-aT E a E E‏ 
+الذى حيط بح ا ڪل ot الس reh الذى 
+aT E a E E 
 قسم بقسمين على نقطة ج فاقول ان السطح الذى بيط به خط 
 اب وقسم بج مساو للسطح الذى حيط به قسما اج جب مع مربع 
 جب برهانه انا نعل على خط جب سڪڪًا مربعّا ڪا بين عيله 
 موازيا څط جز ڪما بين ببرعان لا ِن ۱ وليڪن خط اد ولخرج 
 
 
-e 8 کے‎ 
+e 8 کے 
 
 
 GB 7 fiat. Manifestum est, 4B, quae 10 sit, in se multiplicatam 
@@ -586,7 +586,7 @@ culo huius partis in se multiplicatae et alterius partis in alteram.
 الاول م حعذه المقالة فنفرض ان لنا خطين موضوعين وعبا خطا 
 اب بج احدهما غير مقسوم وعو بج والاخر مقسوم على نقطة ج 
 وعو اب فين البين انه يكرن السطح الذى حيط بء الحط غير 
-المنقسم وخط اب مساويا لڪموع السطوح التى حيط بها الخط u.‏ 26 
+المنقسم وخط اب مساويا لڪموع السطوح التى حيط بها الخط u. 26 
 
 
 د کک 
@@ -601,7 +601,7 @@ Demonstratio. In linea GB exI, 45 quadratum construimus,
 
 quod sit quadratum @GE. A puncto A4 ex I, 31 lineam lineae GZ 
 parallelam ducimus, scilicet lineam 4AD, et lineam EZ in direc- 
-tum producimus, quam in puncto O u 8 ا و‎ 
+tum producimus, quam in puncto O u 8 ا و 
 
 in lineam A4 D incidere supponimus. 
 Manifestum est, spatium AE par- 
@@ -609,7 +609,7 @@ allelogrammum esse, et duobus 3.
 parallelogrammis AZ, ZB aequale 
 
 est. Sed spatium AZ lineis AG, 
-GZ comprehenditur, et GZ — GB, 3 ر2‎ 0D 
+GZ comprehenditur, et GZ — GB, 3 ر2 0D 
 quoniam spatium ZB quadratum 
 
 constructum est; spatium AZ igitur lineis A4@, GB comprehenditur. 
@@ -632,7 +632,7 @@ et linea GB in se multiplicata 49, et summa horum numerorum
 70 est. Q. n. e. d. 
 
 
-1) Supra scriptum : زیادة‎ 
+1) Supra scriptum : زیادة 
 
 
 E 
@@ -642,7 +642,7 @@ E
 ولكن الخط غير المنقسم مساو حط جب (افالسطعم الذى حيط بح 
 الحط غير الينقسم وخط جب مساو لمربع خط جب ('فادًا السطح 
 الذى حيط به خطا اب بج مساو للسطح الذى بيط بد خط 
-(خطا )Sc.‏ اج جب مع مربع خط جب وذلك ما اردنا ان نبین .' 
+(خطا )Sc. اج جب مع مربع خط جب وذلك ما اردنا ان نبین .' 
 
 
 الشكل الرابع من المقالة الثانية 
@@ -682,7 +682,7 @@ quod comprehendunt lineae A4@, GB, et quadrato lineae @B
 aequale est. Q. n. e. d. 
 
 
-د BB‏ 
+د BB 
 ۱ @ ج ب 
 
 
@@ -707,7 +707,7 @@ et ex I. 31 lineam GH duabus lineis AD, BE parallelam, quae
 1-1) Haec uerba in codice repetita. 
 
 
-#) In margine est: فان تلبین الط فف مثله مشل تلبین ڪا(‎ 
+#) In margine est: فان تلبین الط فف مثله مشل تلبین ڪا( 
 Laterculus lineae in se multiplicatae aequalis est laterculo 
 
 
@@ -781,7 +781,7 @@ AG, GB comprehenditur. Duplum igitur spatium duabus lineis
 AG. GE comprehensum aequale est summae duorum spatiorune 7. 
 
 
-1) Supra scriptum : :يأانة‎ Additamentum. 
+1) Supra scriptum : :يأانة Additamentum. 
 
 
 *) Clarius Euclides p. 126, 13 sqq.: ZB + G—=2R (lL, 29), Zz B— R, 
@@ -799,7 +799,7 @@ ergo etiam ZG=— BR, et ex I, 34 etiam ZK et Z recti.
 لضرب اج الذى هو سبعة ف مثله وعو تسعة واربعون ولضرب جب 
 الذى هر ثلثة ف مثله وعو تسعة وإلضعف] الجتيع يِن ضرب اج 
 السبعة فى جب الثلثة وعو اثنان واربعون فهو مات وذلك ما اردنا 
-ان نبيّن ٠.‏ واا البرهان على هذا الشكل من غير صورة على 
+ان نبيّن ٠. واا البرهان على هذا الشكل من غير صورة على 
 مذعب ايرن على طريق الحلّ فنطلبُ هل يفل المربع الكائن مِن 
 خط اب الى جموع البربعين الكائنين يِن اج جب مع ضعف 
 السطح الذى يحيط به خطا اج جب فلان خط آب قد انقسم الى 
@@ -824,7 +824,7 @@ AZ, ZE, et totum quadratum
 
 AE aequale est duobus qua- 
 dratis partium 4G, G@B et TS 
-duplo spatio duabus partibus  ے,‎ Z| 6ط‎ 
+duplo spatio duabus partibus  ے, Z| 6ط 
 AG, GB comprehenso. Qua- 4 
 dratum autem 4E quadratum 
 est lineae 4B. Ergo iam de- 
@@ -887,14 +887,14 @@ GB, summa quadratorum linearum AG, GB addito duplo spatio
 وساوی باجیع× المربع الكاتن مں خط اب وذلك ما اردنا ان 
 
 
-الشكڪل الشكل الخامس من ١‏ المقالة' الثانية 
+الشكڪل الشكل الخامس من ١ المقالة' الثانية 
 
 
 كل خط مستقيم يقسم بقسبين متساويين ويقسم ايضًا بقسمين 
 ختلفين فان(' السطح الذى بيط به القسيان الختلفان مع 
 
 
-فان تلبین أاحد الختلفين ف الاخر وفضل نص In margine es:‏ 3 ` 
+فان تلبین أاحد الختلفين ف الاخر وفضل نص In margine es: 3 ` 
 
 الحط على الاقصر ف مثله عر مشل تلبین نصف اط ف مثله ع 
 
@@ -971,7 +971,7 @@ pyri I p. 58.
 لان ا( ولخرج ين نقطة خطًا موازیا مخطرط جل د پڪ 
 يلقى خط كلم وننزل انه لقية على نقطة م كما بينا اخراجه 
 استشھدنا فی ہن الاشکال اں سگکی دک لط مربعان قاثما 
-البتمم متل سطے ےز المتمم E SE a sk‏ فنسطع 
+البتمم متل سطے ےز المتمم E SE a sk فنسطع 
 لانهما على قاعدتين متساويتين وعما بل لم وبين خطين 
 متوازيين وصما ڪم اب وذلك بين ببرهان لو ِن ۱ فسطح جم 
 اذا مساو لسطح دز لان الاشياء المساوية لشى واحد تكون 
@@ -988,13 +988,13 @@ pyri I p. 58.
 partes inter se aequa- 
 les et in puncto D in 
 duas partes inaequales ۱ 
-,.  Kڪ‎ 
+,.  Kڪ 
 
 diuidatur. Dico, spati- 
 um duabus partibus4 D, 
 DB comprehensum una 
 cum quadrato GD ae- 
-quale esse quadrato Zz; مط‎ 8E 
+quale esse quadrato Zz; مط 8E 
 
 GB. 
 
@@ -1037,7 +1037,7 @@ Sed A1-Tusi MNS habet.
 برعان هذا الشكل بالتعليل فين اجل انا نطلب أن نعلم هل 
 السطح الذى حيط به قسما اد دب مع مربع خط جد مساو لمربع 
 خط جب فلناخنل خطین قل قسم احذهہا باقسام وهو خط اد 
-على نقطة ج والاخر لم يقسم وعو خط دب فبعسب برعان ١‏ مِن 
+على نقطة ج والاخر لم يقسم وعو خط دب فبعسب برعان ١ مِن 
 السلحين اللذين حيط بهبا خط بد وقسما اج جد نلان 
 بد وخطا جد دب مساو للسطح الذی یط به خطا اد دب فقد 
 اللذين حيط بهما جب بد و خطا جد دب مع مربع جد مساويا 
@@ -1082,7 +1082,7 @@ BD comprehenditur, aequalis est spalio duabus lineis AD,
 
 
 *) Cfr. Schol. I1I nr. 35. 
-1) Supra scriptum: زيادة‎ 
+1) Supra scriptum: زيادة 
 
 
 4# 
@@ -1103,7 +1103,7 @@ BD comprehenditur, aequalis est spalio duabus lineis AD,
 
 
 يِن ب فان السطح الذى بيط به خطا جب بد مع السطح 
-E e eT‏ 
+E e eT 
 
 
 28 r. 
@@ -1117,7 +1117,7 @@ E e eT‏
 ب[دو]بالاخر خطا جد دب مع مربع جد فلان خط آج مساو لخط 
 جب يكرن السطم الذى حيط به خطا آج دب مع [الس]طح الذى 
 حيط ب× خطا اد دب(' فالسطح الذى خیط بد خطا اد دب مع مربع 
-جد مساو للربع الكائن من خط [جآب وذلك ما اردنا ان نين٠‏ 
+جد مساو للربع الكائن من خط [جآب وذلك ما اردنا ان نين٠ 
 الشكل السادس من المقالة التانية 
 
 اذا قسم خط مستقیم بنصفین وزی فغ طول خط اخر مستقيم 
@@ -1137,7 +1137,7 @@ BG, GD comprehenduntur, aequalis est quadrato lineae GB.
 Ergo quadratum lineae GB aequale est spatio duabus partibus 
 AD, DB comprehenso una cum quadrato GD. Q. n. e. d. 
 Itaque ad II, 2 resolutum est. 
-0 ج‎ 
+0 ج 
 a ET E 
 
 Iam inde, in quod resolutio nobis desiit, comp o- 
@@ -1168,7 +1168,7 @@ lineis GB, BD comprehenso una cum spatio duabus lineis BG, GD
 comprehenso, 
 
 
-فان تلبین الخط الزيادة ک الزيادة ونصف الط In margine:‏ )2 
+فان تلبین الخط الزيادة ک الزيادة ونصف الط In margine: )2 
 ف مثله مثل تلبين نصف الط الاول مع الزيادة ف مثله ع 
 
 
@@ -1185,17 +1185,17 @@ datae cum adiecta in se multiplicalae.
 فيد خط بد رنريد ان نبين ان السطح الذى جيط به خطا اد 
 دب مع مربع اج [پج .5-۲] مساو لمربع خط دج برعان انا نعيل 
 على خط جد سطڪًا مربعا اٿم الزوايا ڪيا بين عله ببرهان مه 
-ن ١‏ وخر قطر ده وتم خطوطً الشكل على التاليف كما بيا 
-فغ الأاشكال المتقدمة فبعسب برهان ج ين |١‏ يكرن سطم حز 
+ن ١ وخر قطر ده وتم خطوطً الشكل على التاليف كما بيا 
+فغ الأاشكال المتقدمة فبعسب برهان ج ين |١ يكرن سطم حز 
 مساویا لشطح جے لانھما متبمان وحسب برعان لو ِن ۱ يڪون 
 سط جح مساویا لسطح اک لانھہا على قاعدتین متساویتین 
 رعا ڪڪ ڪم وبين خطين مترازبین وعما م اب فسطع حز 
 اذن مساو لسط آڪ رناخڏ سطع ڪد مشترڪا جميع سطع 
 م۵ مساو لعلم نسع لکن سطے مد حيط به خطا اد دب لان 
 دب مساو خط دل فالعلم اذن مسار للسطح الذى حيط به خطا 
-اد دب ومع مربع ح٥‏ وعو مربع خط ب < فالسطح الذى حيط ب 
+اد دب ومع مربع ح٥ وعو مربع خط ب < فالسطح الذى حيط ب 
 ا رخ ج ار احم وع وار ج کن ع 
-نسع و۴رع ےہ مساو لمربع ده د٣رجع‏ ده هو ڪاٿن يِن خط جد 
+نسع و۴رع ےہ مساو لمربع ده د٣رجع ده هو ڪاٿن يِن خط جد 
 فالسطح الذی حيط به خطا اد دب مع مربع جب مسار للمربع 
 الكائن من خط جد وذلك ما اردنا ان نبين .. وقد بين ايضا 
 ايرن برهان هذا الشكل على سبيل الخطوط اما على طريق 
@@ -1279,7 +1279,7 @@ Heron hance quoque proposilionem per lineas demonstrauit.
 1-1) Haec uerba in margine pro uerbis falso repetitis et a scriba recte 
 
 
-کک ر خط بج مشثل مربع جد erasis:‏ 
+کک ر خط بج مشثل مربع جد erasis: 
 
 
 28 u. 
@@ -1311,7 +1311,7 @@ aequale erit quadrato @D. Sed iam demonstrauimus, spatium
 lineis EB, BD comprehensum aequale esse spatio lineis 4D, DB 
 comprehenso. Ergo spatium, quod lineae 4D, DB comprehen- 
 dunt, cum quadrato GB aequale est quadrato GD. Q. n. e. d. 
-ت‎ 2 1 
+ت 2 1 
 
 
 B G A 
@@ -1321,7 +1321,7 @@ Propositio VII libri seeundi.
 Si linea recta in duas quaslibet partes diuiditur, quadratum *) 
 
 
-فان تلبین الحط ف مثلد وتلبين احد القفسمين In margine est:‏ )* 
+فان تلبین الحط ف مثلد وتلبين احد القفسمين In margine est: )* 
 ف مله جميعًا مثل تلبين الحط ف تلك القسم مرتين وتلبين 
 
 Laterculus lineae in se multiplicatae et laterculus alterius partis in 
@@ -1333,7 +1333,7 @@ partem bis multiplicatae et laterculo partis alterius in se multiplicatae
 simul sumptis. 
 
 
-| د د‎ s E | 
+| د د s E | 
 
 
 س 34 _— 
@@ -1537,8 +1537,8 @@ AB, BD comprehenso cum quadrato lineae AG.
 restiluere conati sumus. 
 
 
-1) [n margine est: فان تلبين جميع ذلك فى مثله مثل تلبین‎ 
-ف مثله‎ 
+1) [n margine est: فان تلبين جميع ذلك فى مثله مثل تلبین 
+ف مثله 
 Laterculus totius lineae in se multiplicatae aequalis est laterculo 
 
 
@@ -1555,7 +1555,7 @@ partis alterius in se multiplicatae.
 بن فع مربع قائم الزوايا متساوى الاضلاع ران سطح بن مربع 
 خط بد وان سطع فاع مربع خط جب وكذلك سطع مط 
 مربع وسطح صح مربع متساری الاضلاع ولان خط جب مثل خط 
-Sa SS A‏ 
+Sa SS A 
 ضلع ڪب فان مربع جڪ مساو لڪل واحد يِن مربعى بن فع 
 ركذلك يبين ان سطح كز مربع قاتم الزوايا مسار لكل واحد يِن 
 
@@ -1566,12 +1566,12 @@ Sa SS A‏
 ا ن ان رق کا ن ر یی ج 
 ات مساويا لسطح عه ولان مط مربع قاثم الزوايا متساوى الاضلاع 
 وعن جنبتی قطره سعڪا مق قط فبڪسب برعان ج من | فان 
-E I‏ 
+E I 
 متساویتین وبين خطين متوازيين فان بحسب لو مِن ۱ يڪون 
 السطان متساویین فسطوح (فس ڪوے 7) اف مق قط عه 
 
 
-3) In codice: ونطمنا‎ 
+3) In codice: ونطمنا 
 
 
 کے ا ت 
@@ -1588,7 +1588,7 @@ terum esse. Spatium autem BN quadratum est lineae BD et
 spatium FO quadratum li- 
 neae B@. Eodem modo JD vB>T 
 spatia M.©, TH quadrata 
-aequllatera sunt. , ۷ك‎ 
+aequllatera sunt. , ۷ك 
 
 lam quoniam linea GB ¢ 
 lineae BD aequalis est, qua- 
@@ -1686,8 +1686,8 @@ sum cum quadrato AG aequale est quadrato lineae 4D. Et re-
 
 
 1) Litera û (T) in figura deest. 
-3) Scriba uerbum primum جنا‎ >| scriptum recte emendauit et in 
-margine clarius scripsit: Î Aخ|‎ 
+3) Scriba uerbum primum جنا >| scriptum recte emendauit et in 
+margine clarius scripsit: Î Aخ| 
 
 
 6* 
@@ -1713,7 +1713,7 @@ margine clarius scripsit: Î Aخ|‎
 جموع المربعين الكاثنين ِن خطى اب بد لكن بحسب برعان 
 جموع المربعين الكائنين يِن خطى اب بد مساو للمربع الكائن 
 ن خط آد فاربعة اضعاف السطح الذی يط بء خطا اب بد مع 
-البربع الكاثن من خط اد [إج ]5١.‏ مساو للمربع الكائن يِن خط 
+البربع الكاثن من خط اد [إج ]5١. مساو للمربع الكائن يِن خط 
 
 
 ك .م 
@@ -1748,13 +1748,13 @@ cum quadrato lineae AD (Scr. 4G] aequale est quadrato
 lineae AD. Q. n. e. d. 
 
 
-.)lesاaegua dues partes‏ ہآ) بنصفین 
+.)lesاaegua dues partes ہآ) بنصفین 
 
 
 *) In textu aperte lacuna est. 
 
 
-1) In codice: مع المربع الكائن من خط اج‎ (cum quadrato lineae 
+1) In codice: مع المربع الكائن من خط اج (cum quadrato lineae 
 
 
 AG), sed rursus deleta. 
@@ -1770,7 +1770,7 @@ AG), sed rursus deleta.
 جموع المربعين الكاتنين من قسمى اد دب مساو لضعف المربع يِن 
 خط جب مع ضعف المربع الكاثن من خط جد برهان انا نقيم 
 على نقطة ج عبود جه مساويًا حط آج ڪيا بيتا اقامتةُ ببرهان 
-یب(یا )5٥1.‏ من ۱ ومساواته ببرعان ب من | [فاخخرج خط ی اه دب 
+یب(یا )5٥1. من ۱ ومساواته ببرعان ب من | [فاخخرج خط ی اه دب 
 ورج خط دز | موازيا حط جه ڪما بينا اخراجَُ ا 
 ورج خط زح یوازی خط [اب وآخرج خط از فلان عمود جه 
 اقمناه مثل خط اج فببرهان [×](° م من []( يڪون زاوية جآه مساوية 
@@ -1780,7 +1780,7 @@ AG), sed rursus deleta.
 
 
 وأحدة من زاویتی جاه جا نصف قائہة وايضا فلان عمود جد 
-زاویتی جب جنه جب نصف قاتہة ادب اذا قا[تمة] ولانا 0F‏ 
+زاویتی جب جنه جب نصف قاتہة ادب اذا قا[تمة] ولانا 0F 
 خط زح زے موازیا خط اب وقد وقع عليهما خط 5ح ےج فبڪسب برهان 
 [ٳڪط]( من [ا] 2 تكڪرن زاویة دز الخار[جة] مساوية لزاوية «جب 
 الداخلة فلان زاوية «جب قائية تڪون زاوية «ےز قائمة وڪنا 
@@ -1826,7 +1826,7 @@ rectus est. Et quoniam linea ZH lineae AB parallela ducta
 est, et linea EHG in eas incidit, ex [I, 29|% angulus exterior 
 
 
-فان تلبين ڪل واحد من [إقسماين In margine est:‏ )4 
+فان تلبين ڪل واحد من [إقسماين In margine est: )4 
 الختلفين فى مثله جميعًا مثل تلبين نصف الخط ف مثله 
 وفضل نصف الخط على القسم الاتصر فى مثلد جميعا ع 
 
@@ -1842,8 +1842,8 @@ se multiplicatae.
 
 
 بیْنا ان زاویة ەز نصف قاثیة فیعسب برهان كط ین | قبقی 
-ee E‏ 
-لب من |١‏ یکون ساق دے مثل ساق ےز وایضا فلان خط اب وقع 
+ee E 
+لب من |١ یکون ساق دے مثل ساق ےز وایضا فلان خط اب وقع 
 على خطى 5ج زد المتوازيين فحسب الاستشهاد المتقدم تكون 
 زاوية بدز الخارجة مساوية لزاوية ب جه الداخلة لكن راوية بجه' 
 قائمة فزاوية ب دز اذن قائمة وكنا بينا ان زاوية جبه نصف قائية 
@@ -1856,7 +1856,7 @@ ee E‏
 البربع الکائن ِن خط اج وایضا فانا قد بینا ان ضلع ےه مثل 
 ضلع ےز فجموع الہربعین الکائنین ین ضلعی ےہ ےز مسار 
 لضعف المربع الکائن من ضلع ےز فلان زاوی «ےز قائیة فبحسب 
-برعان مو من ١‏ يكرن جموع المربعين الكائنين يِن ضلعى 
+برعان مو من ١ يكرن جموع المربعين الكائنين يِن ضلعى 
 ےہ حز مغل المربع الكائن من خط دز فالمربع الكائن من خط دز 
 اذن ضعف المربع الکائن من خط زے ولان ضلع ےز مثل ضلع جد 
 وذلك بجسب برعاں(' [لد] من( [ا] لان سطح ےد متوازی الاضلاع 
@@ -1877,7 +1877,7 @@ AB in duas lineas EG, ZD inter se parallelas incidit, ex demon-
 stratione praecedenti angulus exterior BDZ angulo interiori BG E 
 aequalis erit. Sed Z B@E rectus 
 
-est; itaque etiam ے‎ BDZ rectus. 
+est; itaque etiam ے BDZ rectus. 
 
 lam autem demonstrauimus, an- 
 
@@ -1916,7 +1916,7 @@ duorum quadratorum duarum linearum AKL, EZ aequalis est sum-
 
 المربع .الكائن يِن خط اج فجيوع المربعين الكائنين مِن خطى 
 اد دز مساو لجموع ضعف البربعين الکائنین مس خطى اج جد 
-لكن بحسب مو من ١‏ يكون برع البربعين الكائنين يِن خطى 
+لكن بحسب مو من ١ يكون برع البربعين الكائنين يِن خطى 
 اه دز مل المربع الكائن من خط آز فلان زاوية أوز قائمة فالمربع 
 الكائن من خط از اذن مساو لجموع ضعف البربعين الكائنين 
 من خطی اج جد لکن ببرعان مو من ۱ يڪون جوع البربعين 
@@ -1943,7 +1943,7 @@ duorum quadratorum duarum linearum AKL, EZ aequalis est sum-
 
 mae duplae duorum quadratorum duarum linearum A4A@, GD. Sed 
 ex I, 46 summa duorum quadratorum duarum linearum 4E, EZ 
-aequalis est quadrato lineae AZ, quia ے‎ AEZ rectus est; quare 
+aequalis est quadrato lineae AZ, quia ے AEZ rectus est; quare 
 quadratum lineae 4Z aequale eril summae duplae duorum qua- 
 dratorum duarum linearum A4G@, GD. Sed ex I, 46 summa duo- 
 rum quadratorum duarum linearum 4D, DZ aequalis est qua- 
@@ -2033,15 +2033,15 @@ arum linearum A4@, GD. Q. n. e. d.
 
 
 ب 
-BD GG 4‏ 
-Propositio X libri secundi. 7‏ 
+BD GG 4 
+Propositio X libri secundi. 7 
 
 
 Si recta linea in duas partes aequales diuiditur, et in ea 
 producta alia linea adiicitur, quadratum’) totius lineae simul cum 
 
 
-فان تلبین جميیع جح ذلك ف مثتده والزيادة In margine est:‏ )1 
+فان تلبین جميیع جح ذلك ف مثتده والزيادة In margine est: )1 
 مثلها جبيعا هو مل تلبین نصف الخط الارل مع الزيادة في 
 مثله وتلبين نصف الخط الاول ف مثله جبيعا ع 
 
@@ -2061,7 +2061,7 @@ simul sumptis.
 دب مساو لضعف يوع المربعين الكائنين من خطى اج جد 
 برهانه انا نقيم على نقطة + عمود جه مساويًا حط آج ڪيا بينا 
 قیامَة ببرهانی يب وب مِن | ونخرج خطی آه دب ونخرج خط دز 
-موازيا خط جڏ ڪما بين ببرعان لا من ١‏ ونخرج من نقطة د 
+موازيا خط جڏ ڪما بين ببرعان لا من ١ ونخرج من نقطة د 
 خط دز موازیا خط جه فلان خطی «ج دز متوازیان وقد اجیز 
 علیهما خط کز فان جموع زاویتی جدز دزد مغل جوع راویتین 
 قائہمتین وذلك بجسب برعان کط من | فزاویتا دزه زەب اصغر من 
@@ -2132,17 +2132,17 @@ His demonstratis ad superiora reuertimur. Quoniam GE= AG,
 فنعود فلان صلع جه مل صلع اج فان المربعين الكاتنين مں 
 ضلعی جه جا اذا جیعا [مثل] ضعف المربع الكائن يِن ضلع اج 
 لكن جموع البربعين الكاتنين من ضلعىی 3< جا مشل المربع 
-الكائن من صلع اه #إسب] برعان مو مِن ١‏ فالمربع الكائن مِن 
+الكائن من صلع اه #إسب] برعان مو مِن ١ فالمربع الكائن مِن 
 ضلع اه اذن مثل ضعف المريع الكائن من صلع اج وقد بينا ان 
 ضلع زه مثل صلع زے فجموع المربعین الکائنین من ضلعى زه 
 زح مشل ضعف المربع الكائن من خط دز نلان زاوية زح قادمة 
-فبڪسب برهان كو من |١‏ يكون جوع البربعين الكائنين من 
+فبڪسب برهان كو من |١ يكون جوع البربعين الكائنين من 
 ضلع «ح اذن مثل ضعف البربع الكائن يِن ضلع دز وضلع دز مغل 
-ضلع جد وذلك ببرھان لل مں ١‏ فمربع خط دے اذن مساو لضعف 
+ضلع جد وذلك ببرھان لل مں ١ فمربع خط دے اذن مساو لضعف 
 مربع خط جد وقد ڪان يتبین ان مربع خط اه مثل ضعف مربع 
 خط ج فوع البربعین الکائنین من ضلعی اہ ہے اذا مثل 
 ضعف جموع البربعين الکائنیں ہیں خطی اج جد لکن بحسب 
-برعان مو من |١‏ يكون جوع المربعين الكائنين يِن خطى اه دح 
+برعان مو من |١ يكون جوع المربعين الكائنين يِن خطى اه دح 
 مقل المربع الكائن يِن خط ا وكذلك جوع المربعين الكائنين 
 من ضلعی اد دے مثل المربع الکائن مِن خط اے لان زاویة ادے 
 قاتہة شكموع البربعين الكائنين مں خطی اد دح مثل جموع 
@@ -2174,7 +2174,7 @@ est; summa igitur duorum quadratorum duarum linearum 4A,
 HEH aequalis est summae duorum quadratorum duarum linearum 
 AD, DH. Sed iam de- 
 
-monstrauimus, summam ز2‎ 
+monstrauimus, summam ز2 
 duorum quadratorum du- 
 
 arum linearum 4K, EH 
@@ -2184,12 +2184,12 @@ duplo maiorem esse duo-
 bus quadratis duarum 
 
 
-linearum 4G, GD. Et 3D أ4‎ 
+linearum 4G, GD. Et 3D أ4 
 demonstrauimus , esse 
 DH = DB. Ergo iam 
 
 
-FH‏ ج 
+FH ج 
 
 demonstratum est, sum- 
 
@@ -2295,10 +2295,10 @@ quadrato lineae BD, [duplum] duorum quadratorum duarum
 السطح الذى حيط به خط اب واحد القسمين مساويا لمربع القسم 
 الأخر فنعيل على خط آب سكا مربعا قائم الزوايا كما بيْنا عمد 
 ببرهان مو من | ونقسم خط اج بنصفين على نقطة » ڪما بيناه 
-ببرعان د من ۱ ونخرج خظ دب ولخرج خط ١ا‏ حتی يصیر مساویا 
+ببرعان د من ۱ ونخرج خظ دب ولخرج خط ١ا حتی يصیر مساویا 
 
 
-٢ 6 س‎ 
+٢ 6 س 
 
 
 linearum A4A@, GD aequale erit duplo spatio duabus lineis - 
@@ -2312,7 +2312,7 @@ duorum quadratorum duarum linearum 4@, GD. Q. n. e. d.
 
 
 ی 
-B Gi‏ ہ D‏ 
+B Gi ہ D 
 
 
 Propositio undecima libri secundi. 
@@ -2332,13 +2332,13 @@ rectangulum, et ex I, 10 lineam 4G in duas partes aequales di-
 
 
 1) Atramento rubro supra scriptum est: „amay (in duas partes). 
-3) In margine est: تلبين الحخط 0 احد صما مثل ذ تلبین 1 لقسم‎ 
+3) In margine est: تلبين الحخط 0 احد صما مثل ذ تلبین 1 لقسم 
 
 
 »Laterculus lineae in alteram earum (sic!) multiplicatae aequalis 
 est laterculo partis alterius in se multiplicatae.« 
 
-Nisi fallor, librarius notam cum textu coniunxit et 10ض‎ kau 
+Nisi fallor, librarius notam cum textu coniunxit et 10ض kau 
 legere uoluit: , û), ut sententia fieret: »Demonstrare uolumus, 
 quo modo lineãm datam ita in duas partes diuidamus, ut laterculus 
 lineae in alteram earum multiplicatae« eqs. 
@@ -2361,13 +2361,13 @@ lineae in alteram earum multiplicatae« eqs.
 الکائن ِن خط دز لکن خط دز مساو خط دب فالسطح إالذی حيط 
 به خطا جز زا مع المربع الكائن من خط اده مساو للمربع الكائن مِن 
 خط دب لكن بحسب برعان مو من | فان جوع البربعين الكائنين 
-ِن خطى ١ا‏ اب مساو للمربع الكائن يِن خط دب والمساوية لشىء 
+ِن خطى ١ا اب مساو للمربع الكائن يِن خط دب والمساوية لشىء 
 واحل فهى متساوية فالسطح الذى حيط به خطا جز زا مع المربع 
 الكائن من خط اه مساو لجموع البربعين الکائنین ین خطى اد اب 
 ناذا القينا البربع لكائن من خط اه المشترك بقى السطح الذى 
 حيط به خطا جز زا مساويا للمربع الكائن من خط اب لكن السطح 
 الذى حيط به خطا جز رأ عر سطع زڪ لان خط از مساو خط زح 
-فسطح زڪ اذا مساو لمربع اد فاذا القينا سطع اڪ المشترڪ r.‏ 32 
+فسطح زڪ اذا مساو لمربع اد فاذا القينا سطع اڪ المشترڪ r. 32 
 بقی مربع زط مساریا لسطح طد لکن سط طد حيط به خطا 
 اب بط لان خط اب مساو حط بد ومربع زط هو الكائن من 
 خط اط فقل تقبين ان السطح الذى حيط [به] خطا اب بط 
@@ -2378,17 +2378,17 @@ lineae in alteram earum multiplicatae« eqs.
 
 uidimus in puncto E et lineam EB 
 
-ducimus lineamque EA producimus, gf و‎ 
+ducimus lineamque EA producimus, gf و 
 donec lineae EB aequalis fiat; sit linea 
 EZ. In linea 4Z ex I1, 46 construimus 
-quadratum ZO, et lineam HOK ex lI, a أ4‎ 
+quadratum ZO, et lineam HOK ex lI, a أ4 
 31 duobus lateribus AG, BD paralle- 
 
 lam ducimus. Dico, nos lineam 4B 
 ita in puncto © in duas partes diui- 
 sisse, ut spatium linea AB et altera 
 parte, scilicet BO, comprehensum 
-aequale sit quadrato partis alterius,, JD &*كS‎ e 
+aequale sit quadrato partis alterius,, JD &*كS e 
 i. e. A0. 
 
 Demonstratio. Linea 4G in puncto E in duas partes 
@@ -2419,7 +2419,7 @@ comprehensum aequale esse quadrato lineae A4@. Q. n. e. d.
 8E 
 
 
-e 4‏ ر 
+e 4 ر 
 
 
 ايرن ان هذا الشكل ليس يكن ان يبرعن عليه بلا صورة 
@@ -2435,7 +2435,7 @@ e 4‏ ر
 مساويا لمربع القسم الآخر فنخرج من نقطة | عمود اج مساويا 
 لنصف خط اب كما بيّنا ذلك ببرهان الشكل المضاف الى يا من 
 | ولخرج خط جب ونفصل جد مساويا لخط جا ڪا بينا ذلك 
-ببرعان ج من ١‏ غلان البربع الكائن يِن خط جب مساو لجموع 
+ببرعان ج من ١ غلان البربع الكائن يِن خط جب مساو لجموع 
 البربعين الكاثنين من ضلعى اج اب وخط جد مساو خط جا فان 
 صلع اب اعظم ين خط بد وذلك لان مربع جب مساو لجموع 
 ربعي جد دن مع ضعت الشطخ الدى. حيط به خط جد ذب 
@@ -2484,10 +2484,10 @@ henso; quare 4B > BD. Iam a linea AB ex I, 3 lineam BE
 1) Gherardus Cremonensis (ed. Curtze p. 106 |. 14—15) aperte legit: 
 
 
-eaÇue de causa uertit: >diferentiae.‏ فِضل م فصل 
+eaÇue de causa uertit: >diferentiae. فِضل م فصل 
 
-2) Uerbum codicis omni sensu carens, quod est ال‎ e uerbis 
-Gherardi Cremonensis emendans uerbum, quod ,الط اوه‎ in textum 
+2) Uerbum codicis omni sensu carens, quod est ال e uerbis 
+Gherardi Cremonensis emendans uerbum, quod ,الط اوه in textum 
 recepi. 
 
 **) I p. 73 sq. 
@@ -2500,7 +2500,7 @@ recepi.
 به برهانه ان المربع الكاتن مِن خط جب مساو لجموع البربعين 
 الکائنین من قسمى جد دب مع صعف السطح الدى حيط به 
 خطا جد دب وذلك جسب برعان د ہن ب لکن جسب برعان مہ 
-ِن ١‏ يكون المربع الكائن يِن خط جب مساويا لجموع البربعين 
+ِن ١ يكون المربع الكائن يِن خط جب مساويا لجموع البربعين 
 الكائنين ِن خطى جا اب لان زارية جاب قاتمة فجموع المربعين 
 الکائنین من قسمی جد دب مع ضعف السطے الذی حيط ب 
 خطا جد دب مساو لجموع البربعين الکائنیں من خطی اج اب 
@@ -2511,7 +2511,7 @@ recepi.
 جا دب مع المربع الكائن يِن خط دب مساويا للمربع الكائن مِن 
 خط اب نلان خط اب ضعف خط جا يكون ضعف السطع الذى 
 حيط به خطا اج ەب مساویا للسطح الذی حيط به خطا اب به 
-وذلك بحسب برعان ١‏ من ب فالسطح الذی حيط به خطا اب به 
+وذلك بحسب برعان ١ من ب فالسطح الذی حيط به خطا اب به 
 مع المربع الكائن من خط به مساو للمربع الكائن يِن خط اب 
 لکن بحسب برعان ب من ب فان جوع السكحين اللذين يط 
 باحدهیا خطا با اه وبالاخر خطا اب به مساو للمربع الكائن يِن 
@@ -2560,13 +2560,13 @@ duabus lineis 4B, BE comprehenso ab
 
 
 كھ 
-utraque summa subtracto relinquitur spa-‏ 
+utraque summa subtracto relinquitur spa- 
 
 
-8B‏ ب 
+8B ب 
 
 
-5E‏ ل 
+5E ل 
 
 
 A 
@@ -2578,7 +2578,7 @@ A
 68 د 
 
 
-ب5 المشترڪ يِن جميعهما بقى حينيذ السطح الذى حيط به خطا u.‏ 32 
+ب5 المشترڪ يِن جميعهما بقى حينيذ السطح الذى حيط به خطا u. 32 
 با اه مساويا للمربع الكائن ِن خط به وذلك ما اردنا ان نبين..(' 
 الشكل الغانى عشر مں المقالة الشانية 
 
@@ -2595,7 +2595,7 @@ A
 فببرعان د من ب فان المربع الكائن يِن خط جد مساو لجوع 
 
 
-قال الث لشيح لان اج احد قىسى اب واج In margine est:‏ )1 
+قال الث لشيح لان اج احد قىسى اب واج In margine est: )1 
 ايضا هر القسم الاخر لانه نصف اب وبه هو خط غير 
 قسما خط اب 
 
@@ -2634,10 +2634,10 @@ tur, ea parte, quae inter angulum obtusum et perpendicularem
 Af 
 
 
-D‏ د 
+D د 
 
 
-B‏ ب 
+B ب 
 
 
 posita est. 
@@ -2654,7 +2654,7 @@ spatio duabus lineis @B, BD
 comprehenso. 
 
 
-فان| اخرج من زاویته المنفرجة اح الضلعين In margine est:‏ )# 
+فان| اخرج من زاویته المنفرجة اح الضلعين In margine est: )# 
 الحيطين بها ايهبا كان الى مسقط العمود الذى يقع عليه 
 من خارج البثلت فاں تلبين وتر الزاوية المنقرجة ف مشثله 
 
@@ -2753,7 +2753,7 @@ itaque quadratum lateris BG maius est quadrato lateris GD;
 اللذين جيطان بزاويت الحادة بمشل ضعف السطح الذى حيط بح 
 احد الضلعين الحيطين بالزاوية الحادة والحط الذى بين تلك 
 الزاوية وبين مسقط العمود من ذلك الضلع ماله ان زاوية ابج 
-مں مثلت اہج حادة وقد اخرج: مِن نقطة ١‏ عمود اد الى ضلع 
+مں مثلت اہج حادة وقد اخرج: مِن نقطة ١ عمود اد الى ضلع 
 بج فاقول ان المربع الكائن من ضلع اج اصغر ِن جمرع 
 البربعين الكائنين من خطى اب بإج بم|إشل ضعف السطح الذى 
 حيط به خطا جب بد برهانه ان خط بج قل انقسم بقسبین 
@@ -2761,7 +2761,7 @@ itaque quadratum lateris BG maius est quadrato lateris GD;
 بج مع المربع الكائن من خط بد مساو لضعف السطح [الذى| 
 
 
-') In textu: منفرجة‎ IE غزاوية فزاوية یاج‎ Uerbum kšySls erasum est. 
+') In textu: منفرجة IE غزاوية فزاوية یاج Uerbum kšySls erasum est. 
 
 
 33 r. 
@@ -2772,7 +2772,7 @@ e 9
 
 quare etiam latus BG maius est latere CD. Ilam quoniam sup- 
 posuimus, latus DA lateri 4B aequale esse, latere 4G communi 
-sumpto duo latera BA4, AG duobus ج‎ r 
+sumpto duo latera BA4, AG duobus ج r 
 
 lateribus DA, AG aequalia erunt. Et 
 
@@ -2780,10 +2780,10 @@ iam demonstratum est, basim B(@F ma-
 
 iorem esse basi GD; itaque ex I, 25 
 
-angulus BA4@ angulo DAG maior erit. د أ4‎ D 
+angulus BA4@ angulo DAG maior erit. د أ4 D 
 Uerum angulus DAG rectus est; ergo 
 
-angulus BA@ obtusus est. Q. n. e. d. ب‎ 8B 
+angulus BA@ obtusus est. Q. n. e. d. ب 8B 
 
 
 Propositio XIII libri secundi. 
@@ -2832,7 +2832,7 @@ punctum, in quod cadit perpendicularis.
 المربع الکائن من عمود اد مشترڪا [كان] جموع المربعات 
 الثتلث الكاثنات من خطوط جب بد اد مساويا لضعف السطح 
 الذى حيط به خطا جب بد مع جموع المربعين الكائنين من 
-خطی جد دا لکن بحسب برهان مو من ١‏ فان جوع البربعين 
+خطی جد دا لکن بحسب برهان مو من ١ فان جوع البربعين 
 الكائنين يِن ضلعى بد د! مساو للمربع الكاثئن يِن خط 
 اب لان زاویتی (زاویتی) د قاثمتان وبهذا الاستشهاد ينبين 
 ان جموع البربعين الكائنين يِن ضلعى اد دج مساو للمربع 
@@ -2847,7 +2847,7 @@ punctum, in quod cadit perpendicularis.
 ابج مربعة اصغر مین جموع مربعی ضلعی اب اج فاقول ان زاوية 
 باج حاذة برهانه انا ثقيم على نقطة | ِن خط اج عمو اد 
 مساويًا لضلع آب كبا بيّنا ذلك ببرهان يب يِن | ونصل دج 
-فانا متی استشھدنا شکل مو م ١‏ وشکل مد ہس | کہا استشهدنا 
+فانا متی استشھدنا شکل مو م ١ وشکل مد ہس | کہا استشهدنا 
 فى الشكل المضاف الذى قبل هذا الشكل اعنى ف الزاوية المنفرجة 
 نبين ان زاوية باج حاذة وذلك ما اردنا ان نبين .. 
 
@@ -2856,7 +2856,7 @@ punctum, in quod cadit perpendicularis.
 
 
 arum 4B, B[G@] minus esse duplo 
-spatio duabus lineis GB, BD أ4‎ 
+spatio duabus lineis GB, BD أ4 
 comprehenso. 
 
 Demonstratio. Quoniam 
@@ -2892,7 +2892,7 @@ duorum quadratorum duorum laterum 4B, >7٣ vB
 AG. Dico, angulum BAG acutum esse. 
 
 
-Aُأ‎ 
+Aُأ 
 
 
 *) Cfr. Scholl. in Elem. [I nr. 84 (V p. 253, 21 sq.). 
@@ -2913,7 +2913,7 @@ Aُأ‎
 ولیکن سطح دے فان کان سطے دے مربعا فقل عبلنا ما اردنا 
 عملّه وان كان تلف الاضلاع فننزل ان ضلع ده اعظم يِن ضلع 
 د ونخرج ده على الاستقامة حتى يصير ما اخرجناه مساويا حط 
-e E E i E e‏ 
+e E E i E e 
 قسمتة ببرهان ى ِن ۱ ونخط على مرڪز ڪ وببعل ڪڪ نصف 
 داثرة دلط ونخرج مِن نقطة ه عمود ەل ڪيا بينا اخراجَه ببرعان 
 ڪ وبقسبين عختلفين على نقطة ه فبڪسب برهان « من ب فان 
@@ -2921,7 +2921,7 @@ e E E i E e‏
 مساو للبربع الکاثن ِن خط كط لکن كط مثل ڪل لانهيا 
 خرجا ين المركز الى الحيط فالسطح الذى حيط به خطا ده «ط 
 مع المربع الكاتن من خط ڪه مساو للەربع الکاتن مں خط 
-ڪل لکن بحسب برعان مو يِن ١‏ يكون المربع الكاثن ِن خط 
+ڪل لکن بحسب برعان مو يِن ١ يكون المربع الكاثن ِن خط 
 كل مساويا لجبوع البربعين الكاثنين من خطى كه «ل لان 
 زاوية ڪول قائية فالسطح الذى بيط به خطا ده «ط مع المربع 
 الكائن ين خط [إكه] مساو لجموع المربعين الكائنين ِن خطى 
@@ -3000,11 +3000,11 @@ quadrato lineae EL. Uerum
 spatium duabus lineis DE, EH ٣ 
 comprehensum spatium DH 
 est; spatium igitur DH qua- 4| 
-drato lineae EL aequale est. s Fj Kڪ‎ 
+drato lineae EL aequale est. s Fj Kڪ 
 Sed spatium DH triangulo 
-ABG aequale est; quare qua- €4 ز2‎ 
+ABG aequale est; quare qua- €4 ز2 
 dratum lineae EL triangulo 
-ك‎ 
+ك 
 
 
 A BG aequale est. Ergo lineam 

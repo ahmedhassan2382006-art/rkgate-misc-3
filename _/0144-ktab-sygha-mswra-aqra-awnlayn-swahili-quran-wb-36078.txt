@@ -113,11 +113,11 @@ O. ROS FF OT OO RIG GOC EGON FF O. o
 
 
 O’ 
-ک۳‎ 
+ک۳ 
 
 
 o0 
-ر6‎ 
+ر6 
 
 
 0Q @ 
@@ -129,11 +129,11 @@ oO
 
 
 اب د 
-٢0 0‏ و 
+٢0 0 و 
 
 
 ل 
-N‏ 
+N 
 
 
 URAL AL MUZZAMMELE es se Sse n Shs a ee ERE E er 
@@ -13919,7 +13919,7 @@ Katika mabustani, na chemchem?
 
 
 ظط 
-ی N‏ لن ک۳ ی ت o‏ ل 00 
+ی N لن ک۳ ی ت o ل 00 
 
 
 14 Na konde na mitende yenye makole yaliyo wiva. 
@@ -17317,18 +17317,18 @@ Na tuliwajaalia dhuriya zake ndio wenye kubakia.
 
 
 د 
-کم N‏ ل ک۳ ر6 o‏ ل OO‏ 
+کم N ل ک۳ ر6 o ل OO 
 
 
-O1 U1 61 U1 U1 O1 U1 U1 ظ‎ 
-ل‎ O WU ک۳‎ ‌wW N ٣4 ج‎ Ke) 
+O1 U1 61 U1 U1 O1 U1 U1 ظ 
+ل O WU ک۳ ‌wW N ٣4 ج Ke) 
 
 
 mwa 
 
 
-GS 00 A O O ONEN ON O ON OS ON OY ° OT O‏ © الك ااك الكر الك 
-I N ODM BEY N Bs OS OGG A O O e GY N E. O GOG O‏ 
+GS 00 A O O ONEN ON O ON OS ON OY ° OT O © الك ااك الكر الك 
+I N ODM BEY N Bs OS OGG A O O e GY N E. O GOG O 
 
 
 78. Na tukamwachia (sifa njema) kwa walio kuja baadaye. 
@@ -17506,7 +17506,7 @@ Na tulimtuma kwa watu laki moja au zaidi.
 
 
 ظط 
-ی N‏ لن ک۳ ر6 o0‏ ل oO‏ 
+ی N لن ک۳ ر6 o0 ل oO 
 
 
 Basi wakaamini, na tukawastarehesha kwa muda. 
@@ -21026,11 +21026,11 @@ Na kabla yao kaumu ya Nuhu. Na hao hakika
 
 
 < 
-e Ke‏ ا N‏ لن ک۳ ر6 0 ل OO‏ 
+e Ke ا N لن ک۳ ر6 0 ل OO 
 
 
 ظط 
-Ke‏ 
+Ke 
 
 
 ل 
@@ -23535,7 +23535,7 @@ Na tulikuwa tukiikanusha siku ya malipo.
 
 
 د 
-کک N‏ ل ک۳ ر o0‏ ل 
+کک N ل ک۳ ر o0 ل 
 
 
 Mpaka yakini ilipo tufikia. 
@@ -23932,7 +23932,7 @@ Ole wao siku hiyo hao wanao kanusha!
 
 
 ظط 
-ک۳ ر 0 ل Ke: OO‏ @ 
+ک۳ ر 0 ل Ke: OO @ 
 
 
 Basi maneno gani baada ya haya watayaamini? 
@@ -24930,7 +24930,7 @@ husema: Mola wangu Mlezi amenikirimu!
 
 
 و10 
-amenitia unyonge!‏ 
+amenitia unyonge! 
 
 
 Ld 
@@ -25283,7 +25283,7 @@ Basi na awaite wenzake!
 Nasi tutawaita Mazabania! 
 
 
-O. SOO A: OF. O, E, O. . ك‎ © 
+O. SOO A: OF. O, E, O. . ك © 
 
 
 Hasha! Usimt'ii! Nawe sujudu na ujongee! 
@@ -25681,7 +25681,7 @@ Mwenyezi Mungu Mkusudiwa.
 Hakuzaa wala hakuzaliwa. 
 
 
-O‏ "کک 
+O "کک 
 
 
 Wala hana anaye fanana naye hata mmoja. 

@@ -1,10 +1,3 @@
-<html>
-<head><title>500 Internal Server Error</title></head>
-<body>
-<center><h1>500 Internal Server Error</h1></center>
-<hr><center>nginx</center>
-</body>
-</html>
 مجلة العلوم الزراعية العراقية - 2(39): 67-54 (2008) الناشي واخرون 
 
 
@@ -17,8 +10,8 @@
 
 
 المستخلص 
-هدفت الدراسة الحالية الى تقليل سمية الاوكرا توكسين ۸ باستخدام نوعين من مضادات الأكسدة وهي فيتامين ٤‏ بتركيز 
-10 ملغم/كغم من وزن الجسم و مستخلص زهرة نبات الكجرات ها/أ/ة0طباء كuءءاط//‏ بتركيزين هما 10و 20 
+هدفت الدراسة الحالية الى تقليل سمية الاوكرا توكسين ۸ باستخدام نوعين من مضادات الأكسدة وهي فيتامين ٤ بتركيز 
+10 ملغم/كغم من وزن الجسم و مستخلص زهرة نبات الكجرات ها/أ/ة0طباء كuءءاط// بتركيزين هما 10و 20 
 ملغمإكغم من وزن الجسم على التوالي. استخدم خمس مجاميع من الجرذان الناضج من نوع 0زط۸ أعطيت المجموعة 
 الأولى عليقه فقط وسميت بمجموعة السيطرة › أما المجموعة الثانية فقد تم إعطاتها سم الاوكرا ۸ وقد أعطيت المجموعة 
 الثالثة السم مع فيتامين ع واعطيت المجموعة الرابعة والخامسة السم مع مستخلص زهرة نبات الكجرات . تم تفذية هذه 
@@ -26,14 +19,14 @@
 كفاءة مضادات الأكسدة عن طريق قياس بعض المتغيرات الكيموحيوية في بلازما الجرذان. بالاضافة الى دراسة مقاطع 
 العينات انسجة الكلى والكبد والعضلات الهيكلية باستخدام المجهر الضوئي. أظهرت المجموعة التي عوملت بسم الاوكرا ۸ 
 فقط وبدون مضادات الاكسدة ارتفاعا في فيم #لر#لاهاهارم ها۷ الكلوكوز » الدهون الثلاثية » النسبة التعصدية ۸) 
-) 1« aıjiت‏ ئب Aspartate Amino Transferase (AST) Alanine Amino Transferase (ALT)‏ 
+) 1« aıjiت ئب Aspartate Amino Transferase (AST) Alanine Amino Transferase (ALT) 
 وكذلك في الكرياتينين واليوريا ولكن في مستوى الكولسترول. لم تظهر المجاميع الأخرى والتي عوملت يسم 
 ۸ مع مضادات الأكسدة ة قا 
 اظهر نموذج الكلى للمجموعة التي 
 » وأاظهرت عينة نسيج الكبد تلف في المنطقة المحيطية لفصيص الكب 
 ظط ات في كل المجاميع التي بحثت في هذه الدراسة قيما يتعلق 
-The Iraqi Journal of Agricultural Science 39 (2): 54-67 (2008) Al Nashi et al .‏ 
-USE OF SOME ANTIOXIDANT TO MINIMIZE OCHRATOXIN A‏ 
+The Iraqi Journal of Agricultural Science 39 (2): 54-67 (2008) Al Nashi et al . 
+USE OF SOME ANTIOXIDANT TO MINIMIZE OCHRATOXIN A 
 
 
 TOXICITY IN RATS 
@@ -289,7 +282,7 @@ A. ochraceus 90 5
 A. ochraceus) 41 6 
 Peniciliurm E 7 
 citrinum 
-P_alicantinum_ 57 8 ا‎ 
+P_alicantinum_ 57 8 ا 
 P. brevi- 40 9 
 compactum 
 EB. simplicisslum 19 10 
@@ -312,7 +305,7 @@ Groups Conc. mg/dl Conc.mg/dl (LDLU/HDL)
 110a 59b 1.53b 
 2 79b 150a 3.50 a 
 3 51e 63b 0.90 e 
-4 ا[‎ 65c 67b 0.88c 
+4 ا[ 65c 67b 0.88c 
 5 | 62c 64b 0.68c 
 
 
@@ -1144,7 +1137,7 @@ rabbits. Iraqi .J. Vet . Sci ., 14 (1): 73-84.
 
 33. Samson,R.A and E.S. van Reenen- 
 Hoekstra. 1988 .Introduction to Food Borne 
-Fungi ا‎ Edn), Grafisch 
+Fungi ا Edn), Grafisch 
 Netherlands, p.56-64. 
 
 
