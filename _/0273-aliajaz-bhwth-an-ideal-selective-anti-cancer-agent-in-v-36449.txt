@@ -1,0 +1,761 @@
+Original Articles 
+
+
+JKAU: Med. Sci., Vol. 12, pp: 3-19 (2005 A.D. / 1425-1426 A.H.) 
+
+
+An Ideal Selective Anti-Cancer Agent In Vitro. 
+1 — Tissue Culture Study of Human Lung Cancer Cells A549 
+
+
+FATEN A. KHORSHID, PhD", SABAH S. MUSHREF, FRCS, and NAGWA T. HEFFNY, BSe 
+
+
+"Department of Medical Biology, Department of Surgery, Faculty of Medicine 
+and Tissue Culture Unit, King Fahd Medical Research Center, 
+King Abdulaziz University, Jeddah, Saudi Arabia 
+
+
+ABSTRACT. Management of cancer 1s one of the challenging problems 1n 
+medical practice as there are no available medical modalities that can se- 
+lectively kill cancer cells without adverse effect on normal living cells 
+or the functions of vital organs. Tissue culture of human lung cancer 
+cells (A549) was used 1n studying the effect of agent, PM 701, to test its 
+effect on the behavior of the cancer cells as compared with that of nor- 
+mal cells (human skin fibroblasts). This new agent proved to be ef- 
+fective in killing lung cancer cells through its effect on the nucle1, lim- 
+iting the division of these cells, causing degeneration and apoptosis. 
+Conversely, PM 701 exhibited nourishing effects on normal cultured 
+skin fibroblasts; this implies that this agent may have selective cancer 
+cell killing effect and reparative effect on normal dividing cells (fi1bro- 
+blasts). The results showed that all tested concentrations of PM 701 in- 
+hibited the growth of the human lung cancer cells (A549 cells), with 
+maximum effect at medium concentration. There is Immediate lethal ef- 
+fect of this agent on cancer cells noticed at the first 10-minutes 1n live 
+experiment. The present study represents the first experience 1n using 
+PM 701 as a selective anticancer agent at tissue culture level. 
+
+
+Keywords: Lung cancer cells, A549, Tissue culture, Anticancer 
+agent, Fibroblasts. 
+
+
+Introduction 
+
+
+Lung cancer is considered to be an aggressive disease that affects a large num- 
+ber of patients yearly. The patients are more likely to present with extensive 
+
+
+Correspondence & reprint requests to: Dr. Faten A. Khorshid 
+P.O. Box 80216, Jeddah, Saudi Arabia 21589 
+Accepted for publication: 03 November 2004. Received: 14 September 2004. 
+
+
+3 
+
+
+4 F.A. Khorshid et al. 
+
+
+disease and have poor prognosis even when treated promptly after diagnosis. It 
+1s considered to be one of the leading causes of cancer related deaths worldwı1de. 
+It kills roughly thousands of patients every year, largely because 1t 1s usually 
+diagnosed late. The global Incidence of lung cancer 1s 1,240,000 (1i.e., 901,746 
+new cases in men, and 337,115 cases in women worldwide 1n 2001). In 2003, the 
+
+
+incidence was reported to be 170,000 cases per year in United States. 
+
+
+It 1s of primary importance to find an anticancer agent that kills cancer cells 
+without unacceptable toxicity to patient’s own tissues and or functions. A cOr- 
+relation between apoptosis and N response indicated that apoptosis, 1n- 
+deed, 1s a goal of cancer therapy” Although induction of apoptosis (cell 
+death mediated by caspases) determines responses to cancer therapy, this ap- 
+proach 1s limited by lack of selectivity in the available apoptosis-1nducing 
+agents, Furthermore, most cancers, almost by definition, are resistant tO 
+apoptosis, growth arrest and cell senescence. Therefore, the rational of drug 
+combination (at mechanism-based doses and sequences) ailmed at matching tar- 
+gets of selective cancer cell killing (apoptosis) with normal cells preservation. 
+All new therapies aimed to ensure this selectivity, by combining an apoptos1s 
+and senescence — Inducing agents with the inhibitors of apoptosis at the same 
+time to protect normal cells as tissue-selective therapy®l. 
+
+
+The best approach to evaluate the effect of new materials should be in vitro by 
+utilizing the growing mammalian cells at tissue culture level and not on the living 
+organism” Î1. The later was applied in our laboratory at the Tissue Culture 
+Unit (TCU), King Fahd Medical Research Center (KFMRC). Where PM 701 
+was tested as an anticancer agent on the cultured lung cancer cells (A549) and at 
+the same time its effect tested was on the cultured normal skin fibroblast. 
+
+
+We are presenting the first experience in using this alternative agent at the tis- 
+sue culture level and confirmed with documented evidence the selective anti- 
+cancer effect of PM 701, 1n causing programmed cancer cell death (apoptos1s) 
+with novel flourishing effect on the normal cells. 
+
+
+Materials and Methods 
+Media: 
+The following commercially avallable media were prepared according to 
+published literature, these include: 
+
+
+Ordinary media, minimal essential medium (MEM) 1s a rich, multipurpose 
+medium that was used for cultivation of mammalian cells "®. 
+
+
+Phosphate-buffered-saline (PBS) 1s a phosphate-buffered physiological saline 
+solution that 1s calclum- and magnesium-free solution’ 
+
+
+Trypsin: ال‎ 
+
+
+An Ideal Selective Anti-Cancer Agent In Vitro: [¬ Tissue Culture Study of Human Lung Cancer Cells 5 
+
+
+Examined media: 
+
+The examined agent which 1s a natural substance, easily available, cheap, ster- 
+1le, and non-toxic according to chemical and microbiological testing. This agent 
+was coined with name of (PM 701) and used by adding 1t to the ordinary media 
+with different concentrations ranging from 1:10 to 1:100,000: 
+
+
+1 ml substrate: 10 ml media, which 1s called —~1 (high) 
+1 ml substrate: 100 ml media, which 1s called -2 
+1 ml substrate: 1,000 mil media, which 1s called —3 (mid) 
+1 ml substrate: 10,000 ml media, which 1s called —4 
+1 ml substrate: 100,000 ml media, which 1s called - 5 (low) 
+
+
+Cell lines: 
+
+Human Lung Cancer Cells line 
+
+Human Lung Cancer Cells, non-small cell carcinoma (A549) was obtained from 
+cell strain from American Type Cultural Collection (ATCC), available 1n the 
+cell bank of Tissue Culture Unit. 
+
+
+Human Skin Fibroblast Cells 
+
+
+The normal human specimens (human skin fibroblasts) were obtained from 
+King Abdulaziz University Hospital (KAUH), after circumcision operations. 
+The specimens transported Immediately within 5 min after excision 1n pre- 
+viously prepared bottles of MEM media. The human skin samples (circumcı!1- 
+sion of penile foreskin) were cut into small fragments, minced, and gently ag- 
+itated in Trypsin solution (GIBCO) at a concentration of 0. 25%, 0.1% glucose, 
+and 0.02% EDTA for 15 min. Trypsin action was quenched by MEM when In- 
+tercellular separation was observed. The supernatant suspension containing the 
+dissoclated cells was removed and centrifuged at 100 xg for 10 min, cells were 
+re-suspended in MEM containing 20% fetal calf serum (F.C.S.; ICN) heat In- 
+activated (56°C for 30 min). Cells were adjusted to 1 x 105 cells/ml and plated 
+into tissue culture flask 25 cm” then incubated in a humidified incubator in an 
+atmosphere of 5% CO) at 37°C. 
+
+
+Cells were grown 1n 25 cm polystyrene flasks and passage biweekly. Cells 
+suspended in PBS, centrifuged, re-suspended 1n culture medium MEM as de- 
+scribed previously ا‎ 
+
+
+Tissue Culture Experiments 
+
+
+Each group of cells was cultured 1n Petri dishes using control and examined 
+media for normal and cancer cells. The results from abnormal tissues compared 
+with structure of normal tissues. 
+
+
+6 F.A. Khorshid et al. 
+
+
+Three types of experiments were done 1n this project: 
+
+
+1 - Fixing and Staining cells: Each group of cells were plated onto Petri 
+dishes in MEM media for 24 h, then the media changed with examined 
+media (with different concentrations) and control media and incubated 
+at 37°C for 24 h or 48 h or 72 h or 96 h or 120 h. 
+
+
+Each group of cells fixed 1n 4% formaldehyde for 5 min at room temperature 
+after double washing with 1 x PBS each for 5 min. 
+
+
+Then cells stained with Coomassie blue for 5-10 min followed by repeated 
+washing with tap water’: 18 
+
+
+2 - Imaging cells by time-lapse 1n live experiment: cancer and normal 
+cells were allowed to grow in ordinary media for 24 h. Cells were im- 
+aged as a control for 5-10 min at controlled conditions 1n live experi- 
+ment, the normal media then changed with examined media during 
+time-lapse images of living cells", for one and a half hour. 
+
+
+Live images typically were recorded using a CCD camera and saved in PC 
+computer. Images were processed using computer programs. The data then an- 
+alyzed using statistics computer prograns. 
+
+
+3 —- Cells counting experiments: 
+
+
+This can be performed using a hemocytometer. Trypan blue was used as a dye 
+for viable cell count; the number of cells that can exclude the stain (i.e., have in- 
+tact cell membrane) can be determined by counting the cells as described below: 
+
+
+1 —- Cell suspension was prepared (1:1): 20 ml of cells with 20 ML of 
+(0.4%) Trypan blue. 
+
+2 —- With the cover slip 1s firmly 1n place, a drop of a cell suspension were 
+transferred to both sides of the hemocytometer by carefully touching 
+the edge of the cover slip with the pipette tip and allowing the cham- 
+ber to fill by capillary action. 
+
+3 —- All cells 1n four corner squares and Middle Square were counted and 
+the average was calculated. 
+
+4 - Each large square of the hemocytometer, with cover-=slip in e rep- 
+resents a total volume of 0.1 mm” or 10-4 cm. Since 1 cm” is equ1v- 
+alent to approximately 1 ml the total number of cells per ml de- 
+termined using the following calculation: 
+
+
+Cells/ml = the average of cells number (no. of cells / no. of squares) x 104 
+Total cells = cells / ml x the original volume of fluid from which the cell 
+sample was removed. 
+
+
+An Ideal Selective Anti-Cancer Agent In Vitro: I— Tissue Culture Study of Human Lung Cancer Cells 7 
+
+
+Cell viability = total viable cells (unstained) / total cells x 104 x dıilu- 
+tion factor (suspension cells: Trypan blue). 
+
+
+Results 
+
+
+Tissue culture results: For this part of experiment, the effect of substance 
+(PM 701) was examined on one type of cancer cells (non-small cell human lung 
+cancer, A549). The results were compared with positive and negative control, 
+where the substrate effect was examined on normal cells (human skin fibro- 
+blasts) and on cancer cells that incubated 1n ordinary media. 
+
+
+Although the results show that substrate (PM 701) destroys the cancer cells 
+when adding to the incubated media, there 1s satisfactory evidence that the same 
+substrate did not cause any harm to the normal cells. 
+
+
+The new media that contain the examined substrate attack the cancer cells 
+when 1Incubated 1n It, this was proved by the next three types of experiments 
+that were given different parameter for the reaction of cells to the media. 
+
+
+1) Fixed and stained cells: This experiment shows the degree of injury and 
+discomfiture of the cells to the incubated PM 701 medium. When we compare 
+the cancer cells that incubated 1n ordinary media (MEM) for 24 h with the can- 
+cer cells that incubated 1n different concentration of examined substrate we no- 
+ticed that the low concentration of PM 701 (~4 and —5) affect the growth of 
+cells (Fig. 1) as the high concentration (-1), but the best effect appeared near 
+the middle concentration (~3) (F1g. 2), whereas the effect on the cells includes 
+the growth and reaction of cells and also the number of cells. 
+
+
+Fıc. 1. Shows cancer cells incubated for 24 h, the first upper and lower dishes for the 
+control in MEM media; the second upper and lower dishes the media with 
+examined substrate (~5); the third upper and lower dishes the media with ex- 
+amined substrate (~4). 
+
+
+8 F.A. Khorshid et al. 
+
+
+Fıc. 2. Shows cancer cells incubated for 24 h, the first upper and lower dishes the me- 
+dia with examined substrate (~1), the second and third upper dishes the media 
+with examined substrate (~2), the second and third lower dishes the media with 
+examined substrate (~3). 
+
+
+The new media surrounded the cancer cells from all directions preventing 
+them from direct reaction and contact with the surrounding environment; this 
+indicates the isolation of cells from their surrounding. Furthermore, this sub- 
+strate damaged the nuclei of the cancer cells. 
+
+
+The images of the fixed and stained cancer cells (A549) showed that they 
+have been attacked, destroyed and decreased in number when incubated in me- 
+dia containing the examined substrate with different concentrations for 24 h 
+(Fı1g. 3-5), also the cancer cells became very rare when grown in PM 701 for 
+
+
+E‏ اد“ 
+Has So‏ 
+٠ 2 e‏ 9 
+
+
+'§ e. کن‎ 
+
+` iY 
+
+¥ 1 4 ّ Y 
+4 e 
+
+
+۹ e 0 FN 
+Fıc. 3. Cancer cells A549 1maged (x 10) after incubation for 24 h, fixed and stained 
+with Coomassie blue: 
+(A) in (2) PM 701, note the decrease 1n the number of cells and the cells dam- 
+age compared with the control cells that were incubated in MEM media (B). 
+Scale bars for all Images 600 um. 
+
+
+An Ideal Selective Anti-Cancer Agent In Vitro: I— Tissue Culture Study of Human Lung Cancer Cells 
+
+
+a : ۲ 0 
+FıG. 4. Cancer cells A549 imaged (x after ETT 24 1 fixed and 
+stained with Coomassie blue: 
+(A) in (2) PM 701, note the damage of cells as compared with the 
+control cells that were incubated in MEM media (B). 
+
+
+Fic. 5. a cells A549 imaged after i for 24 h in و‎ PM 701: 
+(A) (x 20), (B) (x 40) note that the cells degenerated after surrounded 
+by the new media (lines) and nuclei appreared to be damaged (arrows). 
+
+
+Fic. 6. Cae cells A549 aa after TT in: (A) (4 PM 705) 120 
+h compared with control cancer cells incubated in (B) MEM for 120 h 
+
+
+(x< 40). It 1s well observed the high ability of cancer cells to divide, Im- 
+age (B). 
+
+
+10 F.A. Khorshid et al. 
+
+
+N‏ 1 -. کک کے - 2 a e‏ ا 
+Fıc. 7. Shows cancer cells incubated in PM 701 for 96 h: the upper first, second,‏ 
+
+
+and third dishes with subsequent conc. (~1, filtered and non-filtered sub- 
+strates); the lower dishes for —4, —3, and —2 conc. of examined substrates. 
+
+
+ا اد 
+Fıc. 8. Cancer cells A549 1maged after incubation in (-3 PM 705) for 96 h,‏ 
+note the loss of cells from the field (x 40).‏ 
+
+
+long period (120 h) as shown (Fig. 6). The long period of incubation of cells in 
+PM 701 for 96-120 h shows that cells destroyed completely with loss of cells 
+
+
+from the field (Fig. 7, 8). 
+
+
+The images of fixed cells show that the examined substrate attacks the cancer 
+cells preventing the growth and survival of these cells compared with cancer 
+cells incubated in ordinary media, whereas the normal cells (human skin f1bro- 
+blasts) appeared healthy with advanced growth and spreading of these cells 
+
+
+(Fig. 9). 
+
+
+An Ideal Selective Anti-Cancer Agent In Vitro: [- Tissue Culture Study of Human Lung Cancer Cells 11 
+
+
+ا ! ا 
+و E LY at‏ ۱ ھ 1 x OS‏ 
+Fıc. 9. Normal fibroblasts incubated in PM 701: (A) for 24 h; (B) for 96 h;‏ 
+
+
+notice the well spreading cells with obvious well developed cy- 
+toskeleton and organelles. 
+
+
+2) Live experiment: The experiment shows the direct effect of PM 701 me- 
+dium on living cells. Cancer cells and normal fibroblasts allowed to grow 1n or- 
+dinary media for 24 h, cells imaged 1n this media as a control for 5-7 min (Fig. 
+10: Images la & 1b), then the media changed with the examined media under 
+live conditions for cells imaging. This live experiment shows that the severe le- 
+thal effect of PM 701 on cancer cells started immediately after 5-6 min from 
+adding the examined substrate (F1g. 10: Image 2b). The live observations of 
+normal fibroblasts incubated ın PM 701 as a control show that the fibroblast cell 
+retracts after adding the new media immediately by pulling 1ts pseudopodia, 
+which might be explained by the introduction of the cell to this substrate. While 
+the well spreading of the cell body of the fibroblasts, indicates the positive re- 
+action between the cell and this new substrate (Fig. 10: Images 1a-4a). The can- 
+cer cells incubated in PM 701 showed that the substrate attacks the cell’s nuclel, 
+which 1s Indicated by the appearance of pale ring around the nucleus. This leads 
+to the degeneration of cells (Fig. 10: Images 3b and 4b; and Fig. 11: Images 5 
+and 6), which could not be avoided by re-growing the cells 1n ordinary media 
+again. The severe effect on the nucle1l of cancer cells limit the ability of cells to 
+divide and survive, which Indicates a high efficiency 1n killing cancer cells. 
+
+
+3) Cells count: This experiment gives the number of living cells or the vi- 
+ability of cells after incubated in PM 701. Results of cells count experiments 
+show severe drop of cancer cells number when incubated in PM 701 compared 
+with the number of control cells (cancer) that incubated ın MEM media, (Fig. 
+12-15). Furthermore the normal cells (fibroblasts) number shows normal 
+progress, when incubated in PM 701 with very little depression 1n the first stag- 
+es of incubation (Fig. 15). The depression of fibroblasts number incubated in 
+PM 701 1n the beginning of the experiment explained by the introduction of 
+cells to the new media. While the fixed images indicate that normal cells (f1bro- 
+
+
+12 F.A. Khorshid et al. 
+
+
+0 tıme 0 time 
+1a Fibroblasts Ml b A549 
+11 min 5 hîin 
+2a 2b 
+40 min 40 Hin 
+SS « 
+3a 8b 
+100 min 80 Mın 
+
+
+4a 45 
+
+
+FIG. 10. Normal fibroblasts and cancer cells (A540) grow in MEM media for 24 h, the cells imaged for 10 
+min in controlled conditions (images 1a and 1b). Images 2a -4a for fibroblasts after changing the 
+media by PM 701. Note that cell retracts 1n 1Image 2a, but the cell body increased in size (image 3a 
+& 4a). While the cancer cells nuclei attacked by PM 701, indicating by the pale colors surrounded 
+the nuclei (arrow) image 2b). Cells appeared to degenerated (arrow) images 3b & 4b (x 40). 
+
+
+13 
+
+
+An Ideal Selective Anti-Cancer Agent In Vitro: [¬ Tissue Culture Study of Human Lung Cancer Cells 
+
+
+Control A549 0tıme PM 701 
+1 2 
+
+10 min 30 min 
+
+3 4 
+
+6Q min 90 min 
+
+9 6 
+
+
+Fıc. 11. Live experiment for A540 cells incubated in MEM 1n the first image, which 
+changed with PM 701 and 1ımaged for tiımelapse at written time, note the nu- 
+cleus changing signs lines for same cell. 
+
+
+F.A. Khorshid et al. 
+
+
+A549 with PM701 
+
+
+هھ 
+
+
+"(3-) و 
+
+
+"(4-) ھ4 
+Control‏ —4— 
+
+
+1 2 3 4 5 
+
+
+Days 
+
+
+O =“ N o + JOA O < 
+
+
+Number of cells 
+
+
+Fıc. 12. Curve shows the relationship between cells number and the number of days for 
+
+
+incubating cancer cell A549 in different concentration of PM 701 (1, 2, -3, 
+—4), where the number of cells decreases by Increase of the reagent concentra- 
+tion 1n the 1ncubated medium compared wıth control cancer cells incubating in 
+MEM. 
+
+
+Fibroblasts with PM701 
+
+
+1 2 3 4 5 
+Days 
+
+
+Curve shows the realtionship between cells and the number of days for in- 
+cubating normal fibroblasts cells in different concentration of PM 701 (=1, 
+—2, -3). The number of cells appear to have the same progess of the control 
+fibroblasts cells incubating in MEM. Only the curve depress In very high 
+concentration (~1), which may be toxic for the cells. 
+
+
+FIG. 13. 
+
+
+Number of cells 
+
+
+14 
+
+
+An Ideal Selective Anti-Cancer Agent In Vitro: [- Tissue Culture Study of Human Lung Cancer Cells 15 
+
+
+A549 with PM701 
+
+
+ل 
+
+
+1 2 3 4 5 
+Days 
+
+
+Fıc. 14. The diagrams show the same number of cancer cells incubated in PM 701 or 
+MEM as a control for the first 24 h. Whereas, the control cells 1crease 1n 
+number by increase of the number of days, compared with cells incubated in 
+different concentrations of PM 701, see day 4. 
+
+
+Fibroblasts with PM701 
+
+3 
+25 
+
+2 
+1.5 
+
+1 
+0.5 
+
+0 
+
+1 2 3 
+Days 
+
+
+Fıc. 15. The diagram indicates that there is no negative effect of different concentra- 
+tion (~2 or —3) of PM 701 on the cell number of fibroblasts comparing with 
+fibroblasts incubating in MEM. 
+
+
+Number of cells 
+
+
+Number of cells 
+
+
+16 F.A. Khorshid et al. 
+
+
+blasts) comfort to the new media after short time and appeared healthy and 
+spread more than in the ordinary media. 
+
+
+Discussion 
+
+
+The achievement in the war against the malignant disease varies greatly, de- 
+pending on the types of the neoplasm, the stage of the disease and the degree of 
+histological favorably. In spite of the success 1n satisfactory control of some 
+of the malignant disease and failure 1n the others with the available modalities, 
+i.e., chemotherapy and radiotherapy’ SÎ we remain far from the ideal treat- 
+ment, which we can define 1t as 'the treatment that can selectively kills the ma- 
+lignant cell sparing the normal healthy tissue and the function of the vital or- 
+gans'. Our study indicated that the PM 701 did fulfill the criteria of the 1deal 
+treatment for cancer cells in vitro as seen 1n killing the lung cancer cells, while 
+1t has flourishing effect on the normal fibroblast. It 1s worth mentioning that the 
+effect of this substrate 1s favorable 1n low and best In medium concentrations 
+and does not require high concentration to exhibit its best effect as in case of 
+chemotherapy. 
+
+
+Although Induction of apoptosis (cell death mediated by caspases) de- 
+termines responses to cancer therapy, this approach 1s limited by lack of se- 
+lectivity 1n the available apoptos1s-1Inducing agents®l. 
+
+
+The detailed mechanism of action of PM 701 1n selective killing of the ma- 
+lignant cells 1s not known but 1t 1s clear, as documented 1n the live imaging in 
+the process of mixing of the substrate with the culture media that 1t works on 
+the level of the nuclei. It 1s clear that the PM 701 Isolates the malignant cells 
+from the surrounding, leading to changes 1n the nucleus, arresting the growth 
+and division of the cells leading to degeneration and death of the cell as seen in 
+the three different experiments with progressive decrease 1n the number of the 
+cells till the disappearance of the cells 1n approximately 120 h. On the other 
+hand mixing of the PM 701 with normal fibroblasts show the early pre- 
+cautionary reaction of the cells upon the contact with new substrate by wıith- 
+drawal of their pseudopodia but with increase 1n the size of cell body followed 
+in the short time by normal reaction and flourishing (growth & spreading of 
+cells and well developed cytoskeletons and organelles) this flourishing effect 
+was seen in the different concentrations of the media (low and medium), but the 
+high concentration was toxic to the cells, this toxicity can be understood as the 
+cells 1n the culture media are working independently of the other protective and 
+regulatory mechanism and function of the normal body of intact living organ- 
+ism, So cannot tolerate the concentrated substrate, this 1s why different con- 
+centrations have to be used to test the effect of the substrate avo1ding the full or 
+high concentration. 
+
+
+An Ideal Selective Anti-Cancer Agent In Vitro: [— Tissue Culture Study of Human Lung Cancer Cells 17 
+
+
+It 1s clear from the three experiments that this substrate 1s effective anticancer 
+agent at tissue culture level were 1t causes cell damage at the nuclear level 
+which In turn leads to arrest of division of the cell and further more de- 
+generative change and death of the cell, these changes were seen to start 1n the 
+first 10 min. of live experiment which continues leading to disappearance of the 
+cancer cells by 4-5 days. 
+
+
+We are presenting our preliminary results 1n the use of this substrate (PM 
+701) in vitro level using one type of malignant cells (lung cancer cells A549), 
+which showed reproducible results 1n selective destruction of the lung cancer 
+cells and flourishing effect on normal skin fibroblasts. The authors will 
+progress to study the effect of PM 701 on other types of cancer cells 1n future 
+work and animal models to confirm its efficiency as anticancer agent. 
+
+
+Conclusion 
+
+
+In this research, we obtain an anticancer substrate PM 701, which 1s natural, 
+easily available, cheap, sterile, non toxic and can cause selective cell death of 
+cancer cells and has flourishing effect on normal skin fibroblasts at the tissue 
+culture media. It does not require high concentration as chemotherapy. 
+
+
+These results which were reproducible at the in vitro level may lead to suc- 
+cessful alternative anticancer agent at in vivo level other than radiotherapy or 
+chemotherapy, which destroys the normal as well as cancer cells. 
+
+
+Acknowledgment. We would like to thank Professor Yasir S. Jamal, professor 
+of Pediatric & Plastic Surgery, KAUH for revising this article and helpful sug- 
+gestions during the course of this study. 
+
+
+References 
+
+
+[1] Smith W, Khuri FR. The care. Abercrombie M. The Ernst W. Bertner Award Lecture: 
+The Contact Behavior of Invading Cells. Cell Membranes Tumor Cell Behay 2004; 582: 
+22-7. 
+
+[2| Pisick E, Jagadeesh S, Salgia R. Small cell lung cancer: from molecular biology to novel 
+therapeutics. J Exp Ther Oncol 2003; 3(6): 305-318. 
+
+[3|] Marx J. Medicine. Why a new cancer drug works well, In some patients. Science 2004; 
+3045671): 658-659. 
+
+[4| Schottenfield D. Epidemiology of Lung Cancer. Pass HI, Mitchell JB, Johnson DH (eds). 
+Lung Cancer: Principles and Practice. Philadelelphia: Lippincott-Revan, 1996. 305-321. 
+
+[5| Jemal A, Thomas A, Murray T, Thun M. Cancer statistics, 2002. CA Cancer J Clin 
+2002; 52(1): 23-47. Erratum in: CA Cancer J Clin 2002; 52(2): 119. C4 Cancer J Clin 
+2002; 523): 181-82. 
+
+[6] Jemal A, Murray T, Samuels A, Ghafoor A, Ward E, Thun MJ. Cancer statistics, 2003. 
+CA Cancer J Clin 2003; 53): 5-26. 
+
+
+18 F.A. Khorshid et al. 
+
+
+[7] Steward BW, Kleihues P. Lung Cancer. World Cancer Report. Lyon: IARC P, 2003. 
+182-187. 
+
+[8| Blagosklonny MV. Prospective strategies to enforce selectively cell death 1n cancer cells. 
+Oncogene 2004; 23(16): 2967-2975. 
+
+[9| Martin SJ, Green DR. Apoptosis as a goal of cancer therapy. Curr Opin Oncol 1994; 6 
+(6): 616-621. 
+
+10] Houghton JA. Apoptosis and drug response. Curr Opin Oncol 1999; 11(6): 475-481. 
+
+[11| Sellers WR, Fisher DE. Apoptosis and cancer drug targeting. J Clin Invest 1999; 104 
+(12): 1655-1661. 
+
+[12| Spierings DC, de Vries EG, Vellenga E, de Jong S. Loss of drug-induced activation of 
+the CD95 apoptotic pathway 1n a cisplatin-resistant testicular germ cell tumor cell line. Cell 
+Death Differ 2003; 10(7): 808-822. 
+
+[13] Carrel A. On the permanent life of tissues outside the organism. J Exp Med 1912; 15: 
+516-528. 
+
+[14| Giaever I, Keese CR. Use of electric fields to monitor the dynamical aspect of cell be- 
+havior In tissue culture. IEEE Trans Biomed Eng 1986; 332): 242-247. 
+
+[15| Alberts B, Bray D, Lewis J, Raff M, Roberts K, Watson JD. Molecular Biology of the 
+Cell. 2nd ed. New York: Garland, 1989. 139-142. 
+
+[16| Cooper GM. The Cell 4 Molecular Approach. Distributed exclusively outside North 
+America by Oxford UP. Washington DC: ASM P, 1997. 
+
+[17] Khorshid FA. The effect of the viscosity of the medium in the reaction of cells to to- 
+pography. Thesis. 2003. 
+
+[18| Pollard JW, Walker JM. Methods in Molecular Biology. vol. 5. Animal Cell Culture. 
+Clifton, NJ: Human P, 1989. 2-10. 
+
+
+سم 
+
+
+An Ideal Selective Anti-Cancer Agent In Vitro: I[— Tissue Culture Study of Human Lung Cancer Cells 19 
+
+
+E 
+
+
+فاتن عبد الرحمن خورشيد'ء و صباح صالح مشرف'٠‏ و نجوى توفيق حفني ' 
+أ قسم الأحياء و أ قسم الجراحة » كلية الطب » 
+و "وحدة زراعة أنسجة الخلايا » مركز ا ملك فهد للبحوث الطبية 
+جا ا د ا 
+
+
+الستخلص. يعتبر علاج السرطان من أهم المشاكل الطبية المطلوب 
+حلها» حيث لا يوجد في الوقت الحالي علاج مثالي يكنه القضاء على 
+ا لخلايا السرطانية دون الإضرار بالخلايا الطبيعية أو التأثير على وظائف 
+الأعضاء الجيوية. و في هذا البحث تم استخدام تقنية زراعة الخلايا 
+لدراسة تاثير المادة (701 2۸11) على نمو خلايا رئة الإإنسان السرطانية 
+(4549) ومقارنة تأثير هذه المادة على تصرفات الخلايا السرطانية وتأثيرها 
+على الخلايا الطبيعية المزروعة من جلد لإإنسان human skin fibr0-(‏ 
+.). وقد أظهرت الادة المدروسة فعالية فى القضاء على الخلايا 
+Ee E‏ 
+ويؤدي إلى تحللها وموتها. وفي نفس الوقت أظهرت هذه المادة تأثيرا 
+مغذيا على الخلايا الطبيعية المزروعة من جلد الإنسان مما يدل على الأثر 
+العلاجي لهذه المادة بمحاربتها للخلايا السرطانية فقط» ودلت النتائج على 
+تأثير كل التركيزات المستخدمة من هذه المادة مع آفضل تأثير للتركيز 
+لحر شط كما طهر التائنر الت للخادة غل الان ال طادة ف العش 
+ال ا ا ی و و 
+مباشرة آثناء التجربة. وجدير بالذكر أن هذه التجربة تعتبر الأولى من 
+نوعها لدراسة التأثير المدمر الأمثل للمادة (۶۸1701) على الجلايا 
+السرطانية المزروعة في المعمل. 
+
+

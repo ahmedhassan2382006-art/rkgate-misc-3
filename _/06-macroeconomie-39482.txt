@@ -1,0 +1,527 @@
+Page 58 SUPPORT DU COURS D'ÉCONOMIE POLITIQUE — © COMITE HEC 2000 
+
+
+3. MACROÉCONOMIE 
+
+
+3.1 INTRODUCTION GENERALE ; ECONOMIE FERMEE. 
+
+
+Ce qu'il est surtout important de retenir tout au long de ce chapitre, c'est qu'en macroéconomie 
+sont traités en priorité des phénomènes constatables au niveau de l'économie globale (tels que taux 
+de change, valeur de la monnaie, inflation, etc), sans toutefois que ceux-ci soient forcément le 
+résultat de Pagrégation de phénomènes microéconomiques. 
+
+
+Une autre distinction qui peut être relevée est celle qui veut que la microéconomie étudie plutôt 
+des équilibres, alors que la mactoéconomie s'intéresse aux déséquilibres : mais la frontière 
+entre les deux approches est floue, et l'on préfère ainsi compléter Pune par Pautre plutôt que de les 
+opposer. 
+
+
+Nous commencerons par analyser les phénomènes macroéconomiques proprement dits, avant de 
+nous intéresser aux interventions régulatrices de l'Etat. 
+
+
+De plus, puisque les échanges intemationaux seront traités plus en détail dans le chapitre suivant, 
+nous nous limiterons pour le moment à une économie fermée (sans échanges avec l'extérieur), ce 
+qui est un point de vue très restrictif, mais constitue une simplification nécessaire pour une 
+première entrée en matière. 
+
+
+3.2 MODELE SIMPLE SANS MONNAIE 
+
+
+3.2.1 Représentation du circuit économique. 
+
+
+La macroéconomie potte son intérêt sur le circuit économique et l'ensemble de ses interactions : il 
+est donc normal que l'instrument d'analyse fondamental en soit la comptabilité nationale, dont les 
+éléments principaux vont constituer une première base d'approche très appréciable. 
+
+
+Considérons dans un premier temps deux agents économiques que nous avons déjà rencontrés 
+précédemment: les consommateurs (dénommés ici plus généralement ménages) et les 
+producteurs, qui satisfont chacun leurs besoins respectifs, c'est-à-dire la consommation pour les 
+uns et la production pour les autres. Entre ces agents vont circuler des flux, qui peuvent être soit 
+réels (biens et services, facteurs de production) soit monétaires (dépenses, rémunérations) : 
+
+
+SUPPORT DU COURS D'ÉCONOMIE POLITIQUE — © COMITE HEC 2000 Page 59 
+
+
+Dépenses des ménages 
+
+
+o 
+
+
+Revenus (rémunération) 
+
+
+C'est lorsque Pon tente d'évaluer ces flux que Pon se rend compte qu’en fait ils sont identiques deux 
+à deux (en quantité), puisqu'ils quittent tous deux un des agents pour aboutir au deuxième agent, et 
+qu'ils sont Pun la compensation de l'autre : nous nous contenterons donc par la suite de représenter 
+uniquement les flux monétaires, en ayant toujours en mémoire qu'ils possèdent une contrepartie 
+réelle. 
+
+
+Définitions : C — dépenses des consommateurs, ou consommation. 
+Y = revenus des consommateurs. 
+
+
+Il est possible de mettre sous forme littérale la seule égalité comptable de cette première étape : 
+Y=C 
+T faut maintenant tenir compte du fait que le revenu n’est pas toujours entièrement dépensé par les 
+
+
+ménages ; le phénomène d'épargne fait alors son apparition à travers un troisième compte de la 
+comptabilité nationale, celui de la formation de capital : 
+
+
+M S Formation de capital 
+
+
+| Ménages | Producteurs | 
+
+
+Dans cette notation, C représente la Consommation, S (pour « Savings ») Pépatgne, 
+I pour Investissement et Y (pour « Yncome » ?!) le revenu. 
+
+
+On peut trouver à ce nouveau compte diverses caractéristiques, selon le contexte dans lequel on le 
+
+place: 
+
+e Comptabilité nationale : il doit toujours être équilibré, si besoin est au moyen de la «variation 
+de stock » qui éponge les éventuelles imprécisions. 
+
+e Marchés financiers: L’épargne des ménages S représente un apport aux marchés 
+financiers, alors que les emprunts des entreprises destinés aux investissements I 
+représentent des retraits de ces marchés. 
+
+
+Page 60 SUPPORT DU COURS D'ÉCONOMIE POLITIQUE — © COMITE HEC 2000 
+
+
++ Flux réels macroéconomiques : puisque le revenu est Pexpression de la valeur de ce qui a été 
+produit, et puisque la consommation est l'expression de la valeur de ce qui a été acheté, on 
+comprend que l'épargne S indique la valeur de ce que les ménages ont contribué à produire 
+mais qu'ils n’ont pas consommé, c'est-à-dire l'excédent de production de l'économie. 
+
+De plus, lorsqu'on remarque que l'investissement I indique la partie des recettes des entreprises 
+qui ne découle pas de la consommation des biens de production pat les ménages, il devient 
+clair que ces deux notions prennent la même valeur. 
+
+
+Cette demière constatation est d'ailleurs confirmée par l'observation plus détaillée des épalités 
+comptables concemant le revenu: 
+
+
+Formation des revenus : Y = C + I (= Produit National) 
+Utilisation des revenus : Y =C +S 
+On en déduit que I = S 
+
+
+3.2.2 Description des variables C, C(Y), I et S 
+
+
+IL est cependant visible que les deux termes de la relation ci-dessus sont déterminés par des 
+comportements de logique complètement différente l'une de Pautre : on ne peut donc considérer 
+cette expression que comme une condition d'équilibre, et non comme une égalité comptable au 
+même titre que celles dont elle découle. 
+
+
+Mais il nous faut encore examiner d'un peu plus près de quoi dépend chacune de ces deux 
+vatiables, c'est-à-dire par quoi il est possible d'expliquer le comportement de Pune et de Pautre. 
+
+
+ÉPARGNE 
+
+
+Afin de simplifier notre tâche, nous pouvons commencer pat expliquer C avant d'en tirer les 
+conclusions qui s'imposent sur lépargne S: en effet, il est facile de comprendre que la 
+consommation individuelle est directement fonction du revenu, que la pente de sa représentation 
+graphique est positive, mais décroissante, puisqu'il y a une sorte d'effet de saturation (plus on gagne, 
+plus on consomme, mais de moins en moins), et que dans le cas où le consommateur ne 
+percevrait aucun revenu (Y = 0), il serait bien obligé de consommer un minimum vital, ce qui nous 
+conduit, dans un cas général, au graphique suivant : 
+
+
+SUPPORT DU COURS D'ÉCONOMIE POLITIQUE — © COMITE HEC 2000 Page 61 
+
+
+C 
+
+
+t cY) 
+
+
+Y 
+
+
+> 
+
+
+La consommation en fonction de revenu 
+
+
+T'agrégation de toutes les courbes de consommation individuelle telles que celle-ci nous conduit à 
+une courbe de consommation globale d'allure similaire. Mais la macroéconomie ne s'intéresse qu'à 
+une petite partie de cette fonction : une forme linéaire est alors une approximation suffisante. 
+
+
+¿C 
+
+
+c) 
+
+
+Cette fonction linéaire peut s'exprimer sous la forme : 
+C=a+c.Y 
+où _a est ordonnée à l’origine, ne possédant aucune signification économique. 
+c est la pente de lapproximation linéaire, normalement inférieure à 1, dénommée propension 
+
+
+(ou tendance) marginale a consommer. 
+
+
+Or, puisque nous avons défini l'épargne S comme du revenu Y non dépensé pour des 
+besoins de consommation C, nous pouvons écrite : 
+
+
+S=-a+(l-c):Y=-a+s.Y 
+où aest ordonnée à l'origine, égale en valeur absolue à celle de C(Y) 
+s est la pente, dénommée propension marginale a épargner. 
+INVESTISSEMENT 
+Le niveau de l'investissement I ne dépend que des décisions des entrepreneurs, qui seront en plus 
+
+
+influencées par les prévisions optimistes ou pessimistes de croissance de l'économie (puisque 
+l'investissement a généralement une portée prolongée dans le temps) : il est donc extrêmement 
+
+
+Page 62 SUPPORT DU COURS D'ÉCONOMIE POLITIQUE — © COMITE HEC 2000 
+
+
+difficile de Pexprimer en fonction de l'une ou l'autre variable, et on le considère même comme 
+aléatoire. I devient ainsi exopène, ce que Pon indique en le surmontant d’une batre horizontale : 
+
+
+I=1=1-$S(7) 
+
+
+Dans notre modèle, I sera toujours considéré comme l'investissement net, c'est-à-dire 
+l'investissement brut (totalité de la production de biens d'investissement) duquel on soustrait 
+l'investissement de remplacement (compensation de Pusure des investissements antérieurs) : nous 
+exprimerons alors le Produit National Net (PNN) par : 
+
+
+PNN=Y=C+1 
+3.2.3 Équilibre, déséquilibre, multiplicateur 
+MODELE STATIQUE 
+Nous pouvons à présent représenter les deux variables sur leur système d'axes respectifs : 
+
+
+j> SY) 
+
+
+al 
+
+
+Y 
+
+
+> 
+
+
+On constate alors que la vatiable représentée en abscisse de chacun des graphiques est la même, et 
+qu'il est donc possible de déterminer graphiquement la production optimale Y. en réunissant les 
+deux coutbes dans le même plan cartésien : 
+
+
+À S(Y) 
+
+
+SUPPORT DU COURS D'ÉCONOMIE POLITIQUE — © COMITE HEC 2000 Page 63 
+
+
+Mais ce qu'il est plus intéressant d'observer c'est dans quelle mesure cette production optimale Ye 
+réagit à une variation exopène de l'investissement I : 
+
+
+À S(Y) 
+
+
+Cela signifie que pour chaque unité supplémentaire de I, la production sera augmentée de 1/s 
+unités ; il devient donc clair que : 
+
+1/s est ce qu’on appelle le multiplicateur de linvestissement 
+T faut encore remarquer qu'il est tout à fait possible d'adopter une autre approche que celle partant 
+de légalité S = I : on peut en effet désirer prendre comme point de départ le système d'axes suivant 
+pour déterminer, dans un premier temps, la production optimale Y. sans même avoir à s'occuper 
+de la fonction d'épargne : 
+
+
+Page 64 SUPPORT DU COURS D'ÉCONOMIE POLITIQUE — © COMITE HEC 2000 
+
+
+Puisque I est une variable exogène, donc invariante par rapport au revenu, on peut tracer la droite 
+CHI parallèle à la droite C, dont l'intersection avec la droite à 45° nous indique la production 
+d'équilibre Ye 
+
+
+Toujours grâce au même graphique de base, on peut également définir le multiplicateur de 
+l'investissement sans recourir à la notion d'épargne, puisqu'il suffit d'ajouter A7 à C+7 pour 
+constater que : 
+
+
+T E aN N EN 
+
+
+AY-AI 
+AY (ic) 
+
+
+De plus, on rematque que le coefficient vatie entre 1 et l'infini, puisque la pente de C(Y) — 
+
+
+1 
+-0 
+
+
+le coefficient c — est compris entre 0 et 1. 
+
+
+MODELE DYNAMIQUE 
+
+
+Ne vont être données dans cette partie que des indications générales concemant le modèle 
+dynamique sans État, puisqu'une « Note sur le multiplicateur sans Etat» est distribuée dans le cadre 
+du couts et contiendra de plus amples développements, notamment des exemples numériques. 
+
+
+Soulignons tout de même les éléments suivants : 
+
+
+e Le passage à un système d'équations dynamique (C'est-à-dire où le facteur temps 
+commence à jouer un tôle) est pratiquement indispensable, puisque la majorité des 
+fonctions économiques se basent sur un raisonnement inter-temporel (1 suffit de penser au 
+prélèvement des impôts, qui se fait en fonction des revenus antérieurs). 
+
+
++ Certaines de nos fonctions ne peuvent pas et ne seront pas dynamisées (comme par exemple 
+l'investissement, considéré exopène), mais cela n’a pas une grande importance, puisqu'il suffit 
+d'introduire une seule fonction inter-temporelle pour pouvoir parler de modèle dynamique. 
+
++ Une des hypothèses qui sera maintenue tout au long de l'étude des déséquilibres est celle qu'un 
+seul changement intervient à la fois, et qu'une fois qu'il s'est produit, aucun autre ne vient 
+perturber le mécanisme de réaustement; bien entendu, cette hypothèse représente une 
+simplification notoire de la réalité, mais se révèle nécessaire pour une approche 
+compréhensible. 
+
+
+SUPPORT DU COURS D'ÉCONOMIE POLITIQUE — © COMITE HEC 2000 Page 65 
+
+
+3.2.4 L'État et ses multiplicateurs 
+
+
+MODELE STATIQUE. 
+
+
+Après les ménages, les producteurs et la formation de capital, il faut introduire un quatrième agent 
+pour se rapprocher un peu plus de la réalité : PÉtat, qui lui aussi perçoit un revenu (abrégé T 
+comme « Taxes») et se livre à des dépenses G (pour « Govemment expenditures», dépenses 
+gouvemementales). 
+
+
+En Suisse, l'État est en fait une multitude d'agents économiques (administrations fédérales, 
+cantonales et communales) qui ont tous au moins un point commun : celui de ne pas avoir à subir 
+les lois du marché, c’est-à-dire de pouvoir agir de manière contraire à celle de l'économie privée s'ils 
+le jugent nécessaire. 
+
+
+Ces seuls éléments nous suffisent pour instaurer un système de flux minimum comme celui 
+représenté ci-dessous : 
+
+
+Nos égalités sont ainsi modifiées pour tenir compte de ce nouvel agent un peu particulier : 
+
+e Y=C+I+G (donc l'État peut «gonfler» artificiellement son Produit National en 
+augmentant ses dépenses !) 
+
+o Ya = Y-T =S + C, cest le revenu disponible. 
+
+e C =atcYa (la consommation devient fonction du revenu disponible Ya 
+
+Puisque PÉtat est supposé posséder les pouvoirs de modifier année après année l'importance de 
+
+
+ses dépenses ainsi que le montant de ses revenus, nous allons considérer dans un premier temps 
+que G et'T sont des variables exogènes, c'est-à-dire : 
+
+
+G=G e&tT=T 
+I est alors possible d'écrire 
+Y=a+c.(Y-T)+1+G=a+cY-cT+1+G 
+D Y:(-c)=a-cT+1+G 
+EAER EE RE 
+l-0) (A-0) (l-o) (lc) 
+
+
+Page 66 SUPPORT DU COURS D'ÉCONOMIE POLITIQUE — © COMITE HEC 2000 
+
+
+On tire de cette équation les multiplicateurs des différentes vatiables : 
+
+
+dy 1 
+dl (-c) 
+
+
+est le multiplicateur de Pinvestissement. 
+
+
+On remarquera qu'aucun changement n’est dû à la présence de l'État. 
+dY 1 
+
+
+5 est le multiplicateur des dépenses publiques. 
+
+
+Coefficient identique au précédent. 
+dY  —c DEN : 
+To est le multiplicateur des recettes publiques. 
+
+
+Puisque la fiscalité passe non seulement par le revenu, mais aussi par la consommation, on 
+retrouve c au numérateur ; le signe négatif, quant à lui, signifie simplement qu’à une 
+augmentation d'impôts correspond une diminution des revenus, sans blague ! 
+
+
+Quelques compléments valent encore la peine d'être fournis : 
+
+
+Examinons le théorème du budget équilibré de Haavelmo, qui décrit les effets d'une 
+
+
+modification d'impôts compensant exactement une modification des dépenses publiques 
+-=c 1 -=c 
++ E -dT etdY = io -dG+ io -dT (B pour Budget) 
+
+
+A a eaha eae E edp 
+a-c) a-c) a-c) 
+
+
+dY dG 
+
+
+Sii 1 Š 
+ (-c6) 
+
+
+On peut en déduire qu'un budget gouvernemental qui modifie de manière égale ses dépenses et 
+ses recettes n’est pas conjoncturellement neutre, puisque cette modification se répercute également 
+sur le Produit National (le multiplicateur est égal à 1, il rest pas nul } 
+
+
+Le fait de considérer T comme une variable exopène peut paraître une simplification excessive : on 
+peut alors introduire une autre hypothèse un peu plus plausible (mais elle non plus pas totalement 
+satisfaisante) en considérant que le montant prélevé par PEtat dépend du taux d'imposition, donc : 
+
+
+T=t.Y 
+T devient donc endogène, etles multiplicateurs s’en trouvent quelque peu modifiés, puisque : 
+
+
+Y =a+c: (Y-t: Y)+I+G=a+c:Y-c:t:-Y+I1+G 
+>Y. (l-c+c-t)=a+I+G 
+1 1 1 
+= -a+ -I+ - 
+-c+c-t) A-c+c:t) (-c+c:t) 
+
+
+On obtient alors : 
+
+
+dY 1 
+
+
+a aa estle multiplicateur de Pinvestissement lorsque T est endogène. 
+
+
+SUPPORT DU COURS D'ÉCONOMIE POLITIQUE — © COMITE HEC 2000 Page 67 
+
+
+dY 1 
+
+
+16 Uri est le multiplicateur des dépenses publiques lorsque T est endogène. 
+
+
+MODELE DYNAMIQUE 
+
+
+Ici encore, une «Note sur le multiplicateur avec État» distribuée pendant le cours introduit avec 
+soin la dimension temporelle dans le modèle avec État étudié jusqu'ici ; il convient cependant d'y 
+apporter le complément suivant: lorsque par exemple un supplément de dépenses 
+gouvernementales de 200 est constaté (AG=200), on remarque, après rééquilibrage par les 
+multiplicateurs, des déséquilibres sectoriels se compensant (G-1=200; S-I=200). Il est alors 
+possible d'adopter une interprétation financière du phénomène en prétendant que puisque les 
+entrepreneurs demandent 200 de moins que la somme épargnée par les ménages et puisque l'État 
+doit supporter 200 de dépenses non couvertes par ses recettes, le matché prêtera cette somme aux 
+pouvoirs publics, et quainsi ces 200 deviendront l'endettement courant de PÉtat. 
+
+
+3.2.5 Exercices résolus 
+
+
+1. La fonction de demande de biens d'investissements est de : I = 150-5i, où i est le taux d'intérêt 
+en %. La propension marginale à consommer est de 0.75. De combien le revenu d'équilibre 
+change-t-il si le taux d'intérêt passe de 5% à 70% ? 
+
+
+2. Dans une économie fermée sans monnaie, la propension marginale à consommer est de 0.80. 
+L'impôt est de T = 0.25Y. Le pays en question se trouve dans un équilibre avec un déficit de 
+l'Etat Ce demier réduit ses dépenses (G) de 80. De combien le déficit sera-t-il réduit ? 
+
+
+SOLUTIONS 
+
+
+1. On sait que i augmente de 2%, donc grâce à la fonction de l'investissement I = 150-5i, on peut 
+déduire que I diminue de 10. Ensuite c'est une simple règle de trois, il suffit d'utiliser la formule 
+du multiplicateur de I : al 
+
+d (1-0) 
+
+
+. On en déduit une diminution de Y de 40. 
+
+
+et comme c vaut 0,75, on peut désormais écrire: 
+
+
+AY 1! 
+-10 (1-0,75) 
+
+
+2. Ce qui nous intéresse, C'est de trouver l'évolution des impôts. Pour ceci, on va utiliser le multiplicateur 
+des dépenses publiques pour dans un premier temps calculer le AY , puis grâce à ce demier calculer 
+le AT à Paide dela fonction l'impôt. 
+
+
+En plaçant les valeurs correspondantes dans la formule du multiplicateur on obtient: 
+AY 1 
+-80 (1-0,8)(1- 0,25) 
+
+
+ce qui donne AY = -200 . 
+
+
+Le AT s'obtient comme ceci: AT = 0,25* -200 = -50. On en déduit que puisque les 
+dépenses ont baissé de 80 et que les impôts ont baissé de 50, notre déficit s’est réduit de 30. 
+
+

@@ -1,0 +1,9263 @@
+SS N: 
+RAeilc 
+
+
+SAE 
+
+> $ SR 2 
+و‎ 2. 
+Es 
+
+
+POCKET 
+
+
+SKy & Telescope 
+
+
+SKY ATLAS 
+
+
+E 
+
+
+Sky & Telescope’s Pocket Sky Atlas Roger W. Sinnott i Co 
+
+
+1 8 
+E 
+
+
+Fringe of Milky Way 
+Bright Milky Way 
+Chart number 
+
+
+Constellation boundary 
+
+
+Constellation figure 
+Chart number 
+
+
+Sky & Telesco fe's Pocket Sky Atlas 
+
+
+31م 
+ر Stephon's Qitintet‏ 
+
+
+TD N o TT 
+
+
+19 
+“, ‘Sadachbia 
+
+
+AQUARIUS 
+اک‎ 
+
+
+Right-ascension label Declination label 
+
+
+Arrows to adjoining charts 
+
+
+Telrad 
+finder 
+
+
+3 
+
+
+ار ا 
+
+
+گ4 
+کے 
+
+
+Star magnitudes 
+
+
+4 5S © 7 
+
+
+© ê س ۰ @ 9 ® 8 ¥ ټ‎ Fainter star 
+
+
+Angular distance on the charts 
+
+
+۹ 
+
+
+9: 
+
+
+10? 
+
+
+5 
+
+
+0ٌ 
+
+
+Laur wl rn ya bees 7 | 
+
+
+Sky & Telescope’s 
+
+
+POCKET 
+SKY ATLAS 
+
+
+Sky & Telescope’s 
+
+
+POCKET 
+SKY ATLAS 
+
+
+Roger W. Sinnott 
+
+
+Sky Publishing Corporation 
+Cambridge, Massachusetts, USA 
+
+
+Contents 
+
+
+Introduction, vii 
+Bibliography, xi 
+
+
+Guide to Constellations, xii 
+
+
+Best Viewing Times 
+
+
+R.A. Range Evening Midnight Morning Charts 
+(to 3"  Nov./Dec: Oct. Aug./Sept. 110 
+3" to 6^ Jan. Nov./Dec. Oet; 11-20 
+6" to 9" Feb./Mar. Jan. Nov./Dec. 21-30 
+^t 12 Apr. Feb./Mar. Jan. 31-40 
+
+12" to 15" May/June Apr. Feb./Mar. 41-50 
+15" to 1? July May/June Apr. 51-60 
+18^ to 21" Aug./Sept. July May/June 61-70 
+to 0F Oct. Aug./Sept. July 71-80 
+
+
+Close-up Charts, A-D 
+
+
+General Index, xiii 
+
+
+Objects in the Caldwell Catalog, xxiii 
+
+
+Objects in the Messier Catalog, xxiv 
+
+
+Introduction 
+
+
+The Milky Way is portrayed by a simple 
+two-tone scheme in which a darker shade 
+of blue marks the brighter core. These 
+contours are adapted from the first (1981) 
+edition of Wil Tirion’s Sky Atlas 2000.0. 
+
+
+What the Atlas Shows 
+The 80 main charts contain 30,796 
+stars to visual magnitude 7.6, roughly 
+five times as many as you can normally 
+see with the naked eye. Because all 
+these stars are readily visible in a low- 
+power finderscope, they make helpful 
+benchmarks and patterns for “star- 
+hopping” to any object of interest. 
+Double and multiple stars are 
+marked with a horizontal bar. For the 
+purposes of this atlas, stars are consid- 
+ered double if they have a companion 
+brighter than magnitude 10.5 that is 
+resolvable in amateur telescopes within 
+30” of the primary star, or a compan- 
+ion brighter than 8.5 within 2007. 
+Variable stars are shown with an outer 
+ring to represent the star’s brightness 
+at maximum, and an inner dot to show 
+the star’s brightness at minimum (if that 
+minimum is magnitude 7.6 or brighter). 
+Only those stars that vary more than 0.5 
+magnitude are identified as variables here. 
+The selection criteria for nonstel- 
+lar objects depend on the type. Virtu- 
+ally all the galaxies plotted are brighter 
+than visual magnitude 11.5 and globular 
+
+
+1 hink of this as your working 
+sky atlas, the one you carry 
+out to your backyard telescope 
+or pack in luggage for a trip far from 
+home. Today, amateur astronomers have 
+abundant choices in the celestial charts 
+they use. Some come in elegant multi- 
+volume sets, a few have large sheets that 
+unfold, and others run on a computer. 
+But did you ever see a booklet of star 
+maps so handy to use at the telescope? 
+The editors of Sky & Telescope maga- 
+zine don't just write. Like amateurs 
+everywhere, we go out at night to observe 
+stars, planets, the occasional comet, 
+and a profusion of deep-sky sights. In a 
+half century we’ ve published six major 
+astronomical atlases, but this — our 
+seventh — is the only one designed and 
+prepared entirely in-house. We've paid 
+close attention to features our readers 
+have begged for in an atlas over the years. 
+Above all, we wanted this Pocket Sky 
+Atlas to be convenient for use in the field 
+at night. Charts on facing pages form a 
+spread that spans 50° of sky, but you can 
+also fold the book back on its spiral bind- 
+ing and hold it in one hand. For recogniz- 
+ing star patterns quickly, we’ ve added 
+“stick figures” for constellations — the 
+same ones we’ ve used in S&T since 1993. 
+These green lines should help you find 
+your way better than the official constel- 
+lation boundaries (finely dotted lines). 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+applied by English astronomer John Flam- 
+steed early in the 18th century (though 
+many Flamsteed numbers for stars fainter 
+than magnitude 5.5 are omitted to avoid 
+clutter). Some special-interest objects 
+have an astronomer’s name and number 
+attached, such as the fast-moving stars 
+Groombridge 1830 and Lalande 21185. 
+Variable stars are marked with an 
+upper-case letter (R through Z), two let- 
+ters (such as UV or AD), or V followed 
+by a number. The best-known double 
+stars have their own special nomen- 
+clature, in which the prefix indicates 
+the discoverer. The most common of 
+these are Z, for Wilhelm Struve; OZ, 
+Otto Struve; h, John Herschel; A, James 
+Dunlop; and §, S. W. Burnham. 
+Throughout the atlas, ronstel- 
+lar objects are labeled in italics. Most 
+nonstellar objects are known by more 
+than one designation, but just one is 
+given in this atlas. The 109 objects in 
+Charles Messier’s famous deep-sky list 
+have the prefix M, and this designation 
+takes precedence over all others. Other- 
+wise, by far the most common numbers 
+are those from ]. L. E. Dreyer’s New 
+General Catalogue (NGC) of 1888 or 
+Index Catalogue (IC) of 1895 and 1908. 
+We omit the prefix NGC throughout. 
+When an object has no M, NGC, or 
+IC number, some other designation is 
+given. For open star clusters, a frequent 
+prefix is Cr (Collinder), Tr (Trumpler), 
+or Mel (Melotte). Many bright nebulae 
+have the prefix Ced (Cederblad), vdB 
+(van den Bergh), or Sh2 (Sharpless). Dark 
+nebulae often have an LDN (Lynds) or B 
+(Barnard) number. In the case of plan- 
+etary nebulae, PK means Perek-Kohoutek. 
+While numbers from Patrick Moore’s 
+popular Caldwell catalog do not appear 
+
+
+viii 
+
+
+clusters brighter than 10.5. Planetary 
+nebulae, whose light is typically more 
+concentrated and hence easier to see, 
+are included if brighter than about 12. 
+The light of an open star cluster tends to 
+be spread over a generous patch of sky. 
+Nearly every cluster we’ ve included has 
+an overall brightness exceeding that of 
+an 8th-magnitude star, but a few dozen 
+fainter clusters are included because they 
+are rich or compact and just as easy to see. 
+The outlines of most bright nebulae, 
+supernova remnants, and dark nebulae 
+have been adapted and simplified from 
+those drafted by E. Talmadge Mentall 
+for the Millennium Star Atlas. Some of 
+these objects, like the magnificent Simeis 
+147 at the Taurus-Auriga border, are 
+difffcult or impossible to see visually but 
+rewarding to capture photographically. 
+We decided to include all objects 
+in the Astronomical League’s popu- 
+lar Herschel 400 observing list, even 
+though a few of them would have been 
+rejected by the selection criteria out- 
+lined above. For a special observing 
+treat, try hunting down some of the 55 
+carbon stars identified by “(c)” in the 
+atlas. Their vivid red hue can be quite 
+striking in a large amateur telescope. 
+For more information about deep- 
+sky objects of all kinds, and astronomy 
+in general, consult the books and 
+links in the Bibliography on page xi. 
+
+
+Understanding Labels 
+
+Many bright stars have a traditional 
+
+name like Betelgeuse or Albireo. A larger 
+number carry a Greek letter assigned by 
+German cartographer Johann Bayer in 
+1603, or perhaps a roman letter (especially 
+in the southern sky). For important stars 
+not identified this way, we use the number 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+much-loved regions of the sky are just 
+
+as well shown, you might wonder, “How 
+
+could they be so lucky?” That's another 
+
+secret of our chart layout! Rather than 
+
+slice up the sky according to a rigid, math- 
+
+ematical plan, as in other atlases, we freely 
+
+shifted the centers of individual charts 
+
+a bit if it would help to keep important 
+
+star patterns whole (while maintain- 
+
+ing sufficient overlap between charts). 
+Some popular but very congested 
+
+regions of the sky are shown in more 
+
+detail on four close-up charts follow- 
+
+ing Chart 80. These are the Pleiades, 
+
+Orion’s Sword, the center of what has 
+
+been called the Realm of Galaxies in 
+
+Virgo, and the Large Magellanic Cloud. 
+
+
+How This Atlas Came to Be 
+In the spring of 2000, fresh back at 
+S&T from the Texas Star Party, Gary 
+Seronik got the ball rolling by propos- 
+ing a small-format version of Sky Pub- 
+lishing’s best-selling SKy Atlas 2000.0. 
+Within a few months he had gener- 
+ated test plots and convinced himself 
+that, despite early doubts, we wouldn't 
+have to give up a lot of faint stars and 
+deep-sky objects, nor carve up the sky 
+into chunks so small that the atlas 
+would lose its usefulness in the field. 
+Independently, Joshua Roth was 
+showing other editors his “dissected” 
+copy of Sky Atlas 2000.0. As we kicked 
+ideas around, I recalled my earliest days 
+on the staff and a half-serious comment 
+by then-editor Joseph Ashbrook. Refer- 
+ring to a popular book-format atlas of 
+the time, he said it would benefit greatly 
+by having its numerous pages of printed 
+tables and reference material excised, 
+leaving just the handy set of charts! 
+Soon Richard Tresch Fienberg, Tony 
+
+
+in the atlas itself, their equivalent des- 
+ignations and chart numbers can be 
+found in the special index on page xxiii. 
+
+
+Chart Arrangement 
+
+A novel feature of the atlas is its layout, 
+illustrated on the inside back cover. 
+Imagine the sky divided into eight gores, 
+or lunes, running from the north celes- 
+tial pole to the south. Each gore makes 
+up a section of this book and covers 
+
+a wide swath of sky passing directly 
+overhead at a specific season of the year 
+and time of night — as summarized on 
+the Contents page and on the first page 
+of that section. Therefore, the charts 
+you'll find most useful on a given night 
+tend to be close together in the atlas. 
+
+Within each section, chart numbers 
+increase from north to south. From sec- 
+tion to section, they increase from west 
+to east. There are 10 charts per section. 
+Notice that each north-circumpolar 
+chart has a number ending in 1, and each 
+south-circumpolar chart has a number 
+ending in 0. Any chart that ends in 4, 
+
+5, 6, or 7 contains part of the celestial 
+equator. Each chart has blue arrows in 
+the margins, telling you the chart num- 
+bers of immediately adjacent regions. 
+
+All charts include some of the sky 
+shown on adjoining charts, and between 
+sections this overlap is especially generous 
+in the polar regions. If an object lies near 
+the outer margin on one chart, chances 
+are excellent it will be well inside the 
+margin on some other chart. Check the 
+General Index on page xiii to find all the 
+charts on which a named object appears. 
+
+Notice that the Big Dipper (Chart 32), 
+Gemini (Chart 25), and the Great Square 
+of Pegasus (Chart 74) are shown in their 
+entirety. When you see how many other 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+and together they crafted the beauti- 
+fully finished charts you see here. With 
+valued input from Sandra Salamony, 
+Gregg also designed the book, inside and 
+out. Derek W. Corson, Sally MacGil- 
+livray, and Dominic Taormina handled 
+countless administrative and production 
+details and coordinated the printing by 
+DS Graphics of Lowell, Massachusetts. 
+If you have any kind of telescope, 
+
+you must have a first-rate sky atlas or 
+you will never get very far in astronomy. 
+Other fine atlases exist, but we think 
+this one may come closest to meeting 
+your night-by-night needs. 
+
+Roger W. Sinnott 
+
+
+Flanders, and Alan M. MacRobert 
+
+— experienced observers all — joined 
+our brainstorming sessions. Sky Pub- 
+lishing’s Books & Products team of Paul 
+Deans, Benjamin F. Jackson, and Kerri 
+A. Williams launched the project in 
+earnest with the enthusiastic support 
+of president/publisher Susan B. Lit. 
+
+I went to work tailoring the magazine's 
+star-charting software to the needs of 
+this project and refining the selection 
+criteria for stars and deep-sky objects. 
+
+As soon as I could generate the actual 
+computer plots, Gregg Dinderman 
+brought cartographer Martin Gamache of 
+Alpine Mapping Guild in on the project, 
+
+
+Bibliography 
+
+
+Strong, R. A., and R. W. Sinnott, Sky Atlas 
+2000.0 Companion, 2nd edition, Cam- 
+bridge, MA, 2000: Sky Publishing Corp. 
+and Cambridge University Press. 
+
+
+Tirion, W., B. Rappaport, W. Remaklus, M. 
+Cragin, and E. Bonanno, Uranometria 
+2000.0 Deep Sky Atlas and Deep Sky 
+Field Guide, 3 vols., Richmond, VA, 
+2001: Willmann-Bell. 
+
+
+Tirion, W., and R. W. Sinnott, Sky Atlas 
+2000.0, 2nd edition, Cambridge, MA, 
+1998: Sky Publishing Corp. and Cam- 
+bridge University Press. 
+
+
+Helpful Links 
+
+
+Astronomical League, The Herschel 400 
+Club Observing List, astroleague.org/ 
+al/obsclubs/herschel/hers400.html 
+
+
+Mason, B. D., G. L. Wycoff, and W. 1. Hart- 
+kopf, Washington Double Star Catalog, 
+ad.usno.navy.mil/wds/wds.html 
+
+
+Night Sky magazine, NightSkyMag.com 
+
+
+Sky & Telescope magazine, 
+SkyandTelescope.com 
+
+
+Burnham, R., Jr., Burnham's Celestial 
+Handbook, 3 vols., New York, 1978: 
+Dover Publications. 
+
+
+Delporte, E., Délimitation Scientifique des 
+Constellations, Cambridge, UK, 1930: 
+Cambridge University Press. 
+
+
+French, S., Celestial Sampler, Cambridge, 
+MA, 2005: Sky Publishing Corp. 
+
+
+Harrington, P. S., The Deep Sky: An Intro- 
+duction, Cambridge, MA, 1997: Sky 
+Publishing Corp. 
+
+
+Hirshfeld, A., R. W. Sinnott, and F. Och- 
+senbein, Sky Catalogue 2000.0. Volume 
+1: Stars to Magnitude 8.0, 2nd edition, 
+Cambridge, MA, 1991: Sky Publishing 
+Corp. and Cambridge University Press. 
+
+
+Hirshfeld, A., and R. W. Sinnott, eds., 
+Sky Catalogue 2000.0, Volume 2: 
+Double Stars, Variable Stars and Non- 
+stellar Objects, Cambridge, MA, 1985: 
+Sky Publishing Corp. and Cambridge 
+University Press. 
+
+
+Houston, W. S., Deep-Sky Wonders, Cam- 
+
+
+bridge, MA, 1999: Sky Publishing Corp. 
+
+
+O’ Meara, S. ]., The Caldwell Objects, Cam- 
+
+
+bridge, MA, 2002: Sky Publishing Corp. 
+
+
+and Cambridge University Press. 
+
+
+O’ Meara, S. ]., The Messier Objects, Cam- 
+bridge, UK, 1998: Cambridge Univer- 
+sity Press and Sky Publishing Corp. 
+
+
+Sinnott, R. W., and M. A. C. Perryman, 
+Millennium Star Atlas, 3 vols., Cam- 
+
+
+bridge, MA, 1997: Sky Publishing Corp. 
+
+
+and European Space Agency. 
+
+
+Guide to Constellations 
+
+
+chart(s) on which the constellation, or at 
+least an important part of it, is shown. 
+Note that Serpens has two sections. 
+
+
+Orion (Ori), 14, 16, B 
+
+Pavo (Pav), 70 
+
+Pegasus (Peg), 74, 75 
+
+Perseus (Per), 2, 13 
+
+Phoenix (Phe), 9, 78 
+
+Pictor (Pic), 18, 29 
+
+Pisces (PscC), 5, 74 
+
+Piscis Austrinus (PsA), 76, 77, 79 
+Puppis (Pup), 26, 27, 28, 29 
+Pyxis (Pyx), 26, 28, 39 
+Reticulum (Ret), 19, 20 
+
+Sagitta (Sge), 64 
+
+Sagittarius (Sgr), 66, 67, 68, 69 
+Scorpius (Sco), 56, 58 
+
+Sculptor (ScD), 7, 9, 78 
+
+Scutum (Sct), 67 
+
+Serpens Caput (Ser), 55 
+Serpens Cauda (Ser), 65, 67 
+Sextans (Sex), 36, 37 
+
+Taurus (Tau), 14, 15, A 
+Telescopium (Tel), 68, 69 
+Triangulum (Tri), 2, 4 
+Triangulum Australe (TrA), 60 
+Tucana (Tuc), 10, 80 
+
+Ursa Major (UMa), 31, 32, 33, 43 
+Ursa Minor (UM), 41, 51 
+
+Vela (Vel), 28, 39 
+
+Virgo (Vir), 44, 45, 46, 47, C 
+Volans (Vol), 30 
+
+Vulpecula (Vul), 62, 64 
+
+
+Cygnus (Cyg), 62, 73 
+
+Delphinus (Del), 64 
+
+Dorado (Dor), 18, 20, D 
+
+Draco (Dra), 41, 42, 51, 52, 61 
+
+Equuleus (Equ), 75 
+
+Eridanus (Eri), 6, 16, 17, 19 
+
+Fornax (For), 6, 8, 17, 19 
+
+Gemini (Gem), 23, 25 
+
+Grus (Gru), 78, 79 
+
+Hercules (Her), 52, 54 
+
+Horologium (Hor), 8, 19 
+
+Hydra (Hya), 24, 26, 36, 37, 39, 
+46, 47 
+
+Hydrus (Hyi), 10, 20 
+
+Indus (Ind), 68, 79, 80 
+
+Lacerta (Lac), 72, 73 
+
+Leo (Leo), 34, 35 
+
+Leo Minor (LMi), 33, 35 
+
+Lepus (Lep), 16 
+
+Libra (Lib), 46, 57 
+
+Lupus (Lup), 48, 59 
+
+Lynx (LYN) 22,23 
+
+Lyra (Lyr), 63 
+
+Mensa (Men), 20, 30, D 
+
+Microscopium (Mic), 68, 79 
+
+Monoceros (Mon), 25, 27 
+
+Musca (Mus), 40, 50 
+
+Norma (Nor), 58, 59 
+
+Octans (Oct), 10, 60, 70, 80 
+
+Ophiuchus (Oph), 54, 56 
+
+
+After each constellation’s name is its 
+standard three-letter abbreviation (in 
+parentheses). This is followed by the 
+
+
+Andromeda (And), 3, 72 
+
+Antlia (Ant), 37, 38, 39 
+
+Apus (Aps), 40, 50, 60, 70 
+Aquarius (Aqr), 75, 76 
+
+Aquila (Aql), 64, 65, 66 
+
+Ara (Ara), 58, 60, 69 
+
+Aries (Ari), 4 
+
+Auriga (Aur), 12 
+
+Bootes (Boo), 42, 44, 53, 55 
+Caelum (Cae), 18 
+Camelopardalis (Cam), 11, 21, 31 
+Cancer (Cnc), 24 
+
+Canes Venatici (CVn), 32, 43 
+Canis Major (CMa), 27 
+
+Canis Minor (CMI), 25 
+Capricornus (Cap), 66, 68, 77 
+Carina (Car), 28, 30, 39, 40 
+Cassiopeia (Cas), 1, 3, 72 
+Centaurus (Cen), 48, 59 
+Cepheus (Cep), 71, 73 
+
+Cetus (Cet), 6, 7 
+
+Chamaeleon (Cha), 30, 40, 50, 60 
+Circinus (Cir), 48, 50, 59, 60 
+Columba (Col), 18, 29 
+
+Coma Berenices (Com), 43, 45, C 
+Corona Australis (CrA), 69 
+Corona Borealis (CrB), 53, 55 
+Corvus (Crv), 47 
+
+Crater (Crt), 36 
+
+Crux (Cru), 38, 49, 50 
+
+
+Greek Letters on Charts 
+
+
+liant star is often called a, but there are 
+exceptions. For example, Gemini’s bright- 
+est star is Û and that of Octans is V. 
+
+
+p Rho | Phi 
+
+6G Sigma xı Chi 
+
+Ê Tai y Psi 
+
+uv Upsilon ® Omega 
+
+
+Ll lota Vv Nu 
+
+K Kappa 2 
+
+A Lambda o0 Omicron 
+|} Mu TF Fi 
+
+
+xii 
+
+
+By tradition, the bright stars in each 
+constellation are marked with lowercase 
+Greek letters. A constellation’s most bril- 
+
+
+o Alpha E Epsilon 
+6 Beta ¢ Zeta 
+
+¥ Gamma n Eta 
+
+6 Delta 0 Theta 
+
+
+Charts 1-10 
+
+
+Right Ascension OF to 3" 
+
+
+This section is highest in the night sky 
+around these times: 
+
+
+Evening: November & December 
+Midnight: October 
+Morning: August & September 
+
+
+Sky & Telescopes Pocket Sky Atlas 
+
+
+Chart Legend 
+
+
+-@- Double star Open star clusters Galaxies Bright nebulae 
+
+
+y0 
+
+
+: 100' x 20' (to scale 
+9 Variable stars 50' (to scale) <20" \ ( ) (to scale) 
+
+
+x Special object Globular clusters @® 40' x 30' (to scale) 
+
+
+@ 9 >20 
+
+
+Dark nebulae 
+
+
+-- Reference point 50' (to scale) <20' (to scale) 20 
+
+
+Planetary nebulae 
+
+
+- Fainter star © 0 
+<20" 
+
+
+Star magnitudes 50' (to scale) 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+11h 12h 13h 14h 15 16h 17h 
+aT 
+18h 
+؟‎ 2 19h 
+‘2336 ° 2300 ا‎ . 
+2 2 e 22 6B 5 0 ER Pole 
+CAMELOPARDALIS Ti e : 
+-» ê 0 : 9 e e ٠ 
+۰ 3 ° n 188 AR 
+E 211 
+. Kiel460 ° /CEPHEUS . 
+5ر‎ 
+
+
+gC 5 
+l896 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+4h 3h 
+1 1501/ ® . ٠ 
+E MM ٍ E 2 E 
+: ' e 
+. CS vB 148238: Ph 896 654 
+۳ ¢ 8 1C 1805 ۶ 63 
+"1 B12 £88/9/11/13/ . „, VB 15 2 
+CAM ELO PA RDALIS ; ۳ 
+CES E Stock 23; 
+a e $220 
++50° 4 9 ل‎ 
+: 2 i 144 ۰ 0 
+
+
+© 
+513 4 =A 
+
+
+ee 0 : 
+۶ Sls 
+°‘ ( 
+EDE EAD ۰ 49 
+. ANDROMEDA . 
+Wr 0 ۰ 
+. روم‎ 1 
+
+
+Sky & Telescopes Pocket Sky Atlas 
+
+
+oh 23h 
+
+
+4° "` 7538_7510 و‎ 6 
+2 PARE E ۾ پاد‎ 
+9 KN N 
+6 
+`> LACRA 
+٠ ا چ‎ 
+M103 ا‎ 
+„× 0 
+MH „é457 ° ل‎ 
+/ | qV465 ° e 
+Sh2-188 _ ., ® 
+2 ۰27 0 <7 
+۵ . ۰. e 
+: ۹ اا وا‎ 1 E 
+a. ۰ ۰ ©6 ۰ 
+2: . ٠ 4 ٔ 
+8 
+e ۰ -«- 2 
+0 ۰. ° © © 
+۰ ٠ = 7 o TU 
+» ٠ ۰ ب‎ ۰ 
+» و‎ “0 
+1 F147 
+5 4 1 4 
+( م‎ 
+۰ © 
+OG NR N ۶ ˆ Blue 
+۲ 49 TT E 
+E EN ALN IE e / 
+. 4 ا‎ 
+۰ ن‎ © gg © ۴ ° 07640+40° 
+14 . 
+` ن گے‎ , Andromeda 
+Kk Galax 
+. 0 M10 
+
+
+© -» 
+
+
+ANDROMEDA 
+
+
+رچ 
+
+
+A 
+
+
+-». © 
+
+
+” PIs „e Alphera ” 
+ا‎ : PEGASUS 
+7741 
+
+
+Sky & Telescopes Pocket Sky Atlas 
+
+
+Y PERSEUS 
+
+
+e 
+ERIDANUS °‘ 
+
+
+3h 2h 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+7741 ¬ ا ° اه ټ 4ة 
+0 ت ۰° ۴ : .۰ : 2 e ٥‏ 
+لام i‏ 224 . ا 
+
+
+ê I IF 3 8 I * *| pECASOS 
+
+
+20°+ : | ا 
+0 ا n‏ کو 2اه e‏ 
+2 ° © 
+e . e‏ ۰ 0 
+> : : » ۳ ے94 
+OZ 20 ° . TV 1 8‏ ۰ 9 8 
+e © 0 © : ٠‏ 
+ي 7814 : : : . 4ے ۰ " 
+r : | Algenib‏ : : : 
+M74 E ٠ e e‏ 
+۹ ۰ 2 1 
+e Tr 0‏ ¢ 
+٤ 58 8 82‏ ۰ 
+8 : 4ي . ٠ a‏ 0 
+ی 8ر > 2 r‏ 
+10+ 8 2 ب 
+© ن ا 0 ۰ 
+اه وو : ° Gs PISCES‏ 3 
+E : 4g K* :‏ 
+e‏ 0 | .۰ کد 
+r 20° 8 .‏ .° 
+® 
+. | 5 € ® 9 
+٤ ۴‏ > ۳ 0 2138 
+ا 
+ا 
+a‏ .80 1 
+[ ی 8ے ا 
+. : و کک ® 95 
+. : 08 .۰ : 
+ر 3 6 89 20ى 2 
+ني N oy e reas e ۰ e ic‏ 474 و R‏ 
+e E‏ ا و و ی ی 0 E‏ 
+a; Equinox‏ : : 3ا6 € " : 
+0° : » 
+a 0°‏ ۰ € 428 : 
+O : ۴ a‏ . . 
+»© ’6 5 42 2 ا 8 
+Cet‏ 5/„. . . 
+e 6 |.‏ . 6 4 2 
+هة 4 e e‏ 
+e. ۴ e. ۰ EF 29 7‏ © 2 
+e i ۰.‏ ا 39 e‏ 
+© » »© ° 
+33 ° 8 ج 2 
+SEs‏ چ 0 : e‏ 8 م25 ۰ 
+
+
+Sky & Telescopes Pocket Sky Atlas 
+
+
+3h ْ 
+| . 8 ۰ : 
+ف‎ . 1 : .& @Alrescha a: 
+٠ © © 1073 
+3 ۰ 1087 
+TRO r 
+. ۰ 8 
+|e 
+© 5 
+2 © 
+
+
+ees 
+
+
+1300 
+—20° og— 0 1 E 
+
+
+30° : 
+
+
+۰ ۰ 1 
+
+
+0 e 5 2 ۸1 
+5 FornQax Dwar @®° e 
+1 ٤ 
+2 1آ‎ ٠ 
+3 
+
+
+۱4 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+1h Of 
+520 ¬ OZ 18. 0o 8 
+ا ي‎ : : 
+R ۹ 474 ` ۰ PISCES e E, 8 . 2 
+N E ا‎ E, FA : 
+هة‎ e . 
+® e 
+Vernal 
+Equinox 
+Oo 
+@ 
+کک ا‎ 0° 
+کک‎ 
+e Ri 
+27: 
+. 8 9 
+© 10 
+7 
+
+
+Ced 2118 
+° R 
+
+
+* 9 1044 
+7 103 
+e 7 106 ۾‎ 
+: o. @ 
+5 ا‎ 108 
+„27 
+: ~20 
+
+
+1h 
+
+
+2h 
+0 3 ean E 
+۰ "6136 
+0» 
+7 8 
+a 1 
+" e 2 
+e ۶ 
+e 5 
+. © 
+۸e 
+
+
+2h 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+١ 4Ca mar : 
+
+
+" » #HORBEOEION™ A" 
+ا٤194 وہر‎ 
+1 Bé 
+RA. 9 : 
+. 3 IW 
+
+
+RETICULUM 
+
+
+8 
+
+
+4 ERIDANUS\Y 
+187° 
+
+
+I. 
+
+
+1427.8 چ‎ 
+1404 | K5 
+36s RS 
+
+
+-40° 
+i a 
+1527 
+-50° 
+e 
+
+
+1533.. 4„ 15538 ۵ھ 1617 
+6` 0 
+
+
+َ 96 
+| 1543ى 1574و 
+
+
+„./ DORA DO: E 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+1۴ O 
+I LO © e » n 
+و4 © ا ا‎ e 
+2 E 8 . 
+6 ۵ a CETUS 
+28g, ۹ک‎ e e 3 
+@ 5 e ۰ e . 
+south . ا‎ 2 
+Galactic Pole “ e 
+0613 û ٠ 150 ° 
+a ٠ O. ا‎ © 
+@ € 
+® e ۰ " ه‎ . 8 5 . 
+: : 5 29ى‎ ۰ 5 
+R : 
+oR() 8 Blanco 1 
+2 - Sculptor Dwarf . 
+. 2 9% 
+. 14 : -30 
+: „ SCULPTOR ° 3 i 
+آ چ 2 ۴ ۴ د‎ ۰ 0 
+@ ۰. 
+: 0 
+: : 30 1 : > 
+EES E 0 م2(‎ ۰ 
+® ° اه‎ 3 
+C5325: 0 
+e e 5 kK -40 
+م‎ ° 
+7590 
+2 2 
+5 75522 
+“` 753° © 
+کو‎ ۰ J 
+7496 
+ GRUS 
+e 
+ر‎ 50° 
+۰. ع‎ 
+eK ي‎ 
+اه‎ ° 
+°DM 
+® © هھ‎ 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+, A5 = p Eri 
+Achernar f: : ٣ 
+
+
+SRN, 
+AAP SDE ED A EET N OL TENORS © 
+I ECO TL aa T۸۹ GT ag 
+NEN yg oS WNW Û E E Sen, 
+0 
+
+
+۰. ope 
+¥ : 
+
+. 
+
+2 . 8E : ۰ 
+8 / : 
+8 
+4 2 ۴ 
+ 104=47 Tuc ° 9» 
+: ا‎ Small 5 : 3 cC 6 
+70°. < ا‎ 0 e 
+: INDUS 
+.۷ 
+ر‎ 
+۰ ۰ 1 ت‎ 1 : 
+. eé. 2 1 e e r . 8 6 . 
+E ك ن ر‎ 
+e 2 . 4 
+۰ ّ ٣ 2 5 e ر ا‎ 
+E E N e a ۴ | 
+. 0 e ® 0 5 36 lL 8 @ 
+
+
+gh 1 MENSA 0 n 2 و‎ 
+
+
+۵0 
+: South Celestial Pole 
+٠ : 8 ° 
+
+
+CHAMAELEÖON 
+
+
+Charts 11-20 
+
+
+Right Ascension 3" to 6" 
+
+
+This section is highest in the night sky 
+around these times: 
+
+
+Evening: January 
+Midnight: November & December 
+
+
+Morning: October 
+
+
+1 ا‎ ١ 
+۳ Ne 3 1 
+ن ا‎ 
+| 
+72 73| 62 
+۰ مر‎ : 
+| : 0 
+4 CNN VUS i 
+ا‎ U 
+E? 
+PFCA SS 
+JT 7S6 
+ا ر‎ Atal FLA . / 
+ا‎ 2 
+OS 2 E 
+
+
+0 
+ref IA RID 
+۸ e 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+Chart Legend 
+
+
+-@- Double star Open star clusters Galaxies Bright nebulae 
+
+
+9 
+
+
+100' x 20' (to scale 
+9 Variable stars 50' (to scale) 220 \ ( ) (to scale) 
+
+
+x Special object Globular clusters @ 40' x 30' (to scale) 
+
+
+@ 9 >20 
+
+
+Dark nebulae 
+
+
+-- Reference point 50' (to scale) <20' (to scale) <20' 
+
+
+Planetary nebulae 
+
+
+- Fainter star @ 4% 
+<20 
+
+
+Star magnitudes 50' (to scale) 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+13 1a1 15h 16h 17h 18h 19 201 
+
+
+EHR gd 
+E TF Ma DARA 
+
+
+ا ۾ ° 3 ا 8 ٤‏ . ؟ 
+e‏ و ا * : a e‏ 
+22 ا  @‏ 
+
+
+8 ا‎ ٍ : 
+!" e, e North Celestial PolBG i: ت‎ 
+N ٠ AR 2 > 
+: . . 23h 
+9 e © SE ۰ 
+a2 A ® 4188 e. ۰ | 
+
+
+CEPFREUS 
+
+
+. “ 0 . 1 ص‎ 0 N 
+a e, 1 و اء‎ ST 
+- ا‎ 
+TORN ١ 
+
+» e 1 
+
+e ° 0 9 ® e 
+
+RV ر :9 ؟‎ 
+e ° a 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+6h 5 
+a 2 SORT 
+e YZ948 e 17 ا‎ 
+و : ا‎ 
+OZ 159 ND [ . ° 
+* 8: 2 0 e e 
+0 8 9 37" . : 8 
+.. . + CAMELOPARDALIS ° ° 11 a 
+: وه هه‎ : 1 . Ol 
+e و16‎ ˆ 
+: e PK SFI : lT 
++50° ب‎ e: 8 
+
+
+ORO 
+
+
+Sacre sesesonsnosss 
+
+
++20° 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+a 13 
+
+
+4h 2h 
+3 ا1802 ۲ د‎ e 7 
+٠ )لاہ‎ °) OR EASSIOPEIA 
+1502 KE MK TF ٤ ٤ 
+ا‎ O) * Cascade e: و‎ 8. Double ٤ ٠ 
+٠ -@ : 86 ۰ e . e 
+e. s01 ۰ 2400 0 SOCK 23 = Pa 0 ter ا 1 ا‎ 
+: : ۷ B | . 7ى‎ 84 2 C44 > 
+۰ ۰ قا‎ ® : e U ۰ 
+ّ VdB 15S ` e 4 DM 9, 
+RX ه‎ . 0 n r2 جد‎ 
+& * 
+a RV 2 -@. 2 © ® 
+۰ © 2 ELE ٣ اگ‎ ۰ 
+= > ”م‎ ۴/443 . e ll 
+BI2. 0 ° ¥ TT . 
+2 E OS 331 ِ ٤ 
+۰ © 0 N 1 8 e 
+HA X ا‎ o ر و‎ 64 
+‘۰ 1528 1 ° 6ے‎ 2 ®» 
+-. O0 @ ۰ ا 0 س‎ ۹ e 1 V370° < 
+1545 ۵۸ | 43۸ : \ 
+6 A4 . 
+1513 0 . e ° و‎ 0 e 
+ل‎ ۰ +“ . W e60 
+1 2 © ° ® و.‎ O 124 3, 6° »۾‎ ۷۷ 
+.‘\ANDROMEDA’ 
+48 8 
+EL 1و8“‎ 
+PERSEUS +0 
+2 E 
+p- 5 ٠ i e : ۰ 
+bs“ IC ° 
+ê © 8 ۰ ۳ e : 0° 0 
+م52‎ 5 2 e 2 4م‎ ٠ a 
+cT € OZ 5377” rR 1 
+. .۰ وا‎ 
+e 50 9 32 + اا‎ 
+۰ ۰ OL 531 NES 6ً 31 ورو‎ 
+e _1_ 9 1 285 ٠ 
+1579 1 „. Menkib „C351 ٠ 
+۴ 8 ۰ ‘e 2 e 
+و‎ 4 © 425 
+420: ù LDN 1470 
+e . ۹ ٠ ۳ Atik 
+^ CIC. EEE 
+X E 
+ق‎ OZ 77 Oh e 
+1514 
+لام‎ ۳ 
+٤ 359 ن‎ TAURUS * 
+٠ "| 1 ۰ 2 
+e IC 0 1 ۰ e 
+0 H ۰. ٠ Ear 42ے‎ 8 4 
+۸ [C360 28ہ‎ Pleiades « . 
+ا‎ 3 36 M45 ° م‎ |20۶ 
+4h 3h 
+
+
+۹4 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+ے4 
+
+
+TE 
+
+
+5 ` S2231 : 
+: . 3872 | MM N 
+lc ° CO 1۹ h2 و235‎ 
+
+
+AURLGA 
+
+
+woes 
+
+
+` 59 
+
+OH ا‎ e 
+: e Co ۰ 
+
+: 78 e.AR 
+c40 \ “ig 
+UV "1893" 4 
+
+
++30° 
+, AB —g" 
+2 8 
+
+
+‘eccrine teuaauunnsacserernnesunaajcceceecsse 
+
+
+Simeis 4 Elnat 
+
+
+GEMINI س ا‎ ِ 
+e ٤ 1 ٍ E749 ۰ 
+12444 £89. M35 ۰ 118 
+
+
+e TAURUS 103 
+
+8 121 ا 
+i ECLIPTIC 80° %‏ 
+EET j‏ 1 : 
+
+
+O RE) B e 
+e. 1 Sh2-247 Crab Nebula ° 109 n 
+ا‎ TV ۳ E E + B1 4 و‎ 1 
+
+
+LoWer's Nebula 
+
+
+| ٠ 
+
+
+: ۶ ! ۰ ۹ ۰ . 
+٠‏ 7 2169 و ا 
+13 : ٍ 1۹و 473 ى أ 
+
+م 134 “e‏ ل 
+e Tl HL‏ 
+REY‏ 1 4 
+E ۰‏ : | 
+ھ7 | SS E‏ 
+
+ES 
+
+. : © 
+‘MON, 
+آه‎ 1 e. 
+
+
+6ي 
+
+
+0° ۰ 
+
+
+SKky & Telescope’s Pocket Sky Atlas 
+
+
+4h 3h 
+„AW ك‎ California 0 | PERSEUS ك‎ 
+nenn; ٍ 4 E 
+: 1579 „  Menkib ¢ e : 
+ٍ ‘© 8 ۰ 2425, 
+ا‎ + 54 ۰ ۰ ‘e ن ه‎ 
+۰ : 8 . 40 
+: به‎ 42 : 2 
+٠ RS Û C348 . # 7# 
+: . E DT ŞO mde اا‎ 
+: 9 OZ E1 ا‎ O KE داي‎ ET 
+۰ ۰ e e a. 
+: 0 vé 
+vdB.29 ET : 6 
+ر © : ك‎ e 
+۰ el ٠ : 5 ٠ 
+٣ /C 359 : 
+۰ mH » . E e 6 چ‎ 
+۰ آي‎ e e ° 
+۰ 0 | 
+4 1156 
+ٌِ S-360 "„. 342 ۰ ARIES 
+.. ۰  * Pleiades’, ° 5 
+ت ڪا‎ 
+3 e ۰ 
+و و‎ 
+rc SS = © . 
+ET 
+TAURUS ۰° i ت‎ 
+
+
+٣ 0 2 ددي‎ : e ° 
+ERIDANUS : ٠ 
+1637 ٩ 1 : ی‎ 2 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+1 د‎ vdB 49 ۰ه کا‎ 
+أذ‎ A is: IS. 
+N «. N ORION ie. n5 ° 
+‘9 2 6 
+EE دو‎ .* WA * °. 
+. . -e ھا‎ 5ë 8 E ٤ . 0 @ 
+۱ ۴ @ 9: 8 ٍ n 
+^ : 0 "xan 9 ٣ 
+0 : @22 e ٠ ۰ . E 
+e E 
+5 
+
+
+0 Barnard’s Loop 
+© 2 ° 
+
+
+SE (Kihilam °. 
+
+
+۰. 0 AEE : e 
+I. e` ¢zAlnitak ‘\ . l٠ 8 
+IC 434 FT 6 ي۰‎ ll a ا کے‎ 
+: mM VY 
+LL 8 2 0ے‎ 
+eT o 2 : E. ° :P@ e, ےh‎ ˆ 
+° %5 + Da e? © >. 
+0 ۰ e: E 8 
+1 Witch Head Nebula ° , 
+
+
+لام :. 2 1 
+
+
+»- 
+
+
+ٍ ل‎ 22170 | e ل‎ 
+4 N e و لے 22ى‎ C28 : 
+NG: E E r کے‎ : 1 
+7 4 ٠ : Rigel B : = ا‎ : 
+1  MONOCEROS:, ° 2 : 
+Fg la, CC FEET 
+° O: o © د و‎ Pp: ب‎ aK : ERIDANUS 
+10 ا‎ 2 E RS : : 5 16° Rx : 5 . 6 
+a -@®- e ° ® ۰ 
+ax aC ا و کوت ا د‎ ; 
+: ۰ ر‎ ١ ا‎ : 2 
+e „ /MCG-2-15-11 B e Hind's : ۴ 
+SS . „_\ | ° ° R(c) Crimson Star 
+0 ES \ |e 1832 e 
+2 a SEF ٠ . 1 8 60 
+٠© 1 2 ° ° e» : 58° . 
+م‎ 8 ۰.7 ۴ Arneb ' . + ×4 
+. 0 -» Ct 5 e ت‎ 
+١ PFP e. : . 3271 “$476 ب‎ 
+Mirzam 2204 12 Kenê ° —@ : 2 
+r e E B\_ Nihal ۴ a 1 ۳ 
+5 3 ® mM 3 8 8 e = hh3750 : ° © » 
+20 2 ۰ و‎ ۶ e ۰ 
+© 1 e ۵ 
+2M. o ° > 1964 ,„ ˆ „E ° 
+ا و‎ 8 Ca Af ا‎ 8 3 
+2 e e 3 e : ٩ ۶ 5 
+0 M79 © ® 
+e @ 
+e1 ¢ #8 = EPS ۹ 1 
+۰ : E ۰. 0 1744 6 . 
+< + ج‎ 6 ")©( 8 ۰ ° @ 
+4 © ه@ ج‎ > TT e O N EHO ا‎ 
+. ا کا‎ n e : 0 
+1 N ا‎ ۰ 
+„4, CANIS ^ . و٥‎ : 
+MAJOR = 1 : e 
+ِ e : 5 e و ج ي‎ : 4 ۴ 
+E . ® , COLUMBA . E E 
+-30° „„ Furud : 6 ا‎ 0 1679g 
+9 6 8 : : a 
+٠ . ٤ e 2 ‌ ه٣‎ e 1 
+و‎ : ٠ : : CAELUM 
+6 2 LOSS : 8 ا‎ : 3 [hact : ° . 
+٠ 8 0 : ۰ M 
+
+
+> ق ب ,| وا 48 ا 
+v‏ 
+
+
+gh 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+17 
+
+
+® EET 
+
+
+e ٣ 2 1 
+a ۶ ° 5 2# Menkar 
+: 104 
+
+
+FORNAX 
+
+
+TAURUS 
+
+
+SKy & Telescopes Pocket Sky Atlas 
+
+
+18 „ A4 
+
+
+e د‎ e e e م‎ e 
+َ 57 ووو ك‎ ۴ 1 : ° 
+2 . DSi ا‎ 
+9° Vig e : ا‎ 
+: ۰ ج‎ 2 ٤ 2 
+27 E. 8 و1679‎ 
+E o 7 ! | CAELUM 
+
+
+T° : 5‏ ۾ 1 E‏ ر 
+3 8 ۶ ا ۴ ړ 30°- 
+
+
+Ee 0 kS + 
+
+
+چ ° وء 
+ا 3 0 : 
+5 ا ks‏ 
+٥,٠ ۰ 8 0 ۴‏ 
+» ل e‏ 
+د FF COLUMBA ` @ E a‏ 
+Ef e + -@- O‏ ا 
+OD n” a. WW ۰‏ ۰ 
+a‏ ُ1 : 8 
+: اخ e‏ ا 6 o r‏ ا 
+ege‏ *6°“< 1 : ا ۰ . 3 
+e 8‏ 6 ¥ 
+a  @ : e Ww e i‏ 
+gt‏ : ك ء o‏ 
+کے ° ٣آ‏ 5 1 @ 
+e‏ 
+2 
+n1 @‏ س te‏ 
+A3: ۸‏ 
+e . ٠‏ : 2 .€ 8 
+B ۴ 5 .‏ : . 
+٠ 0, 6‏ 
+A11 TR aa RÎ‏ 2 © 1 ا e‏ 
+PCTOR‏ 2“ ا 2 ا ا م 
+e 0 8 E e‏ 1ه e‏ 
+ak “ E a 6 ٤ Canopus : © 8 e‏ 
+e‏ 10 @. ةه ê‏ و 50°— 
+Chak. 18‏ ا و ا ا 
+٠ e‏ ا -@- 0 @ f‏ 
+SS. h3884 " °‏ 
+8 0 . 
+CARINAN. :‏ 
+اش ۰ e +> @ 1 ۴ 2 : e‏ 
+Ae .‏ چ ٠ 5 8 ٠‏ 
+3 ۶ھ » 
+1 8 0 ۴ 0 ؟ ° 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+2S e 2 7 2‏ ا 
+
+
+ت 
+44ي 
+ا 
+SE.‏ : ° 1350 
+١ 0 ۰ . E‏ : 
+: 134 1380 : 
+FORNAX B °‏ 2 1379 ا 
+٠‏ ا E‏ 
+EH a Fornax Dwar‏ 0 1365 1386 
+: ® 
+EM E E 2 e, 4 Þ‏ 
+Fornax A 2‏ = 1316 
+a :‏ ا 
+O ۴ ٠‏ 
+OSS e6‏ 1291 
+Acamar e‏ 
+h 3556 ٣ ۰ . 40°‏ 
+sS rg‏ 
+٠ „i PHOENIX‏ ۰ ۰ 
+٠ e . X‏ : : 
+م DORADO tl... HOROLOGIUM a‏ 
+ْ: ا 2 © ا 8 : : 
+یک ٤‏ ۰ 
+2 ا 1954 /C‏ »® 2 
+i. 2‏ : ا چ هھ صو 09 
+: 1249 > ا 9F Bê‏ 
+
+
+۵ © 
+1553 : 
+0 1596 6 
+
+
+کک 
+
+
+2 
+
+: 1ه هھ 
+
+EET 
+q 
+
+AS =p Eri. 
+
+
+. Achernar 
+
+
+HYDRUS 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+20 4 
+
+
+*" „PIGTORS 
+
+
+2 
+8 
+
+
+٠ ` RETICULUM ®8 کا‎ 
+: ة‎ ٣ 8 ّ 7 
+
+
+Large :Magellanic....|. 5 * ا‎ 31 3 . 
+
+
+e 
+۰. 21 li . 
+۵ ۾‎ 1 
+
+
+IC 1660 
+ً 
+
+
+8 2 : 1 Magellanic 9 
+ا‎ 0 - ۷ 1 SO 
+a ۹ ° لا‎ / 1 ۰ 
+
+
+®» 
+
+
+a‏ 1 کر 
+
+
+gh ؟‎ 
+CHAMAELEON: 
+
+
+h ا‎ 
+
+
+4“ ° چ 3195 
+
+
+5, 7 
+11 ٣ ۰ 
+. | 0 ا اي‎ 
+کک‎ Md o TL OCTARS 
+
+
+131 14h 15h 16h 17h 18h 19h 201 27۴ 
+
+
+Charts 21-30 
+
+
+Right Ascension 6F to 9" 
+
+
+This section is highest in the night sky 
+around these times: 
+
+
+Evening: February & March 
+Midnight: January 
+Morning: November & December 
+
+
+۴ 4 
+
+
+18" 0 15 la 2 5 
+
+
+CANIS 
+
+
+476 7 16, 
+
+
+78: ‘79! 68 69| 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+Chart Legend 
+
+
+-@- Double star Open star clusters Galaxies Bright nebulae 
+
+
+9 
+
+
+100' x 20' (to scale 
+9 Variable stars 50' (to scale) 220 \ ( ) (to scale) 
+
+
+x Special object Globular clusters @ 40' x 30' (to scale) 
+
+
+@ 9 >20 
+
+
+Dark nebulae 
+
+
+-- Reference point 50' (to scale) <20' (to scale) <20' 
+
+
+Planetary nebulae 
+
+
+- Fainter star @ 4% 
+<20 
+
+
+Star magnitudes 50' (to scale) 
+
+
+Sky & Telescopes Pocket Sky Atlas 
+
+
+201 21۴ 
+
+
+17 
+
+
+5 N 1 »- 7 0 7 aa 
+5 r ° ٤ ر‎ Errai Ooh 
+8 : C3 DRACO و‎ ٍ 
+Xd RSA MINOR E SS AE SS 
+4 8ٍ ا ا‎ E 1 أ‎ 
+م‎ - . . 1 
+a * ° i ت‎ 1 ٥ 
+یاد ید‎ a ّ 4 شیا‎ ‘٠ 
+. . 0 Polaris . . + ٤ 
+3 . & ت‎ 7 2h 
+٠ : CEPRHEUS ° 47 
+هه ۰ . ص‎ ٠ : ” ./ ® 
+. : ۰¦ 0 : 
+o٠ 5 E S5 e: © 2 3h 
+. 2 2268 Z460. ۰ 
+
+
+.. 2 لو ةا ن و 
+٣‏ کک ,ك ا 
+e ۰ ٤ ٠ ۰ a‏ 
+°“ . ° |2336 1 ° 
+1 »° 6ى ° DRACO ° BLS‏ 
+۴ ان : 3147 
+e e‏ : ° 0. 
+1560 ° چ kK 3 N a‏ 
+U‏ . وور ك 
+e - 0‏ © 
+°> : 1 
+e 8‏ ا « ‘Bode 's Nebulae‏ 
+M81 ۰ 8 : 1 .‏ 
+1961 ۰ °۰ و ا : E:‏ . 
+e . o 8‏ 
+ا : 0 UGC‏ 7© 2976 
+٠‏ 2 
+O . 5; ۶ 6‏ . 
+43ي | 2366 ° ه 5 : e‏ 
+O :‏ 
+٠‏ 42 
+e ® e e e ®‏ 
+بو e 36 ۴ e‏ 3 
+CAMELOPARDALIS .,‏ : 
+“ : * 203 ۹+ 
+60°+ ا TT‏ 
+aS 2 2 °3‏ 5 . 
+„BR 0 ۰ a‏ : ۰ : 
+ٌ۹ : 94 ن : ۰ a‏ ت 0 
+: © : ۵24 8 
+م FOSS‏ 1 2 ا و 
+LYNX ۳ 13°. ° .‏ 
+8 ۴ . ي ٠.‏ 
+٤ . „PK 158+171.‏ > 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+101 gh 
+
+
+: م36 
+© 
+٠ @‏ ۰ 
+م۶ „ 8-3310 
+٠ e 7‏ 
+3079 8 
+2 
+.© . 
+م 
+٤‏ ° : ° 50°+ 
+۰ » د 3 0 2 
+ټ 
+31 
+URSA MAJOR * ..‏ 
+e „lSLMi‏ 
+Mi eg 8 + :‏ 4 
+8 سے kh.‏ 2776 د 
+257 0 : .0 
+o e ê : 36 ۰ 2 e‏ 
+e 2 8 ٍِ‏ 40+ 
+۰ 0 ا 42 ° 
+
+
+: ا UMa‏ 10 . ق 
+: ® ...1374 
+
+
+LEO MINOR . NK a 
+٠ ۰ IEE ®» 
+
+
+۰ 10 ۰ 6 2 ۰ 3 : 
+R ** ا م : 8 ۴ 8 ا ا‎ e 
+۴ 8ه‎ 2 ۰ ۰ 8 8 
+٤ -®- 0 e 7 
+8 . 25 ۴ 
+a e, 0 6 . © ۰ : 
+0 : ۰ 3 43۷ ٣ 
+ك و پیوره‎ 1 
+6 0 ۳ ن‎ 2 . . 
+ھ‎ E Sa 2683 . . E o O fF chika 
++30° FES 4 ر‎ ۹ 8 : 0 3 
+wela 4 O ee.. e : هھ‎ 
+۰ RS ge E ا ور کو و‎ 7 
+
+
+o CANCER GEMINI‏ ت 
+
+
+٤ e °٠ Pp و‎ : 8 : š 
+. 1 1 5ê e 
+. 4 ب‎ 0 : “ 
+2 02 0 و‎ 8 
+© e, E FF ٤ 
+. : : p ° Pollux 
+Alterf . ا‎ ٤ ٥ 
+. oe» 0 : ۳ 
+2 > اش‎ . 76 
+5 ` ۰ 8 : . 0 
+20 . أ‎ 7 ۴ .ٌ ¢ 
+. -» 8 ۰ 
+Asellus Borealis . 2 ٍ "4 0 
+8 2. : لاي‎ : 
+
+
+¥ 
+
+
+Sky & Telescopes Pocket Sky Atlas 
+
+
+3 Aڅ‎ gh ےھ‎ 2 3 
+: : # Rr 5 
+ټ‎  # o کن‎ TT 
+
+
+E SAE iW CAMELOPARDALIS i, CK‏ ی 
+| س 
+
+
+7 چ‎ 
+24 - ا 5 5< 6 و‎ 
+° „Oz 159 8ْ yS 
+8 e. 8 R 0 ا‎ 
+ة‎ . 0 ِ 
+ا 158+171 ۴و تچ‎ ٍ +50 
+م‎ © 3 R, ا‎ ٠ ۰ 
+۰ e 1 ۰ LYNX ا‎ 45 
+ر‎ a 6ه‎ 
+e © چ‎ 
+OC j ۰ 
+1 
+لام ا‎ ۰° ®» -@- e 
+و و‎ ۱ ° 
+0 ©. 6 
+a 21 ۳ ٠ ا ك 2 9 إ‎ > 
+۶ : : ۰ ° e : ه‎ » ١ 
+۾ | ° فا‎ ٣ : : ‘Menkalinan 
+۰ 0 AURIGA 
+©» 2 ™ 1 0 4 
+Y ,ر‎ 8 6Q ه‎ ٠ ٠ n 40° 
+etan 9 a 0 ئ ۾‎ : 
+. ٣ ا‎ a ‘6 
+م„ و۷ @ 8 :. ا‎ e . 
+71م ا | ا‎ 
+9 1 . ا‎ e ۰ ٍ ۰ي‎ . B1053__ . 
+a ٠ 8 ۰ ۰ S2235 
+٠ 2419 2 ة ا‎ 63 is UU(c) 0 
+@ Ro & ۰ ت‎ 2872 
+©. ٤ ٤ 
+. 0 65 ا‎ 0 o. 
+© + »* ° o 
+a a 
+5 ٠ o gi N +30° 
+® 8 حه‎ . 
+5ا و ۳ 1ن‎ 8 ۰ WW 
+2 OL Pp = ه‎ RTe" 
+Castor X. 0 
+۰ ۳ ۰ 3 28 ۰ ٠ E . 
+272 : ا > ج‎ ۰ Ns 8139 
+. ۰ GEMINI, TS OS I 
+4ک‎ 0 ۲ 8 0 
+: e DG 2266 1 2058 و‎ 
+Fall : 0 9 Cr چ‎ ۰1 
+کک‎ . ebsuta i 
+
+ا8 2 e‏ 2 وى <> 
+
+76 57 ٍ 
+۰ ۰ e ا‎ ْ 00° ٠ 7 n 
+1 © @ - ر‎ 
+
+r ° (cC) ۰ | ٤ C443... TV7 ۰ ۴ 
+۰ R N e. ۰ ب‎ 2174- a كل‎ +20 
+os 2 | »هه‎ 1 
+a و ا‎ >. 6 7 
+
+٤‏ 8 وس 
+
+
+e 8 و‎ 
+i" ° 76 
+
+٣ °` ¢ 
+
+- 8 اھ 
+
+0 
+
+۰ 2 e e, 
+اه‎ 
+m چ سے‎ wii 
+° 20 ا‎ 
+
+
+٠ 8 : 
+2 e 6 : 
+e. : e 
+6 e 
+د‎ 8 a red 9 
+E a 
+11 
+0 « 
+۰. 5 : : 
+۶ 
+© ۰. ۰ ® 
+. e e 
+> oon. 4 
+۹ْ @e ۰ 
+٠ N 
+. ٍ 
+و‎ ET 
+28@ 
+
+
+gh 
+
+
+CANEFR 3 
+
+
+Cluster M44_ — 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+e, 
+e : 
+E SRS : 2 1 
+"e EE 2 0 
+a OD E SS EEE 
+° 48° e1 
+۴ XK 3 O 
+ASG ۾‎ 
+
+
++30° 8 31291 . 
+: -®- & 
+
+
+4 ار 
+
+
+Y4 Asellus Borealis . 
+
+
+1 a 
+
+
+Beehive . 
+
+
+6 0 e 
+: „ Acubens “0 67 
++10° : i. RT 
+
+
+© ° 
+TEES 8 : 
+I ا‎ O 
+a Pp $ . ° : 
+e ك‎ 0 
+8 0 
+4e 1 e 
+۰. © 4 8 
+2 © ° کے‎ 5 
+: °. . 2 3 
+۰. ۰ ٠ -»- ۶ © 
+HYDRA + ٠ه“‎ 
+0 
+۰ e 2 9° 
+23 ت چ‎ . 
+
+
+gh 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+۲ 
+2266 
+
+
+. Mebsuta 
+
+
+9 1 00° r 
+
+
+۰ ا 
+۱ 0 . ۰ .۰ 
+Wasat a .‏ ا 4 ê‏ 
+٤‏ وو کے 
+e ٠ Mekbuda‏ 2 
+
+
+EL ROKE: 
+
+
+.: 8 ا‎ 22 . ٤ 
+۴ 1 : . e e 
+۰ 81 ٠ LL ° 01 B92 ° e ه‎ 0° 
+٠ 2 ا‎ 
+ٍ إ ر‎ # #0 
+E ا‎ EE PARE E e 2 e °6 0 
+۲ e 8 e و‎ 2 2 BR e 
+. ی‎ ` MONOCER : 
+r ۰. ° ©. 5 
+. Mr 2286 . 
+ور“‎ ۹ 
+1 ° . e 2 ا ر‎ ِ 
+ا ا ب‎ 9 1 ۰ 
+٠ ۰ . 0 e 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+حه 7 ا : ۰ ٤‏ 1 ا 
+
+ّ : : : : °. CANIS : 
+
+MNO Ty‏ چ یچ ے2 
+
+0° ٠ * © : 28% a lw 
+۰ . ° 5 4 a 4 
+
+
+e ٤ SSS 
+23 ر‎ RT ۴ ۰ 2 ١ ° © n 
+e °. «» TT AMONOCEROS 
+e ۰ e ‌ ۰. : e. 
+ت‎ 20 ۰ ¢ ° ‘FK @ OL 
+24 8° 
+MCG-1-24-1 : 
+e ۰ 8 e+ uausanoerveocoenra 
+0۶ e N O O TS 
+
+
+e ٠ 
+° 2M 
+0 
+e » 
+٣ °. ١ LEICA 
+20 a 
+. ۰ 
+2835 : 
+0 : 
+° ورور اا‎ 
+و‎ 
+. 
+٠ ۸ 
+و‎ ° 1 
+O TRY 
+-30° 0 E 
+
+
+L1 (C2469, 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+0° 
+
+
+SERS 
+
+
+٤ 0 6 
+
+
+E ST »و‎ 
+0 CO LUM BA 0 az 
+
+
+0 ا“‎ 
+7h 6h 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+-e- ®‏ ا 
+ll © 2‏ و 
+
+
+ANTLIA 
+
+
+40۶ 0 
+و‎ ٠ ا ا‎ IE r 
+۰ و‎ C2395. Bf \* | e ESO 208-21 
+.ي‎ 1 . RT 
+8 Es 
+a AA DP O O r a E A O COO A O... rae is. 
+» ° e I . 1 NL 1 
+2 2 4 ٠ © © 
+٠ ډه‎ ۹ © 1ْ © 
+°. N E 
+٣ ۰ .° -@- 301° IS ۰ ° 
+0م‎ 23 MIE ۶ ا‎ 
+. ® 3 ا ا‎ 0 a. ة ي‎ ۴ a 
+۾ ° ©2 2 هة‎ . 0 ® . 6 0 
+=8? „ N4283 Rd OE 7 ل‎ ِ 
+e 1 CARINA le ر‎ 
+CC e ° د‎ © 1 
+
+
+€ ٠ 
+a 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+7h gh 
+
+
+2 6م کی“‎ ê: 20° 
+A FF  %%° TT TT 
+ر رور‎ CANIS MAJOR 0 [ ووو‎ 
+ا کے‎ E5 
+Rl 
+
+
+@ e e 
+O 
+و‎ ۰ 0° 
+ا‎ © . 
+e ۴ 20 : 1 > 
+2090 E م‎ 
+Phact 
+az ا‎ 
+کو‎ . e ر‎ 0 ۰ 
+د ۳ 0 ا‎ B „ 
+م‎ *. COLUMBA , 4. 
+۰ 0 -@- 
+5 e e 
+° B98 e . 
+e 2 <ê 2 
+۰. e . 7 6 
+٠ ا‎ 1 0 2 
+` a 4 
+8 . : ©. : e ® 
+„° © ت ت‎ r 
+°. Mel 66 2 ا‎ 
+E 
+- WW... 
+“9 € 5 : 
+md ®» ل‎ ۰ 
+
+
+50° 
+
+
+SORE e J; ° 
+
+
+gh 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+-60° 
+
+
+LE 
+. 
+0 
+
+
+«° ° VOLANS „DORADO? 1 
+E: 1 کا‎ 2 ©». : ٣ 2 
+6 ۰ 1 . en 
+کے لایاھو ےہ‎ 
+
+
+Ecliptic Pole °. 
+
+
+۷ 
+٠ _« : OR, ّ ۰ 2 ٠ ® 
+4 0 0 ( a 8 Di 2 
+2822-4 IC 2448 ۰ ٠ 1, ; TM Tarantula 
+. چ‎ e: ۰ ۰ (30 Do 
+Miaplacidus 
+
+
+1.5 CHAMAELEON \ ® ا‎ 
+
+
+آے' 
+
+
+E . 9 
+۰ . ۳ ي وو‎ @ e 
+T1 e<... 
+DT 7 OCTANS YT SL... f 
+1 ٤ APUS »- ۰ 5 x 0 
+
+
+Charts 31-40 
+
+
+Right Ascension 9" to 12° 
+
+
+This section is highest in the night sky 
+around these times: 
+
+
+Evening: April 
+Midnight: February & March 
+
+
+Morning: January 
+
+
+URSA 
+
+
+ا 
+
+
+53| 42 3 
+
+
+: : 8 a B 
+و‎ NS اواستتي‎ 
+78: 79 l6 38ا |4849 إو 58 و6‎ 
+ه0 ° 0 1 أ‎ 
+
+
+\e0/ 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+Chart Legend 
+
+
+-@- Double star Open star clusters Galaxies Bright nebulae 
+
+
+9 
+
+
+100' x 20' (to scale 
+9 Variable stars 50' (to scale) 220 \ ( ) (to scale) 
+
+
+x Special object Globular clusters @ 40' x 30' (to scale) 
+
+
+@ 9 >20 
+
+
+Dark nebulae 
+
+
+-- Reference point 50' (to scale) <20' (to scale) <20' 
+
+
+Planetary nebulae 
+
+
+- Fainter star @ 4% 
+<20 
+
+
+Star magnitudes 50' (to scale) 
+
+
+Sky & Telescope’'s Pocket Sky Atlas 
+
+
+19h م20‎ 211 22h 23h QP 1h 2h 
+" ۴ -» ۰ ۰ e RX U e: 3h 
+: DRACO AM / © ا و‎ 
+7 د‎ a. CEPRHEUS 
+3 × 188 : اھ‎ 
+کی‎ 7 : 7 
+0 ا‎ . Z460, 
+س‎ » Polaris ا‎ * 
+URSA MINOR Oa: ° oe Tosi 
+North Celestial Pole ّ 2 
+ت‎ ۰. 5h 
+6h 
+
+
+> 
+
+
+/ 4750 4589 
+
+
+Tn SOT f EET ae OTs | 0 
+8 30279 9 . 2 
+. 2985 
+5 E 
+ا 2787م . کے8‎ 
+M81 g> Bode's Nebulae , oP 
+Ha aS © 29%6 9 : 2 
+° ici NF FF ا ۰ بن‎ Ka 
+°0 : ٤ e2 
+URSA MAJOR .ه‎ 7 
+38 : 5 2 ٠۰° 
+° © ۹ 
+e ٠ 
+
+
+2 ۰ 
+3690 36 3610 
+© °» O © ۶ 
+* 363 1 ٠ 
+3998 ج‎ 3780 3619 ` 1 7 
+3982 ˆ > „ Merak 
+E E ٠ 8 1 
+EA SEVEE M108 63%6 . 8اه 079م‎ 
+11۴ 10h 
+
+
+¥ ¥ 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+13" 
+
+
+DRACO‏ ا 
+
+
+5585 e e € 
+7 „O5 
+5204 ۹ 5 
+@ & 
+3کے‎ ۰ RY 4036 | ,e 
+g01 1 E 
+. 4 5 
+ا ي ۽‎ ٣ 74* M40 2 
+ا‎ ۵78 % 1 309 
+.82 ا‎ 0 3613 
+e „ Alioth “y N . 9 
+e 4 ۰ e 0 aM 
++50° E 1 bh : 3g98 80ِ 
+1 ا‎ e 
+8 E URSA ا‎ 3982 ۶ 
+Alkaid ». a . @ 3738 Owl 
+4 e .0 24 4 ا ا‎ M109 hecda 3756 Nebula ٠ : 
+ا‎ ٠ 1028 ووړږ‎ | 729 1 
+“هھ 0 » ا‎ 8 
+95و‎ ) 3718 
+M51 4157 ¦ 4088 4406 
+Whirlpool ‘Galaxy ۰ : ۰ ۰ 4085 
+3 
+: ۷ ا‎ ٠ 1, 0 
+0° M106, 4220; 
+5 . 4800 . 4346 096, 
+E? „° 4217 4144 
+. ۰ 0 1 8 
+orien ا‎ 
+20 UNTHOWEr UQIQXY 0 : 405] 
++40 ا‎ ooo 
+43 14013 
+° 4618 8 5 ٠ 1g ا‎ 
+0 
+. „ Chara” 4143 
+e 2 ا‎ 
+9 “5005 1 . ا‎ 
+5033 Cor aR! 8 : 
+0 4151 
+CANES VENATICI = 4244 ° : 
+: : : 7 Groombridge 365 
+e 1830 5کو‎ 
+ا 24ے‎ 1 ° » 8 
+383 ٠ 
+۰ e ® 
+: 4 TV : e 
+: ا : و و 63ے‎ ۵ 2 
+: FF EG 
++0° 977 | 6 : ا‎ 1 K1 ۰. 5 
+e 8 e 28 ۰ 5 2 £ 2 
+: 4414 : ۶ ا ا‎ 
+Center of . 2 : © Alula Borealis ® v : 
+(e Coma Galaxy Cluster e ١: 2  & ٠ 
+ula Australis : 
+2 ج :136 4245 4278 ج4559‎ 
+X North 9 ۰ 4251 : کہا‎ ٠ ر‎ 
+Galactic Pole 14 و‎ e 
+0 @ a ۰ 2 : 
+%725 45ے‎ ٠ ا 2 3 ر‎ Sas : 
+e © KK SS CM E O SEATS eG 
+4494° * 22 39004" < Ss 
+ا21‎ °9 : 
+: 03912 LEO , 
+12h 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+A 
+
+
+bk 101 
+
+
+URSA MAJOR 
+: : AME & 
+. . a 
+: ٠ ° ° °141Mi 
+5 ` # x ۰ E ak 
+. TX e . چ‎ : 1 a +40° 
+ل‎ : ° 2 
+8 AEE Borealis ۰ 2782 3 
+© #@ ۰. ۸ . ؟ أ‎ o. 6 
+. ب‎ SO O Ne 42 ۰ 
+3319 E, 2 619 0 8 ا‎ = 
+mt e a 38 
+: 2 Tania Australis 0 8 
+47  OL229 ® : . 21374 3 13 
+: O TO gr ّ 38 
+e El ° LEO MINOR ° ` 0° * LYNX 
+"» 2 . 3 e11 1 6 
+324 ۾‎ 4° °8 ® 
+ي‎ ٤ ٤ و 0ش‎ 
+م‎ 8 E 8R a 
+
+0 ۰ 2 َه 5 . م &@ 
+
+Lalande . E RS 
+
+30°+ ا 0 46 285 
+
+4 ر 5 
+x e‏ ل . 28 30 468 
+. 0% 2 395 3 ۰ ا 
+
+9 : 3430 0 . 1 و‎ ٠ 
+1 2ه‎ : 2 LEO : 
+
+٠ . K‏ © 2 8 7 د 
+E ae" 2 : .‏ »- 7 
+ا ا ی 
+
+35048 0٠ = ° 1 
+
+111 10 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+12h 11۴ 
+: 2 ® 7 
+0 E 3 || 4337 94 B 
+. e TV 8 7 « : چ‎ 
+7 IR «| ° Lalande : 
+E 4203 i. ° اه‎ ۰° 5 
+. 00 ::.....; 2 a . 
+0 # : . ٠ e 
+3 ۷ a E 
+a, 8 e®Alula Borealis 
+¦ 4062 ت‎ : 
+5 2 URSA MAJOR Alula Australis; 
+04278. ا ت‎ 
+251 
+0 ۰ 2 3504 ك‎ 
+هھ‎ ٠ ۰ 
+COMA 52LMi أ‎ 
+e BERENICES ا 5 ا ا‎ 
+: : E ESO 
+4 2 : . . 54 : : 
+0 Copeland's 02 ° ت‎ 4 
+‘|i UGC6B? , Sete ° : FE ang 
+-»- : XxX = ۰ © 
+@ ۳ - 
++20° . 93 2 ZOT a + 
+. . 5 
+3646 ددر“‎ 
+4147 R8 ت ۰ ت‎ ) 
+@ 0 
+4064 
+: E. 
+۹ 3684 
+M98 ج‎ 3681 ⁄/ ° 655 
+: Denebola e»  Chertan g40. 
+. per 43596 ° 
+2 a 2 3628 M65 . 9 9 3338 ي46‎ 
+. . Leo Triplet  / 073 3 و‎ 
+۴ : M66 ا‎ 9 3367 5 
+7 MOS 
+1 M96, : 
+: M95 ° - 
+1 دو‎ ٠ 
+P2 ےو‎ 
+ا‎ 4 
+0 160 چھی‎ 
+eُ ٠ ق‎ 
+۰ A da i 
+4 6 ٣ ۱ م‎ eres OOS Ci nera oa ece oe eee. BLO ee ee, 0:8 2 
+a 2 #4 
+جو د‎ 
+170 و‎ 5 . 
+ت‎ : 
+مر‎ n = 0 E aS 
+7 75 &- . 5 ٠ 
+: . ا‎ : SEXTANS ° 
+Autumnal e : 3521 TT 
+Equinox ` 3# و‎ 8 I 1 e TE 
+٠ . 2 ¢ : B ۴ 
+3 6 ا‎ 
++: ۰ 21529 ّ 61 {PF 0 ۰ 
+Wild's Triplet : ٣ . ا"‎ 1 
+۰ : x : 0 4 9 ö 
+12h 11۴ 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+10 gh 
+
+
+30 28 
+LEO MINOR ° 
+0 
+
+
+Asellus > 
+
+
+2 Borealis ù Y 
+Beehive Cluster 
+Ma +20° 
+
+
+@ ا هة وک د‎ 
+& ٠ & ۰. : 
+UGC 5470< f r Al a 8 
+5 ف ۰ ر‎ e 
+e E. a &E 
+4 ا‎ RE A" E a0 
+2 ت 8 ا کے‎ „ PK 219+31.1 ° 
+.َه‎ --—@ 4 
+6 . 
+3 
+"Ta* 
+e Fionn TE aE : 
+٠ 3 UGC 5373 
+۰ ۰ e . 
+3169 3166 „ 
+SEXTANS 5 
+
+
+N ۰ 
+10۴ 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+e 
+1 [ م‎ 3 : 
+. ٤ “19 58 َ 
+1 n i. ة اڪ‎ 7 
+چ‎ E :  # 
+۰ . . e 
+Zavijava a 79 e» 75 1 
+: Bg: ع‎ * N 
+چ‎ N | 
+ي‎ 5 e: ۰ 6 : 
+0° -Aulumnal® ° . gÙ °° yg «° م‎ : 
+Equinox ا‎ . 61 4 ° . 
+n : .© p'": 8 
+VIRGO * 87 1 : 
+a : چ بت ا‎ 
+% : ۰ SEXTANS 
+Wild's Triplet: ° : FO 2 ê 
+0 8 خ‎ 
+4 کا کک ی کے ا ا‎ 
+٠ e : ٠ 
+۰ ۰ 0 0ے‎ : e 
+10° ۰ 2 °۰ aE sr aaa 
+10 ۴ a RU E Fl ee FE. 
+GORE e 5 “َه‎ ۰ 
+۰ اھ ا‎ 1 e : e: U)©) 
+3962 ° 
+E 02 
+CORVUS) : TT 
+* BF ۵ 1 
+: n ® ۰ 
+Gienah : ا‎ 
+۲ „۰4038 Antennae ٠ 
+40397 4027م‎ ° : 
+20° .._°__-31-€tt : 381 2 ۸ 2 س(‎ ٣ ¥ 
+E ا‎ 350) ok 
+E 0 6 8 e : ۰ 8 
+353 ا‎ 
+e 3" 5 e » -»- : 5 
+3 Alchiba is sss f . ٤ 
+و‎ Of. 3 TT ا ؟‎ 
+: 3585 > (° 
+® ۰ Xie. % 
+ma ° 3310 
+: ٠ چ‎ 
+3904 ° ج‎ 
+و ج ا‎ ١ 
+30° ° © ٠ © 
+۰ ا ؟ : ع‎ 
+ر‎ ۵ 3621 „ 
+*- „.-@- 2 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+1O 
+: ¬ UGC 533 
+
+
+31693166 1 
+e @ 
+SEXTANS : 
+1 OL 
+۰ 0° 
+ڄ‎ : 
+5 2 چ‎ » ۰ ٠ 
+ك ۰ 3 ۰ :0 : 2 چ‎ 5 
+. MCG-1-26-30 يم‎ 2974 5 
+. © ٠ ۰ 4 8 ® 
+“© 0 : 2 ٠ ° ® 6 
+a © ۹ . . 
+
+
+: ® ۰ @ 
+e " : : . دم‎ ۰ > 
+€ ROM aN a. : : ا‎ 
+
+
+® ° ., Spindle Galaxy ° : : 
+
+
+©+ 
+
+
+7 . 5 ۰ 
+„ 027.24 MCG-1-24-1 3 
+isa 
+
+
+: -10° 
+5 e = و‎ 
+e 
+١ : 
+2 ۰۵2 
+۰ 9 
+8 2 ا‎ 1 ۰. ۰ 9 
+. . . . 2 0 
+„ghost of Jupite * 2 RS ° AK 
+3242 ۰ چ‎ @ ۹ ٠° 7 
+2 3091 8 8 : 
+© e are e © و‎ ۰. 
+. ww ٠ ؟‎ 1 E E = ORES A ere se RE 
+۹ 29335 A TT TT 
+| (7/7 >20 
+: ٤ 0 ٠ 
+: © Sr. 0 1 
+چ و ت‎ Y0 ° ام‎ ٠ 0 L PYXIS 
+U 8 ® E . 2 ٠ e 
+۴ ® ا‎ eevee ۶ ooo O OTT 2784 2 
+٠ 8 i. 2 ّ ي‎ 
+e 2 ص‎ 2 © ٩ کو>+ 8 : ای‎ 6 
+ی ےد مجو م دود د دی‎ 2 aE د‎ ©: ۰ 
+3078 e . e ° . e. 
+
+
+E - “9 > 
+
+
+RR: 0 : e ۹ : a 
+2 © Nig 2 ا‎ BH e 
+o Eg 27 
+
+
+ا 0 "۰ 
+
+
+„IC 2469‏ ۰ ۰ ا 
+e a‏ 8 `" 
+1 8 پد 8 e‏ 1 © . 
+ا د 
+
+
+¥ 
+
+
+o CENTAURUS 
+5 e El ۴ “ r 
+4835 ا‎ 
+0 2 1 Ww ® e . ۰ 
+: 2 3 4 ٠ ® 
+. ّ 0 کک‎ » e ٠ 
+0۱ G ا‎ P NL ° @ 
+9 249459 C 3896 N 2. 
+2 He هة‎ e ج‎ 
+> ۹ ° R0 
+ِ ا‎ i Blue Planetary ¢ 0 Nebulg e NAY 
+lS al 
+a e: 
+e . ER 
+a e e ˆ 
+H 2 . 
+. 36992 
+0 °8 ھم‎ / vi 
+إ5“‎ 4 e 2 2 2 
+OCF ~~ 0 ٠ 
+© 
+RV 55, KK N YK -Harvafd 3 ,B ا‎ e 
+.» 108 6 ROC “4: KE E N ®. 
+e E N 0 
+5138 ل وو‎ Mel 101 r 
+a: LL e15; e. case RCW SE. Pod 
+ا‎ * MUSCA „CARINA /C 2%02 
+™ e 11۴ 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+-e-Rmk 14 
+
+
+¥ 
+
+
+-30° 
+
+
+Sky & Telescopes Pocket Sky Atlas 
+
+
+PYXIS 
+
+
+OS 
+2% 
+
+
+/ ese, 
+‘a CO "2626 
+
+
+8 * 
+CT َ. 
+
+
+h4191 
+8. 
+
+
+7 © 8 2 0 ® 40° 
+0 2 » -. نام‎ E OA d e 2: 
+٭ي@ °۰° د ا‎ i . ٣ ۰. 
+4 ۴ .٠ mls 4 : 
+۰. e ۰ 
+
+
+rae 
+AA OL SE 
+eee 
+0: 
+
+
+T€ 2501 
+
+
+Sky & Telescope’'s Pocket Sky Atlas 
+
+
+Blue ve bonita 
+
+
+E‏ جل 
+VELA , 2 WS‏ 2 ۰ 
+N 2‏ 08 . ا EG‏ 
+ا 0 e. Hl‏ 2 
+Sto i 35321 =, 3199 O OC 488‏ 
+x . m RCW 47. ٍ . 7 “9‏ 4 
+le,‏ 2 4 
+g@2‏ 2 
+OI. UE‏ 
+e ` Aspilliske p2‏ : 
+TT‏ ْ 79و3 : 
+۰ : 3766 7 2 
+۰ ,ر ,© 11 2 RYA. Stock 144 IC274‏ 60-— 
+unen Pleiades |" Z2 o ek e‏ 1 * 3-4103" 1 
+8 أ 2 14 105 Mel‏ ؟ ° 0 6^ 
+OMA nw.‏ +2602 = 0 ا 
+° > ° 2944/8 . 
+us 0‏ 
+© 
+
+
+R141 
+_ 6 
+
+
+و2 ر 
+
+
+Charts 41-50 
+
+
+Right Ascension 12" to 15" 
+
+
+This section is highest in the night sky 
+around these times: 
+
+
+Evening: May & June 
+Midnight: April 
+Morning: February & March 
+
+
+URS, 
+
+
+5 ك“‎ 
+2 DRA O Ne 1 
+
+
+ق 52 غ 73 LL‏ 
+
+
+û 7 0 qh / 4 141 A 
+
+
+ر ا 
+
+a ا‎ » 
+
+e E :‏ أ 
+A 6 #% iL 5 3‏ 
+ا Alîa‏ ا 5 
+e wEfes tial Fut :‏ 8 
+CEL i ۳‏ 
+a “e IL 8 5‏ ۳ 1 
+
+E LHBERAN 
+767 $7 
+GPR ( 
+
+
+6 6 
+٤ ۳ 
+أ‎ 
+
+
+78: 79) 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+Chart Legend 
+
+
+-@- Double star Open star clusters Galaxies Bright nebulae 
+
+
+9 
+
+
+100' x 20' (to scale 
+9 Variable stars 50' (to scale) 220 \ ( ) (to scale) 
+
+
+x Special object Globular clusters @ 40' x 30' (to scale) 
+
+
+@ 9 >20 
+
+
+Dark nebulae 
+
+
+-- Reference point 50' (to scale) <20' (to scale) <20' 
+
+
+Planetary nebulae 
+
+
+- Fainter star @ 4% 
+<20 
+
+
+Star magnitudes 50' (to scale) 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+Se FON ا‎ ۱ 
+
+
+° 2268 2276 * ,0 
+ك 
+
+
+DRACO North Celestial Polê 
+. 2 : 7 
+
+
+SEAS ae 
+ON 
+
+
+. 8 ° : 
+3 3 Kochab ا‎ 
+ا‎ Pherkad 1 3 
+9 ا‎ i “Giausar . 
+URSA MINOR 5 
+2 ۰ © e 2 ۶ 
+© 6 : 
+: 1 ۹ 0 ت م‎ 
+اا‎ Ê ge 3ے + اا ا‎ 
+1 e : 
+a 4125 ° 
+.P / DRACO e 
+4036 * 3945 
+° +60 
+ا‎ ° RY 
+د‎ 
+~5678: ه‎ 
+0: . URSA MAJOR 74 Megrez 
+6631 5204 0 : 
+0 1 
+8 78% 
+8 _ التق‎ 
+14h 13" 
+
+
+Sky & Telescopes Pocket Sky Atlas 
+
+
+17h 
+
+
+16h 15h 14h 
+
+
+: ا 8 1 ° .  Edasich‏ . : ی 
+. : 1617 
+
+e DRACO ° S678: n ُ 
+Fe د ج ور‎ S5907, 879 و‎ URSA 
+: 2 م‎ MAJOR 
+
++50° en. 
+/ ١ ووا‎ | 
+O 0 e 
+3 کک‎ LL 
+OM ° 
+A 
+e E 
+|€ 1029 7 ٠ 
+@ . 
+N ۰+ : 
+> 66 
+
+
+5689 1834 
+
+
+2 . ۰ 
+2 
+۷ 0 
+ا ل‎ 
+RR, E 98 
+UM: 0 
+K % ۰. 6 چ‎ 
+@ @ : a 8 
+» 6° Alkal 
+„ CORONA” e 
+
+
+BOREALIS 
+
+
++30 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+DRACO 
+
+
+^ RYO 
+°8 
+
+
+Ts 
+
+
+1ک 373 
+8و 3756 
+
+
+I @ 
+
+
+1 
+Alioth 
+
+
+URSA MAJOR, ® 
+
+
+4 3675 
+4346 4217 ٣ 
+: ° TU ۰ : 0 9 
+EGE 5, 0 242 4051 ق‎ 
+Whirlpool Galaxy ES ك‎ i E 
+31e 22 Y(c) 9 4 „57 5 
+= . °۷ ۰ 0 5 . +40° 
+CANES VENATICI 493 : 
+: 4490,4485, ا‎ ٠ 
+2 ۶ 4145 . 
+۰. „,  „ _ M63gsunflower E PA , EMOTE 
+SF Galaxy M94 / ° >۰ 1 2 3813 
+1 0 ۰. ° و3941 کې‎ . 
+0 ° د‎ e . ّ کہ‎ 244 9 i ۰ ° 
+وو‎ 1 TV 
+°R Cor Caroli 4214 *_ °%\ @ © 
+5 خ‎ 0 ٥ : 
+o 9 OL @ڦ‎ 
+. e 8 8 1 
+6 ® 5005 2 8 ۰ ك‎ 
+ِ . 5033 ام‎ 4203 
+=1768 ne 4395 ٠ 
+273 ٤ WE 4062 
+: : أ‎ +30° 
+e 0 1 
+5 # ا‎ TF 4150 
+: DT 1 
+: ا ا‎ O az 25 4136 
+ج‎ 4317“ 
+: a ٠ چ 7م‎ 4278 * ° 
+® ¢ |_ COMA BERENICES E N 
+1 | Center of Coma 9 +3 
+Galaxy Cluste »م 14ي‎ . 
+1 م31‎ E 
+6 M3 B ° 
+® 4889 North 2 
+aa e E E O OED ٣ Galactig Pole o EDM 
+
+
+13 
+
+
+2 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
++30° 
+
+
++10° 
+: 9 : : VIRGO = 
+0° -@- 8 . : 0 U ۴ 9 
+E ی کو‎ 
+ا‎ 0 1... 
+5792 : a 
+1 
+2 © : 0م 0 و‎ a 
+8 8 8 . 
+LIBRA u . . 
+: ° ٠ 9 ص‎ 
+5812 5634 ° ا‎ 0 
+5427 : “e 
+5: وم‎ : 
+1 °*106 ge ٠ ۰ 
+e : 
+15h 
+
+
+14h 
+
+
+¥ 
+
+
+45 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+13" 12h 
+1ے‎ : ° 
+3 ۰ : أ‎ : “4062 
+ا‎ i EE ف‎ 0 URSA MAJOR '_ 7l +30° 
+O (0 0 4150 : 
+° _e ٣ e 
+37 4314 125 4136 ° ٤ 
+e : O oF i ا © ا‎ 
+: 4448 N es چ‎ 
+: Center of Coma Galaxy Cluster ۹ ا‎ 1 
+2 ۰ 3 1 4251 : 3900 
+N O A 2 95 0 
+„ "North Galactic Pole %6 e. : 
+e e. © _/ e : " 6 6 
+0 0 g@ ° چ‎ 
+4725ي.‎ 4565 4494 °9 1 ۰ 
+e ٠ آ2م‎ . 7 a : 
+۰ ۶ 82 °. Copeland's 
+: - «COMA BEËRENICES . . ۰ | ااي‎ 7 0 
+ا‎ ê : : . Septet 
+FS Black-Eye «e ۰ @23 ا‎ 92 
+٠ O : : E ١ 
+`: ي‎ #7 @ Cr. +20° 
+1687 : 1 
+
+
+°. ۴ 1 “کي‎ M83 ® 4064 
+5053 @M33 ا‎ : 
+©. 36م‎ : E 
+a 0 ® 27 e w°* . 95 
+© . 
+ا‎ : 4651 0 
+E. 4710 ˆ ْ 8م‎ : ۰ 
+١ M91 $°. ° %99 : ° Denebola 
+SSSR SaaS bed aa eS en ENS STAGES RNIRRSAS ا © ن © © ا‎ ۰ 
+4866 E " MOR Rigg ege : 
+اوتا ی ا ر چ‎ LENS M87 0 0 E, ۴ 
+° M60 M59 3810 
+کک‎ . 4178 
+3 SS. OS ا‎ 
+0 o ۰ 
+Ps . 
+جه دو‎ 
+۷ 
+FH 
+G . 
+° BK". oM6î 
+44964°_ 4457م‎ 6 
+ٍ ° 5ي‎ 
+م 3 66ھ 4900 ن‎ 
+: ° © 4536 
+4643 
+
+
+.ا 
+
+
+Autumnal ®‏ ر 
+Equinox‏ 
+
+
+Wild's 
+Triplet | 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+8ه 4 6ك S6680 RS‏ : : 
+9 م 1 © 2 0 . ۰ : 
+*° “‌ٗ ۰ 2 55/76 .5638 8 5775 0 ة ۰ 
+tt : -‏ 0 +5838 
+e: 053 109 # e‏ 
+هة ۴ e‏ 5846` 
+| کی ج ےپ E‏ 
+ي 0„ 573 a E EEN ES‏ 
+SS 0 < VIRGO‏ 
+٤‏ © » -®@ 11 :. 
+چ : ۰ ۰ © ۰ : 
+مر :  *‏ 
+٤‏ 6م د 
+e : 8 ° 2‏ 
+ke 05427 74‏ ست : ٠‏ 
+Syrma : ° $‏ „ 5634 ۰ 8 چ 
+۵ 3 `> | °06 
+2 م 82 ا . a‏ ا 
+0 2 95° : 
+E 7.‏ ° © ر ر 
+K 0‏ 
+: 2 | 
+r a 1‏ ۰ 0-8 
+e‏ 2 : 
+۰ ج |{ ی ا © ٠‏ 
+آل “د زه 
+2 ا کے 
+۰ : ؟ 29ر ٣‏ 
+٠‏ ر 
+۾ کے 1 
+کی ۾ 
+۰ 0 ® 2 کچ : 
+1 ۾ ر 
+Zubenelgenubi ° : ٠‏ 
+
+
+` (LUPUS. 5824. 
+
+
+,0 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+E 4781 “4742 Sombrero Galaxy ‘° بُ‎ 0 
+8 »- 0... «4700. 104 1 2 8 2 
+ل ا ا‎ iors 2 . 
+a a TE RU 
+E160 & ® 
+e و‎ 9 
+CORVUS 
+‘504 : 2 
+5247 5170 ا 63ي‎ 
+‌ اه‎ Gienah 1 37 
+. ۰ -«» : 
+. . 57 e5018 A 4038 8 
+E SE : E 4027م‎ 
+a : 
+٠ 31 Crt—A 
+s04 3058 | ي‎ 
+ges rT 7 E ES ...و‘‎ „ PK 303+401 € " 
+۷ 8B : 
+: Eom Alchiba CRATER 
+E e aE : r ٠ 
+S061 و 2 68ي‎ 
+" 0 5078 ۰ : 
+. ۳ HYDRA . 9 
+2 ê 
+/ Seashell Galaxy 6 
+4105ي‎ | 3923,4 
+4936 2 
+-30° 
+٠ 2 ۴ 
+* CENTAURUS , 
+-®- 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+4296 
+
+
+5419 و 
+CENTAURUS‏ 
+
+
+-»- 
+
+
+Ci . Menkent 
+
+
+e د‎ 
+MM .  „¢IC4406 ,. 
+5643, To 1® 
+8 2 : 
+
+
+ِ 29 4402 
+
+
+e>) 
+
+
+„ h46907 
+
+
+dC orl ٤ 
+م6"‎ ° -@- 
+ر‎ IG Frat 
+7 „_ 
+se IS 
+
+
+0 
+° 
+
+
+۰ 2 ۱ ٣ i 
+3 1 CIRCINUS., 1 
+| NORMA TT ا‎ 
+٠ NF K2 8 .چ‎ 
+
+
+2 7 د 
+
+
+DD Rigil. Kent î 
+ر‎ 77374 
+e. Proxima ° 
+;' Centaûri, 
+
+
+O7 E 
+
+
+ا ر 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+م5061 ° 
+5078 101° ° 
+
+
+CENTAURUS چ‎ 
+
+
+٠ 
+» 
+
+
+8: : CIO 2F. 
+1 ©. ما‎ 2 
+TT Shh f.9 
+ا‎ 0 e 1373 ؟‎ 
+ص 1 زا‎ e : . 
+و‎ = Centaurus A 4709 1 ° . ° 
+ه‎ ٠ © Be ٠ ۰ ۰ 2 ٠ 0 0 ٠ 
+۰ 1 © °. e. ۹ 0. ۰ : “ اا‎ 
+"uy 2 ِ 6 « X ۰ 5 
+8 0 ~ ١ ٠ me ۰ ۰ ۶ “ -40° 
+. 4835 . 4 ٩ 1 
+5139 ٠ ` ي‎ aT | 
+EE Rmk1l4? ° 8 N60) © 
+۰. e f چ‎ . -» e 
+" ٠ @ : ۴ o. + e 
+» ۰ ۰ ۰ 4 
+: 04 aa ® . ۹ 1 
+© 49760 ل‎ 4 ۰ E 4 ا‎ ۹ e 
+2 : z ا‎ / C 6ُ 1 
+IC3896 ° f e, 
+1 
+ا‎ 8 ۰ © 
+٠ 9 e 8 
+° ۰ 1 هة‎ ٠ 
+. ا‎ 1 
+
+
+. 1 
+Blue Planetdry . 
+3918 ٣ 
+
+
+„RCW, S9 
+
+
+© ۰ ۰ 0 ّ 0. / و‎ Xx 
+a 2 O / 9. 
+دب ر‎ 8 1 4 50 
+
+7 E. ٠ 0; 
+
+E |C 2581‏ د 
+ك a‏ 
+
+
+9۰۰ H399 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+. 
+
+
+0 
+TE 
+2 
+ا‎ ۰ 
+e e 
+
+
+N. 5 : 6 0 0 
+." Coajsack gi 
+
+e. Proxima ° 1 4 
+
+.. CeN@aU |. e... 
+
+
+N ESO 37-13| E 0 
+0 SE MES 2 4463 . 
+mMvdBH 63 °. «° ° +: „PK 307-4.1 © 8 
+| ¢4 ` < ICA91- 
+n ٍ ‌ 8 ا‎ ٠ ٍ ٠ «e # و‎ 
+-. - -@ ۰ ۳ 
+
+
+CIRCINS 
+
+
+.“ 
+
+
+L1 CARING © 
+TT ج‎ 
+
+
+19h i 1 e ا‎ 1 @- ٣ | 
+e © e 8 . 
+*. /⁄ 6438 5 4 ا‎ 
+e / 8 ۰ ٠.۰ a ES E r 
+South Celestial Pole... 
+e6 : : 0 
+h 0 ٠ 8 ٠ e0 
+20 : ا‎ ٤ : 
+--@ ا‎ 
+
+
+ا 
+ع © 0 
+„X ESO27-1‏ 
+Oh 1 2h g3 4h 3h‏ 23 22 
+
+
+. ۰ 7 
+
+. 2 & 
+
+ف و 
+IC 2031‏ 
+
+
+211 : 
+Ua e» 
+
+
+Charts 51-60 
+
+
+Right Ascension 15" to 18" 
+
+
+This section is highest in the night sky 
+around these times: 
+
+
+Evening: July 
+Midnight: May & June 
+Morning: April 
+
+
+i 
+
+
+32 3 2/23 
+
+
+2 
+ه 
+
+
+HY) 4 ر‎ 
+
+
+WA e, 
+
+
+Sky & Telescopes Pocket Sky Atlas 
+
+
+Chart Legend 
+
+
+-@- Double star Open star clusters Galaxies Bright nebulae 
+
+
+y0 
+
+
+: 100' x 20' (to scale 
+9 Variable stars 50' (to scale) <20" \ ( ) (to scale) 
+
+
+x Special object Globular clusters @® 40' x 30' (to scale) 
+
+
+@ 9 >20 
+
+
+Dark nebulae 
+
+
+-- Reference point 50' (to scale) <20' (to scale) 20 
+
+
+Planetary nebulae 
+
+
+- Fainter star © 0 
+<20" 
+
+
+Star magnitudes 50' (to scale) 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+gh 
+۱ © 
+gh 
+26558 
+0 
+2 
+0 کک‎ ۳ 
+@ َ 10h 
+/ North Celestial Pole 0 5 ۴ E 
+ا‎ ۰ a 
+„. CAMELOPARDALIS + ° 
+۰ * E56 Es 
+: 12h 
+© 
+r URSA MINOR .v 
+6 8 8 ده‎ ۹ e. 
+Kochab 
+8 70° 
+. Pherkad ° 11 ٣ 
+٠ 9 
+° ٠ : : 5 ۴ 
+۰ 0 
+و‎ 553 27 
+۴ . North 
+و ا م‎ Pole 
+36 . 
+ا‎ 
+28 
+
+
++60° 
+
+
+: eW 
+0) is 
+Grumium . ° UGC 10822 
+SS... 
+
+
+17h 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+19h 18h 17h 
+54 ®. 4 0 ْ ٠ 
+و‎ .* 26% . 
+E . 2 2 ۰. ْ 
+» ۰ 39 1 VW e 
+@ : 1 
+5 8 . (O0 : 
+bi 
+2 | 0_% 
+„ *elGrumium „ ° UGC 10822 ,.| DRACO AT 
+ع » ج‎ ۰ @ ® E ٠ 
+: AH 
+٠ 8 
+5 
+® ٠ م‎ ° 
+
+
+2 "“Eltanin ° 
+» E 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+16" A 15h 14h A 53 
+
+
+8 5 4کو 
+ي و 
+xX URSA MAJOR .. ° 8O Mizar‏ 
+56780 2ي 
+ي 585 5 
+AT 5985 ۴ ۴‏ 
+E‏ ۾5473 5631 . EGasich‏ : 
+ا 0 4 010 .° 3 ۰ ٠‏ 0 ا 
+e O : 1‏ و587 °۰° 
+ۇت | ¥ : ۳ 4 > 5907 
+S866. : 5‏ ۰ 
+E. 24‏ ة | .- .4 : 
+٥ ©‏ 8 0 
+٤‏ 0 ج © eM‏ 
+e : : ` Eg‏ ت و“ hl‏ 
+5676 2 ۰ : 
+EG : ۱‏ ا روید 
+e‏ کڪ : 4 ی نے . © : 
+٠ @‏ : ج 
+eT : ۰ " VENATICI‏ . ° 
+90 ; ا E‏ 
+XX“ : "۵ 33‏ 
+2 ۰ چ ^ : 1 
+5371 * ج : 2 اھ اچ 
+٣ 0 * +40°‏ 6 1 
+: : ل 
+شي : ا | 2 a‏ 
+٠ ۰ ّ‏ أ د : 
+y2 er | ¥ 3‏ 8 
+Bp i‏ ° ا : HERCULES‏ 
+e O28 : ۴ 2‏ : 
+1 ا . 0 ا 
+Alkalurops‏ ۸ 
+0 , & 
+٠ U‏ 
+tT 0° ٤‏ 
+: » ° © 6° 
+° 
+a 5 5‏ 
+30°+ . . 
+OG:‏ 5 که 
+ى 8 ٣ه‏ : 
+٣ .‏ .0 = . 2 
+آي e‏ 
+CORONA BOREALIS 0‏ ° 
+E‏ 
+(a B ® Nusakan :‏ 1 
+a.‏ 1 9 
+: 1932 °8 
+Alphecca‏ ع . 
+E‏ # 
+Blaze Star n a‏ ۲ » کک 
+a RE LR ROE 0 a @ ٠‏ 
+RU 8‏ 
+SERPENS CAPUT :‏ 
+
+
++20° 
+16h 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+Yed Posterior 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+0 
+O — ٥ e 
+۰ +30° 
+۰ 1 
+e 
+1 
+Alphecca بې‎ 2 
+ا خا‎ 94 1 
+E e ES [= Blaze Star E a Ê e a A 
+E ۰ 45 
+RU : . ۰ ه‎ 
+` 8 BOOTES ° 
+e TART PTS 1 202 
+© 
+ا‎ 
+5: 
+@-K : 
+
+
+eouuucscuscosssa 
+
+
+27 ¦ اا 49 
+
+
+-»- 
+
+
+IC 4593, : 
+* 
+
+
++10° 
+
+
+Unukalhai 
+5 O 
+
+
+0° 
+
+
+Yed Posterior 
+
+
+LDN 134 
+
+
+o 
+® 
+چ‎ 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+56 17h A 16h 
+
+
+vd 111 
+
+
+:9 ا5 
+HERCULES ° ١‏ 
+
+
+Mi mle ONKOL 446 0,0 ee: 8 
+
+
+,SERPENS 
+CAPUT 
+
+
+eases irc Weransar 
+
+
+-10° 
+
+
+LDN 219 
+6445 
+
+
+|C 4604 , M0 
+
+
+A 0 0 
+
+
+TW 
+
+
+B262 
+. CPS G36 
+
+
+5 44° 
+
+
+‘Pipe Nebula Tl. 
+LDN 1773 e ا‎ ٠ 
+
+
+5 م‎ 5 oem g4 +۰۰ ا‎ 
+EDD OTD 4 E 
+۰ 
+
+
+E E ag po 
+e 2 ٣ 
+٣ Galactic Center 
+E ٠ 
+
+
+2 5 M6 N449 i 
+e (4 
+
+
+BM 
+۰ a i 6383 
+۷703 7 28 e ⁄ 
+
+
+© 
+
+
+M7.‏ 0 ا 
+
+
+16 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+16h 15 
+© 3 2 : 
+: : 5921 1 م"‎ 
+. © 
+* 5 : : 0 e ټ3668‎ * °RS 
+mical TOE ® «e, 
+و‎ 5 ME * SELL ° 6 
+@ gO o, 5638. 
+. 5 E 1 
+: ي‎ 813 3 
+e م تھ ا‎ :S850 5846 ° 109 
+@ : a ۹ چ‎ 8 
+2 5 e RTE e 0 
+وک و ر‎ eS © 
+: و ي # رة‎ 5713 55849 | 0 
+SERPENS „,. i 4 ° VIRGO 
+CAPUT : i e ° 
+6 
+۴ ©» . 8 e ٣ ٠ ۶ 
+> 1 ¥ HU ۰ ٠ 
+1 : : : 5634 ® > 
+LIBRA *~ sg : : 
+e 1962 ٣ . 9 : 
+کر ا‎ 8 WO FF Ee @ 
+® Zubeneschamali ب‎ 
+: -10° 
+اع‎ e 2 *-e 
+48 : : 
+ا ر‎ 
+li ٠ ا ا‎ 
+: 6 e ° e کس‎ ٠ : : 
+: وړه‎ 2 a و ل‎ 9 Zubenelgenubi : 
+: O : : .: 
+: ا‎ 0 . : 
+ا‎ ٌ ۰. ۰. 8 
+٠ ©. a 2 : 
+: E 0° e ٣ e € ° ٠ : e 
+اھ 0 5 ك 0 ا زه‎ ۰ ° e 
+3 اح‎ S5 5897 ° ا ی و‎ 
+: 8 HN2: 3 20° 
+
+
+ln qr, SS CO 
+SX Orr 
+
+
+CENTAURUS 
+
+
+e 
+
+
+Sky & Telescopes Pocket Sky Atlas 
+
+
+17h 
+أ ر26‎ 1 e ES aan mie ا‎ EE 0 و‎ 
+ll TT 22٦ ۰ © 
+FS, © 614 `Sh2-9 ى‎ 
+e vdB 107 08 ° ۹ 
+mM e 3 ٠ 
+: . 
+۰ md, ّ 
+' 24م‎ 1 ۹ " © 
+0 EA PS E ORE 
+0 
+۹ ۰ .)°( »: 
+© e 
+4 & B2 8 e -@- e e 
+0 252 10 1682 27 . 
+. ¥ ° ۰ ٣ 
+ر‎ # o : 
+# 6357 0 ا‎ E 
+ll. « ۰ 1 S1 25  SCORPIUS 
+RCW 126 x ۰ ۴ ٠° : 0 
+n a RI ob | 
+63024 * AN ° 6139 Bel49: ¢ 
+e Bug Nebula OM EE 0 ` 6 
+
+
+eases asobeeceeconn 
+oon 
+
+
+60673 
+"6208 C299 Kê ِ 
+د‎ 
+
+
+"RCW 106 yg REW 103 
++ RCW 04 7 ٠ 
+6253 ll 
+
+
+EE 
+و 637 ا‎ 6268 
+
+
+128 س 
+
+
+B263 کچ‎ 
+
+
+8 0 1 ٍ * 
+o a PD ES 
+. ®. V6360 
+E e, 
+e 2 6 ° 
+“ˆ. @- 
+. » 
+.. CN © 
+٠ C451: ۰۰ 
+٣ و‎ 
+
+
+a 
+
+
+° 
+VB ٠ vdBH 81 
+
+
+8 1> 
+٤ V5 ا‎ E 
+CI e Ne 
+lT ا‎ ' SOM °» 
+ا ا 1 ا‎ 0? 138 10 N (6025 ii: 
+5اه‎ ESO 137-18 
+e Ar 
+۰ | @ 0 N ۰ U” 
+' ل 300 و‎ 1 
+
+
+e, 8 E 
+
+
+0 
+و 8 
+
+
+Pipe ` ۰ 
+LDN 7 I 
+
+
+^ TELESCOPIUM” 
+0 IC 4797 
+
+
+Sky & Telescopes Pocket Sky Atlas 
+
+
+2 
+
+
+SCORP US 
+
+
+54198 
+
+
+CENTAURUS 
+
+
+©” 190 Menkent 1 
+
+
+Ç 4444 ٠ 
+56438 550 
+
+
+۰ 1 IC 4406 1 
+©1 
+
+
+. 
+0 
+
+
+-40° 
+
+
+۶ 2 
+a CC 4402 م‎ 
+
+
+٠ 
+. ا‎ 
+٠ ۰ 
+
+
+4 ESO 221-2 
+
+
+elt. Bm 4 1 6لا‎ 
+
+
+ENTA U RUS 
+°. ° RV 
+` H606 0 
+
+La oR ٣ 
+
+E 
+
+
+َ 0 . " W737 . E 1 5 
+Proxima . 
+~~ a ٠ Centauri ° 6 
+
+
+14۴ 13" 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+Pismis 20 
+
+
+OCTANS 
+
+
+Charts 61-70 
+
+
+Right Ascension 18" to 21" 
+
+
+This section is highest in the night sky 
+around these times: 
+
+
+Evening: August & September 
+Midnight: July 
+Morning: May & June 
+
+
+f nl‏ ا 1 ا 
+o 7FI) 2 18 / ST 15 |‏ 
+
+
+8 / 
+a NA 
+
+
+i 
+ا‎ 
+
+
+76 27 67| 56_ 3۴ 6 4736 e a: e 0 76 7 
+CA PRICORNUS ud ل رز 1 / 1 کی ی 1 8 تی بی‎ 
+E a 2 ۱ 0 
+
+gl (28 `‏ 8 |59 55 |69 68 
+ا ا 2 1 0 1 / 8 
+
+e |‏ ج ا e‏ 4 ا 
+
+١ 
+
+
+/ ا / 60 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+Chart Legend 
+
+
+-@- Double star Open star clusters Galaxies Bright nebulae 
+
+
+9 
+
+
+100' x 20' (to scale 
+9 Variable stars 50' (to scale) 220 \ ( ) (to scale) 
+
+
+x Special object Globular clusters @ 40' x 30' (to scale) 
+
+
+@ 9 >20 
+
+
+Dark nebulae 
+
+
+-- Reference point 50' (to scale) <20' (to scale) <20' 
+
+
+Planetary nebulae 
+
+
+- Fainter star @ 4% 
+<20 
+
+
+Star magnitudes 50' (to scale) 
+
+
+Sky & Telescopes Pocket Sky Atlas 
+
+
+12h 
+
+
+CAMELOPARDAÎIS * 
+
+
+: 2 : -@- 
+۰ e / « ٩ 
+47 ا‎ 2 : . 
+لا ا‎ SS. ا ي‎ 13 
+0 6 ٠ e 
+North Celestial Pole ا‎ 
+6 م‎ e U » © 0 I $ چ چ‎ 
+e 4 ۰ E, ٠ 8 
+FF aR ا کی ا چ‎ 
+٤ RX م‎ e kk 
+1 0 1 © ©. © E "Ne 4 
+8 AR, ۰ .° 
+9 OE ا‎ e GS CO e 0 
+
+
+CEPHEUS 
+
+
+URSA MINOR. / 
+N . £ 7 
+
+2 ی‎ 0 
+NE ee کا‎ > 
+
+
+15h 
+
+
+Dn 
+en 
+oO“? 
+TS 
+
+
+E ll 
+
+
+Sky & Telescope’'s Pocket Sky Atlas 
+
+
+6 2 22h A 21 A 201 
+
+
+ape 
+
+
+TT "oa 7 6939 
+N r 069469 NE 
+E E N 140 1 O a بچ‎ r 
+٤ CEREUS ™ o Te 
+ll 
+3د : ج‎ eee : 
+N * 33 
++50° 1اا‎ TOT OOo OO o TS 1 e ٠ ° © ۰ 1 ٠ 
+4 
+e | VIA ° 
+e 1 ٩ 1 . 1 
+۰ € م ل‎ 20 » 
+PE, ٤ ٠ . ‘Blinking ° ° 
+Mi Planetary 1 
+ے6826 ا‎ 
+1 maw 0/4 9 
+4 a 762. 0 / 
+4 5 ه ,70397 کک‎ 
+SC 3 8 
+LL * North A Americ Nebula > < ° 
+ا‎ Ed ۰. lS 
+a *Sh2-112 £ . 
+8 VIO. ° ۰ Elican bul B46 : 
+و‎ İÇ S068 „ ! | 
+Oe o. «Norther . RR 
+ا‎ o Coalsack 
+70 ا‎ i 
+SS. wu F4 KE e bi 
+. ,  Piazzl sflying: Star’ IC1318. 7 
+٣ ١ 7063 ۾‎ 1 0 ٠ 
+. 1 80-65.1٠ ۱ 
+. Et 1 0 8 . e ٠ : Fn. ® © : 
+ev r Egg n vdB 133, Berk 86 a i. 2 ا‎ 2 , 
+€ ۰ -» . ۳ 
+۰ e/C 4996 ر‎ ۹ "e. و ا‎ 5 
+° e 
+‘© ۹ 4 . Sh2-104 6883: a 0 
+. . 35 ° N 7 4 
+1 ۶ ْ “Bur 2 Sh2- 101 1 0 30 
++30 6 e 0 449% 17 1 © 
+9 . 0 BE © 
+3 1 :ا‎ ZI6 
+۷ 0 1 © 
+7 ® N.“ Nk 
+م‎ °` a BS NT 
+و‎ m-1. pg ل‎ 
+ا‎ ‘Fogtprint Nebula = M1-92 
+27 MG ES 
+. | «. 9 NR 8 ۰ 
+dd #6882 | al 
+٠۰ «» 7 + Sh2-88 10م‎ +° 6800 
+ا‎ E el oak: و‎ 
+VULFECULA ٠ BE OLD 
++20° ا‎ e E DY OE TE 0 
+. ,; Pupbbell 6830 4 0 vdB 126 
+dg mT ھآ‎ 4 4N4%۰٠۽٤‎ E ° M7 2 e 
+2K ١ ۳ ه ه‎ 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+63 ھ 
+
+
+0 17 
+۰ e 8 E UGC 10822 ت‎ 
+® ه‌‌‎ ¢ 6 2 39 „(© 3 e . 
+8 rumi 5 ê ۰ e 
+ium 5 
+: @Alrakis 
+
+
+g M92 
+
+
+‘HERCULES Gass 
+
+
+) +40° 
+٤ ا‎ 1£ : 
+٠ 0 . چ‎ o ® 
+2 a و ي 4 وا‎ 
+٠ ir +30° 
+WwW 
+89 873 ° 
+» e 
+© 
+2ي‎ 
+e ® 
+TC ا‎ ٤ 
+VULPECULA 8 
+RE oS 
+و ا‎ lS ۰ 
+
+
+18h 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+-w- a ® 2 
+٠ 
+
+
+9 1 
+Veil Nebulg 6960 . 0. + 
+
+
+oes 
+U EERE 
+ea 
+
+
+6940 
+" 9 7 
+E 05 f 2 
+: ٠ 6800 5 
+<> 86 
+2ه‎ ° Ock و‎ 2 
+© 2 ٠ 8 17 3 0 
+VULPECULA êz, 1 ` 
+۰ ٠ vdB 126 
+و‎ ° 8 1 M27 ۰ BE, 
+29 1 
++20° MS e... ا‎ OE 9 .0 AEA EEE AEE 1 . 
+
+
+OM. 
+ه‎ Harvard 207 
+
+
+٠ د‎ ۰ p7. َة‎ : ¢ ٣ ۰» 
+
+“RS % MM EET ا‎ e 
+: 6 غ‎ . 5 »- 
+17 «RAQ: ۰ ۰ 
+© ٠°. ® 8 ~۰. 6 © 
+EES e 2 n . و‎ 1 hr e ۰ 
+© Mh ۾„ 8334/3367 . ك‎ 
+
+e» '" e: bi 
+
+e - » 8 ۰ 0 E e 1 7 
+
+0 ۰ ٠ ا‎ RT ۴ 
+
++10 « °Tarazed.Y e ا‎ 
+: a ._ e ` 2: Triple Cave 
+, DELPHINUS 
+۰ 4 ااا‎ 
+» ا‎ | 8 : 2 
+° © 0 : ٣ 1 1 
+. | : ا‎ 8 Alshain 
+1 0 e 4 ٣ O 
+٠ ۶ : 
+1 a . ‘۰ 1 V1293 N° 
+
+
+Cr 401. 
+.ٍ . © 
+
+
+21۴ 20h 
+¥ 
+
+
+Sky & Telescopes Pocket Sky Atlas 
+
+
+aT ٠ 8َ 
+e» Ring Nebula : : e 
+۶ 2 :. 4 
+e i ° © 
+
+
+0 8 ٠ ۰ 0 1 © 
+
+VULPECULA’ . ® e 
+
+vdB 126 ._2 ` ۲ E 98 
+1 RS n 
+
+
+99 o eehi 's 
+
+
+e . ` PRuLES 
+anes 4 5 : ٤ .ِ 
+8 tS ۰ 
+e : e 0 ۰ 
+. TSIM. , «© “ 1Q : 
+۹ FF. 1 ° ° © ۰ 
+٠ ° 93 . 
+`, أا‎ °`" 58 tt 
+Ms POE ۰ ا‎ ٤ ا ر‎ ۰ 1 2 2 $ 
+: e N E 9e... 
+۰ + ۰ i, ° ۰ SAAR EEE g۰ 
+@ 2 0 ۰ 2 ۰. ٠ ٠ 
+e: ۰ ۰ 
+1 ي‎ : 0 2 : a : ۰ 
+11 ٣ ا 2 ا‎ ۰ 
+° [DN 684 MES RX 2 
+' lle ا‎ TT e 
+
+
+8 22404. „© +2109 
+ry ۰ ۰ Nm e 
+«LDN 673 SS „ PK 38+121 - 
+
+
+ol ° : E 
+
+
+oll e „ OPHIUCHUS . 
+: R : 
+
+
+e e 
+1 e . و‎ 
+NÎ Ls eS 3 ۵ 
+249/ ١ 22375, < م ک‎ . ee 8 Çebalrai 
+
+
+۰ : E ll ۰ 73 ê Barnard's 
+۰. ® 6756 1 ۰ ٣ Star ® ٤ e 
+
+
+3 
+جح‎ 
+کک‎ 
+7 
+E 
+١ 
+2 
+8 
+
+
+. AN vdB 123 
+4 ا‎ BD : 1 : 
+6790 N 6760, ‘TT ا‎ Ny ° . e. 0 
+
+
+6 Nu BS | ra ees LDN 617 e . 635 
+
+
+& ٍ ا‎ ۰. 1 : e: LDN 56 ر‎ ۰ 
+EAN BL LDN S82 . CAUDA 
+
+
+5 BM م‎ 
+MN mm OG © MN OTT 
+۸ F90: 4 ۰ 
+6751. لھ ا‎ 
+° B134 9V(c)2: 
+
+
+a 83 ` CP 
+5 18" 
+
+
+2 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+2 
+
+
+0 اھ 5 
+
+
+AQUARIUS ٠ 
+
+
+Little Gem ° 
+@& ٠ 6818 e ٤ 
+
+
+: o 
+: Barnard's/ a. ® )ره‎ ( 
+۰ @ ۹ e 
+: 61 Galaxy ا‎ e 
+۰ 6827 556 4کے‎ 1 ) 0 
+» 1 ۰. 
+: © e e 
+: 2 © : 8 43 
+1 e 1 Bu. 
+° 300° 2 
+: ll. 
+اا‎ 290, 
+e ۳ x ٠ 
+ي‎ % vy 
+52 لام‎ 
+i 60 ١ 
+e٠8. SAGITTARIUS 
+۰ -® 2 
+N POE 1 02 °9 : 2 
+e 0 RR ® ٣ 
+. e “ 
+5 M55 
+۰ @ ؟‎ 
+. © ۹ ٣ 
+2 ۰ 
+2 5 . -RY 
+Oe 
+© 1 
+٠. 2 : 
+ا‎ ` ٤ 
+` MICROSCOPIUM : 8 ٤ 
+. ۰ ا‎ ۰ ٠ 1 ا‎ 
+TOE هة ج‎ 
+
+
+Sky & Telescopes Pocket Sky Atlas 
+
+
+19h 18 
+AEE EE 4 67-@- 
+: °» .. © 
+1 gdb 123 2 
+"ma me LDN G7 e 
+: ك ی‎ 
+7 8 : ° ن‎ 59 =d 
+OM . rT 
+LDN 557.4. >LDN 564 o 6935 0 
+A00114 u 8 KS : ر‎ 
+LDN, 581 ۰ Sh2-64 2 ll 
+4 ° ss Md © 
+0, N BT] N O 2 6 1 ۳ 2 
+ا ا‎ ld e : ° : 
+۷ ) E e . : | PRO ê M14@® 
+C و‎ : : 
+6751 e 5 e٠ ° el. ِ : ° OFM 
+B134 i 8 1: 
+‘W „." B133 Wild Duck ۰ 
+50 ° | ;Cluster , 0 : . @ ' 6539 
+٠° © ۰ 0717 : ۰ 
+۰ ". هة‎ > 
+TS 0° 
+ll 3 
+. ا‎ ES EG ll TN r ۰ 
+ı: SCUTUM 23 SERPENS CAUDA 
+rı Eagle Nebula 6° 
+. ۳ MiG °` © e 
+٠ : Sh2-46 ٣ 
+e E HH | o 
+o 5 ً YZ N aE 0 _ Ömeğa ula MI 
+dF -» 2 IC ZOT OM 8 
+٠ ° 6645 Min 3 i M24 Saf COU TE 
+۴ e n 0 
+. i 892 8840 : 
+CC rl CL jc 4715 : ۰ 
+8 % Fl 6706 °. ۰ Yi. 4 e ا‎ : 
+3 » h502 ٠ BB e 8 Wz 2 2 KK M23 
+00 -V356 - 
+1 I e 12835 a LDN 219 . 
+E 6* ۰ 5 
+7 2 ه‎ Cr 394 إ3‎ 1 i 1 6440 a ر‎ _20° 
+: ١ 2۰ 28 6583. ° M2 20 e 
+ECIIBFIC x lL 1 280° 6629 lc o 8 
+/C r VX : 
+OVO TH, E 6546 e FONT 8 
+° DB 2 5 r ا‎ B262 ; 
+LO 1 0 e. u 
+e. M28 6559 1 
+E ا‎ |i i - Lagoon Nebula و ا |5 ا‎ 
+ِ Kaus Borealis „654 63 op e 6369.49 
+۰ Pipe Nebula 
+® LDN 3 
+Ascella 
+RY 
+72 6728. و 3ا 8 ا‎ 
+e 7 8 e 
+34¥ ا‎ | 4812 ۰ B287: .-SCORPIUS ۳ 
+# E, ee aL ٠ 6 7 6441 B257 ` + 
+ا‎ G Shaula 
+: „RCW 126-m 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+20 
+CAPRICORNUS 52 
+6907 : 
+® : 
+1 59 
+e ۷1943 . د‎ 
+1 س س‎ RR © 
+2 ^ e 2 ہے‎ 5 M55 
+ت‎ ` h218 * 
+3 5روک چ‎ ٣ ا‎ 
+1a ا‎ 02 
+e 2 ۴ء‎ 6 ٠ 
+٤ ۾‎ 1 i, ۴ g1 
+: : 6 8 -®- 
+افا ر‎ . ٤ 
+
+
+a @ 8760. 
+
+
+TELESCOPIUM 
+0 ب‎ 5 Rig 
+5 C4889 
+
+۴ ور ,۸227 
+
+
+RRo 
+© 
+
+
+| C4901 * 
+ه0‎ » 
+
+
+& 
+o 
+
+
+. Lacaille 
+
+
+20° 
+
+
+-40° 
+
+
+-50° 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+٣ ©, 
+٠ 9 M2 0 4 
+
+
+28 E Tifid Nebula 
+0. 
+Kaus Borealis e 
+0340 ° M8 = i, Nebum. 
+هه‎ 53 °63 Oph 
+
+
+. 
+
+
+Butterfl 
+ll 30 
+
+
+> 
+
+
+erase ceen 
+
+
+A 
+vo 
+IRS A 
+RR 
+e 
+ا‎ 
+
+
+0 
+ee 
+
+
+8 ه.,‎ - 5 
+RK e 0 ٤ Rs j ٠ 41 2 Shaula 
+RukDat 8 E 3 E 
+. ١ ق‎ Lešath 
+
+
+28 اوور ل 
+
+
+SL 26 
+
+
+. RCORPIUS. -40° 
+` 8... 
+1 0 د‎ ٍ 8 
+
+. 6308 e ~6322 
+
+0 
+
+
+PK 342-141‏ م ر ۴ 
+
+
+e : 99- : ي‎ 
+: 4 
+e” . 2 / 
+U, ° TM | fc 4797 I / ٍ 
+. | TELESCORIUM 9 
+REE EE e 2 ف‎ 34 . -50° 
+I O e د‎ ` 
+PAVO ا‎ 
+6752 J El 
+8 
+/ 
+
+
+19h 18h 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+70 4» 
+
+
+RRo, ESO 185- ٤ 
+
+
+6943 
+“٠. 
+
+
+0 8 ¢ C5052 6876 . 
+Y۷ . 
+
+
+a®*\ OCTANS 
+
+
+2 Mel 227 
+
+
+eFSO27- ® 
+ET 9 
+
+۸ 
+i 
+
+e a 
+
+
+٣ I564: 
+` CHAMAELEON 
+
+
+jC 205° 
+لاہ‎ 2 O mg fees 
+3h 
+
+
+Charts 71-80 
+
+
+Right Ascension 21" to OF 
+
+
+This section is highest in the night sky 
+around these times: 
+
+
+Evening: October 
+Midnight: August & September 
+Morning: July 
+
+
+۸ 
+/ ١ / / ۱ 
+: | ıa /31) و‎ A211 o f 
+
+
+8 4 ہہ‎ 
+4 ٠ TA و ن‎ NIS 
+0 ر‎ : Of 
+67) 56_57 47367 3726 276 
+FORMES Sa | gi COT 9 أ کے‎ / 9 
+Fomalhaut 2 9 3 ر‎ CENTAURUS ™ ٍ : 
+۰. 4 "4 1 0 
+
+
+ا 
+
+
+29 28 3839 |4849 إو 8ا 
+
+
+© 7 ا ا 
+۱ | ر 0° 
+ا : / 
+
+
+78: 79 | 
+
+
+/ ر 
+CAHRIAIK ®‏ 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+Chart Legend 
+
+
+-@- Double star Open star clusters Galaxies Bright nebulae 
+
+
+9 
+
+
+100' x 20' (to scale 
+9 Variable stars 50' (to scale) 220 \ ( ) (to scale) 
+
+
+x Special object Globular clusters @ 40' x 30' (to scale) 
+
+
+@ 9 >20 
+
+
+Dark nebulae 
+
+
+-- Reference point 50' (to scale) <20' (to scale) <20' 
+
+
+Planetary nebulae 
+
+
+- Fainter star @ 4% 
+<20 
+
+
+Star magnitudes 50' (to scale) 
+
+
+Sky & Telescope’'s Pocket Sky Atlas 
+7h gh gh 101 111 12۴ 13" 14h 
+0 ٠ 15h 
+246 ۰ : i ® 
+CAMELOPARDALIS 2268e ا‎ 
+
+
+. 0 
+0 رر 8° ا ا و2‎ 16h 
+: aھ‎ 
+: ‌ ٠ . 1 
+460 ر‎ a 1 e, . ٠ 
+0 “$s ۰ ۴ 0 e ا‎ 17h 
+ا‎ e 0 a ي‎ ٠ e Se 
+aM a -@- ۰ E per" 2 ۰ . ا‎ 
+0 اه ر‎ e 0 188, ٠ 8 ا 8 ت‎ ۰ 
+© 5 4 ۶ د ن ا‎ 
+بر‎ 5 AR ؟‎ & 5 ْ 35 
+° ۰ e ê 4 18h 
+: 75 : 
+-e- 
+» DM—o ۴٣ 
+
+
+24-%*% |. 
+1% 
+
+
+e 
+0 -@-* e 152 
+4 . 2 
+
+
+َه 0 » ۰ 
+ا 0 4 
+
+
+۰ 2 ۳ 7129 
+I us 1 7142 
+0 . . 8 ا‎ 3 
+ll e ° 7 e kurhah 1 
+3 ,„ Cave bul, ۰ ٠ . 
+
+
+VVe* ۶ 1 
+` ekl SBS . TT E _ . Alderamin7” 8152 > 
+. H ° E اا 0 ۱ اه که‎ 2780 9 +60° 
+
+
+ll 
+
+
+: 3 VdB 140. 
+
+
+schel's Garnet 2 
+Star 0 
+
+
+Jc 1396 ا‎ 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+72 a . & 
+
+
+٣ "M03. 
+
+
+3 
+
+
+°. e CAMOPEIA ° ٍ ,„CEPHEUS 
+٠ ° RuchDah™s, , ٍ 
+
+
+7 ا 
+Sh2-188 „ 7436‏ 
+E V465‏ 
+
+
+IC و10‎ 
+
+
+@ 
+.@- 0 
+" ۳ 2 ¢ T3062 8 
+-» ا 0 . ہے‎ 0 
+٠ 1 789 ٤ 
+
+
+Bradley 3077? 
+
+
++50° 
+5¥ e 0... 
+O e 0 
+O oh ٠ 
+°. 7686 2 ّ 
+o # ؟‎ 
+117# 
+. o4 
++40° : ۰ ۰ 
+. e -@ ۰ : 
+6 ھ‎ ۰ 9 
+EV 
+16 11 
+E 7 6 
+) 13 °» 
+. 8 €, چ‎ 6 
+. ا‎ E ٥ ۰ %40 1 ِ 1 
+e: ِ ۰ ANDROMEDA 4او‎ ٤ ٣ 2 . ر ء‎ 
+کے اا‎ 2 ê ف‎ ge @ 
+: e E 5 ٤ 7 ِ 102 
+: ۰ و‎ = 
+۳ @ ۴ ۰ 6 
+931 
+8 Stephan's Quintet ٭‎ 
+PEGASUS 
+7457 ` 2 . PV 
+Matar e 
+@ 
+O ٠ 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+2 21۴ 20h 
+
+
+ANN 
+
+
+e 
+hd : 8 VW „Blinking . 
+ll ا‎ ® Planetar ر0‎ 
+
+50°+ 4 ا NC‏ 0 ك 235 3 mm‏ ا 
+
+
+cicfiscinnas 
+
+
+„_ w~ Le Gentil 3 
+
+
+َ ١ Ck 1349 4 IC 5076 B359 0 4064 68 
+
+8 3 ۶ © °۰ 
+
+"BIB. M39 LDN el h2 e ê6 
+کک‎ 7082, ۵ 7048 60 0 Deneb, B346 ر‎ 
+
+
+39, Sy O2 ji o 
+Ml E. E 
+E „Nebula, so +40° 
+ل‎ “8 
+ا‎ 7044 
+٠ o" 
+3 
+. LACERTAÎ: e, 
+٤ ا‎ 77. . 70 
+: o Yd 
+: a . م‎ "pars Flying 0 vdB PT 1 ي35‎ 
+e ‘0 ° 1 e 18 1 2 | ۹ 
+lias gg ® PK 806.1 u 
+° ٤ ¬ )C( 70 و‎ Nebula o 47 ٣ 
+> ۱ 
+© 1 E ۷460(0) 
+O ١ SV 
+EON CC 430? 
+RZ(Cc) : 
+1 9 5 e ٣ 
+ˆ 27 
+0 . e 
+PV 144 
+. م 1 دام ھ‎ 9... 
+° 8 : ۰ 
+e ASUS ٤ ۴ e 2 ۰ 
+ية‎ e a VULPECULA 
+e 0 . 9 = 0 ۴ ۰ 
+
+
+22h 21۴ 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+TITITIITTET WF TD 
+
+
+0 7331 
+
+
+8 
+Stephan's Quintet 
+
+
+3 . 
+
+
+0 : _ PEGASUS 
+٠ 8 ۰s : 
+
+
+. 
+5 8 : -» » 
+e 
+
+
+ی 
+ج ۹ | Ye‏ 1 
+
+
+:Algenib 
+
+
++10° ek. 
+
+
+3 
+" Vernal ا‎ . 
+Equinox E ۴ : 
+0 2 . Sa کک‎ n 
+٠ “ ABS 6 کي‎ 3 . 
+. ٠ 20 O 7556 8 
+29 2 ms 5 ۰ الا‎ : 
+a ا‎ ` AQUARIUS 
+e 3 6 E O E 
+e " KE E6 
+33 ۰ e ۶ K5 
+@ 8 = . © 
+کے ا‎ Î RE 5 ® e © = 
+0۴ 23h 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+22 
+
+
+-» 
+
+
+7331 
+Stephan's 
+Quintet, , »* 
+
+
+۰ e . 
+© 
+2 ٌ 
+PEGASUS 
+ا‎ 
+ج ° وم ° 6 فا‎ ۰ e 1 lt e 
+“ت و‎ FE SS 
+: : .““. gi DELPHINUS 
+۰ 2 a 7177 e 13 9 : 8 9 
+۰ ° ۹ @ : کو ا‎ e. ° ® 
+شد ا‎ ٠ ٣ و7006‎ 8 
+e : 0 2 0 H4 
+0 ۴ . e ٍ 2 7 Eb 
+5 6 RR ۰ نن ا ۰ ًة‎ : 1 
+" و د‎ . 15 E : 
+و‎ o2, : ۰ 9 : 
+- © 31 . . : 18م ا‎ 
+u 2 ا‎ EQUULEUS E 
+2 0 >. Enif و ا‎ 
+. : ج‎ 0 e : 
+°EE - ٠ ۰ 
+. 8 0 e | 1 1 2 0 . 
+2 ” ٠ -®- : ° ® 
+5 ۷ ۰ Kitalpha - 
+„ 03° Biham م‎ & 0 
+37 دت‎ : ©۷ ٍ . ۰ . . . 
+۳" ® e “٠. .° ۰ ٠ . ۴ ٠ . 
+A E عي ا ف گے کاس‎ 
+1 ® a ۰ 0 0° 
+ي هه ا د‎ # 
+. 1 Sadalmelik gE 32 e 
+0 © 
+۵ °32 5 وا‎ 
+© ( 0 ن‎ 
+°‘. Sadachbia 3 ٤ چ‎ 
+e ۴ e 21 . 
+AQUARIUS / ° 
+ا 5ه‎ 6 Sadalsuud . , ** « 
+
+
+Sky & Telescopes Pocket Sky Atlas 
+
+
+۰ : 
+. @: 2 x e 
+ق‎ 
+» © : 
+Vernal ) ) 
+quinox 8 
+۰ | : چ‎ n ك‎ 
+o e 0 e PISCES : 3 : 
+0 ا ي‎ ۰ Î 
+5 5 . ۰. 
+SEE, 5 = 1 
+e م‎ e, ٠ . : AQUARIUS . 
+0 3 O O CP ROE ¥ 
+e e E E RS 2 
+29° e O 
+4 7721 
+@ ٠ 
+ا‎ El 1 
+0 پو چ ی‎ 
+ا و‎ 
+e 8 
+1 . t4 
+۰ 3 0 2723 
+٠ ٣ م‎ # 0g e 
+: 4 1 : .ا‎ ° e 
+%6 ا و‎ 
+۰ a .ّ 2 : : 106 °03 
+AC : 9 -®- 2 
+` 08 
+| __ و ج‎ 
+20 e 1014 e» 
+۰ CETUS e 2 1 8 8 
+kas SE Eas agrees Rees 
+. اف‎ 
+£ : : ` 
+PISCIS 
+E 
+Fomalhaut „ 
+A۸2414 
+
+
+Sky & Telescopes Pocket Sky Atlas 
+
+
+Vo a e B . 
+
+
+- ۷ ۴ . *! Kitalpha ے‎ o 
+
+
+. EQUULEUS 
+
+
+2 
+LTT TTP 
+
+
+0° 
+
+
+271 AQUARIUS 
+
+
+Sadalsuud 
+
+
+-10° 
+
+
+Helix 
+Nebula 
+7293 
+
+
+N CL CNTY WFT 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+23h 
+® © 
+. ف‎ 7507. 
+2 © 8 : 
+۰ SCULPTOR 
+8 : EES 
+: ۷ 
+21 Y 
+م7793‎ 
+۹ Lacaille 9352, 
+1 ٠ MM e ا‎ E gaa senema 
+ERI: fF aie 
+رر“ ک4‎ e 1C 14597 وھ‎ 
+. ۶ 
+® e 
+74108 ٍ 
+7462 کڪ‎ 
+® 1 0. 
+ت‎ 724 e و„‎ 
+7590-4 52 
+8 | : a ©7412 
+0 ١ e @ . 2 
+: 7531 . 96و‎ 7 
+q „Ankaa PHOENIX 2 8 " َ . 
+2 ا‎ 4 ° </8 1 
+e ےہ‎ f 
+0: : . 
+E : #۴ . e. 
+°٠ : o r 1 
+8 ا‎ 
+5 0® R -«- ع‎ 
+6 : 
+. e e : E i 
+و‎ 
+> ت‎ E 
+- 7689 * ٠ 
+@ : K€ ٠ 5 
+50° "` تیت ے کے ) و کپ‎ 1 2 
+°DM & 2 
+0 
+2 3 : 
+q ERI ا‎ e ۰ 
+1 2ً ۰ v۷ 
+> 1 © 
+9 6 Ef ا‎ 
+: Qt ۰ 0 
+Aehemar “ رر‎ C0 
+2h 23 
+
+
+`4 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+2 zı 
+چ‎ C S201 : . 
+
+
+0 
+
+
+7213` AINa'ir û U A og, EA ٤ ا‎ 
+
+
+S 2 = : a e 6° © 2 0 
+2 7145 8 ي‎ 2 0¥ 1¦ 2 
+
+
+4. -50° 
+
+
+tê 
+JELESCOPIUM 
+
+
+Peacock 
+A27 gC 49 
+
+
+E 0 185. 4ک‎ ° 
+
+
+TUCANA 
+_ : 
+
+
+7192 83 
+: & 
+
+
+22 
+
+
+Sky & Telescopes Pocket Sky Atlas 
+
+
+23 
+
+
+۰C 5 SOO OSCE DET ER ا‎ 
+PHOENK agg a 8 
+٭ ي‎ ۰*۰ 05 
+e 
+2 ا 7083 7192م‎ 
+. 8 3 ® 
+"INDUS ; 
+: „i PAVO B 
+۰ ٠ چ‎ 
+8 2 
+ی ا و‎ 
+ا‎ 9 IC 5052 
+9 SÎ 
+0 ۶ ® 
+2 ة2‎ 6876 
+><IC.1660 : 
+-70° 40> Et ۶ 
+٤ اه‎ o. 8 . 
+
+
+OCTANS 7 
+
+
+Mel 227 ٤ 
+o. 
+
+
+8 
+
+
+PESO 27-1 e 
+x: : 
+lU) ° ê ا‎ 
+6438| ˆ e #0 
+N. 5 *. APUS 
+86 لاه‎ : : : 
+8 j e: South Celestial.Pole ٠ اک‎ 
+
+
+* MENSA «E. i R ي‎ 1 
+
+
+JE: 
+
+
+0 6 © 
+ا‎ E : o 
+2 2 
+1 r e 2 ک‎ 2 \ ۳ IC 4499 
+° @ ک‎ o ١ ا‎ e ٠ ۰ 
+0 . 5 ر‎ e 0 & هھ‎ -» 0 
+ی‎ J. Nn / @ 
+۰ e : × ° e9 
+h E e ۰ 
+6 9K ۳ : e 5 8 
+
+
+Close-up Charts 
+
+
+he following four charts show more detail in nebulous areas. 
+some of the most-observed Chart A covers the Pleiades and some 
+regions of the sky. Compared to of the nebulosity around individual stars. 
+
+
+those in the main atlas, these charts have This is the best-known open star cluster in 
+
+
+a larger scale and include fainter stars and the heavens, but here we omit the dotted 
+continued on Chart D 
+
+
+31 50" 31 48" 31 46" 31 44" 
+
+
+Pleiades (M45) ° 
+(Close-up for Charts 13 & 15( 
+
+
++24.5° 
+
+
+. 
+Pleione 
+28 = BU ® 
+Atlas 
+3 © 
++24.0 
++23.5° 
+
+
+Star Magnitudes 
+
+
+FF $F GG F7? 8E GS WIE 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+Sh 44m 5h 40m 5h 36" 5h 32m 
+,لى‎ . 2 
+0 8 د‎ . @ ® °. 
+۹ & » هة‎ e ه‎ 2 ® 
+Alnitak . 
+e . ا‎ e 
+ا‎ : 
+i 
+O . 
+۰ هًّ‎ 
+37 : 
+: e 
+e 0 
+e e 
+0 ؟‎ 9 ® 9 
+e 8 > ° ® 
+۴ e 
+e 
+یا4۶‎ 
+ا‎ 
+
+
+Great Nebula in Orion 
+6 . M42 
+
+
+Orion’s Sword . 
+(Close-up for Charts 14 & 16)— 
+
+
+Star Magnitudes 
+
+
+© © 
+5 6 7 8 9 1011 
+
+
+§ 
+I | i 1. ° °*0@ 
+
+
+s9€# 3 .. OLS, 
+ر‎ e ڇ ا .9 ي‎ sapnqıu6ey/ 115 
+a e 0 O 9st” ۰ و‎ e 5 e 
+: GF: gk ١ 869, 6 ° 
+ق‎ § e ن‎ : e ٣ a 
+8 مه‎ ۰. O2۸ Bı 
+4 2 eُ 8 e 
+e 3 . /ltt 2 @ ٠ £ ا‎ ُ 
+8 ۰ ê : ®۵ چ خڅ ت‎ ê 9۰ e 
+OL+ س ۵ ي ف‎ Crrt "80 . : 
+1 ا‎ E [ liy e | ۰ و : رو" 96% ۾‎ 01+ 
+ر‎ (Gt e7 J0 dn- -30|(( Ll qe . ار“‎ ES ٠ھ‎ 
+2 # : OCP 05% 9¢ e غ099‎ ۴ 9h xıqeıwapuıA fd? 
+Ja3sn xe! e ODB1ı . E: 1 e ا‎ 
+2ا . ک‎ | . ۸٠ : . ووز‎ N St PSI o. ° 
+ت‎ e 5 E 6 6 © 65W 1 Lr9 
+ك‎ ۰ ۶ ّ ٠ . OSS . 8W ê 
+۾ ° ل‎ MET ر‎ 8/rr Q28 1 
+5 ك‎ 0 2 . ٠ 
+بح‎ ۰ ّ 8 98 68N® ج‎ e ك‎ 1 . ٠© 
+چ ا ة م‎ 5 4 HÊ EF PEN © FESIL ps9 
+3 A DE ORS O RE. RR OS L1 e RL ب‎ 
+3 e ر‎ E a e EE geen. Sa CC E e 
+د‎ ê ° : e. 8 5 444 O : ا‎ e : ۰ 
+8 : 4 إ ا 689° 7 8 ا‎ 
+TC °٠ ۾‎ 66W “est LASt ® . : 
+ج‎ e 
+ك‎ epoqauag 
+1 @& 
+° ۾‎ 
+e ڼ‎ 5 
+O31 
+َّ e 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+E EO CO 
+E ESE AR COA AA E DARLEY ESAT 
+ARS 
+
+
+«large Magellanic cıouadl 
+.(Close- -up for Charts 20 & ٤ 
+
+
+avoid the Virgo Galaxy Cluster, shown in 
+Chart C, where many galaxies masquer- 
+ade as comet suspects. With the help of 
+this chart, however, the brightest of these 
+galaxies can be identified. 
+
+Chart D, the Large Magellanic Cloud, 
+shows only a handful of the deep-sky ob- 
+jects that can be seen in small telescopes 
+within this satellite galaxy of our own 
+Milky Way. 
+
+
+S308 
+
+
+۴ 
+South 
+Ecliptic Pole °° 
+
+
+T9 
+
+
+continued from Chart A 
+yellow open-cluster symbol for clarity. 
+Chart B includes the easternmost 
+bright star of Orion’s Belt, Alnitak 
+(& Orionis), and the softly glowing nebu- 
+losity IC 434 that makes the dark Horse- 
+head Nebula visible in silhouette. A few 
+degrees to the southwest is the incompa- 
+rable region of Orion’s Sword, containing 
+M42, the Orion Nebula. 
+Visual comet hunters traditionally 
+
+
+General Index 
+
+
+nebulae, and other. A constellation index 
+
+
+appears on page xii. 
+
+
+Bold type is used to indicate a chart 
+that shows the object well (that is, not too 
+near an edge). In the rare cases when an 
+object is plotted but not labeled on a given 
+chart (due to being near an edge or in a 
+crowded field), the label can be found on 
+another chart of the same region. 
+
+
+Enif, 75 
+Errai, 1, 11, 21, 51, 61, 71 
+Fomalhaut, 76, 78 
+Furud, 16, 18, 27, 29 
+Gacrux, 38, 49, 50 
+Giausar, 31, 41 
+Gienah, 36, 47 
+Gomeisa, 25 
+Graffas, 56 
+Groombridge 1830, 
+32, 43 
+Grumium, 51, 52, 63 
+Hamal, 4 
+Herschel’s Garnet Star, 
+71,73 
+Hind’s Crimson Star, 16 
+Homam, 74 
+Izar, 42, 44, 53, 55 
+Kaus Australis, 67, 69 
+Kaus Borealis, 67, 69 
+Kaus Media, 67, 69 
+Keid, 17 
+Kitalpha, 75, 77 
+Kochab, 41, 51 
+Kornephoros, 54 
+Kurhah, 71, 73 
+Lacaille 8760, 68, 79 
+Lacaille 9352, 78 
+Lalande 21185, 32, 33, 34 
+
+
+Azha, 6, 17 
+Barnard’s Star, 54, 65 
+Baten Kaitos, 6 
+
+Beid, 17 
+
+Bellatrix, 14 
+Betelgeuse, 14 
+Biham, 75, 77 
+
+Blaze Star, 53, 55 
+Bradley 3077, 3, 71, 72 
+Canopus, 18, 29 
+Capella, 12, 23 
+Caph; 1;3; 71, 72 
+Castor, 23, 25 
+Cebalrai, 54, 65 
+Celaeno, A 
+
+Chara, 32, 43 
+Chertan, 34 
+
+Cor Caroli, 32, 43 
+Cursa, 16 
+
+Dabih, 66 
+
+Deneb Algedi, 77 
+Deneb Kaitos, 7 
+Deneb, 62, 73 
+Denebola, 34, 45, C 
+Dubhe, 31, 32, 33, 43 
+Edasich, 42, 51, 53 
+Electra, A 
+
+Elnath, 12, 14 
+Eltanin, 52, 63 
+
+
+xiii 
+
+
+or stars with common names and 
+nonstellar objects, this listing gives 
+the number (1-80) of a main chart 
+or the letter (A-D) of a close-up chart 
+on which they can be found. Objects 
+are grouped by type: stars, galaxies (and 
+groups), open star clusters, globular 
+clusters, bright nebulae (including super- 
+nova remnants), dark nebulae, planetary 
+
+
+Alnitak, 14, 16, B 
+
+Alphard, 37 
+
+Alphecca, 42, 53, 55 
+
+Alpheratz, 3, 5, 72, 74 
+
+Alrakis, 52, 63 
+
+Alrescha, 4, 6 
+
+Alshain, 64 
+
+Altair, 64 
+
+Altais, 61 
+
+Alterf, 22, 24, 35 
+
+Aludra, 27, 29 
+
+Alula Australis, 32, 34 
+
+Alula Borealis, 32, 34 
+
+Alya, 65 
+
+Ancha, 77 
+
+Ankaa, 9, 78 
+
+Antares, 56, 58 
+
+Arcturus, 44 
+
+Arkab, 69 
+
+Arneb, 16 
+
+Ascella, 67, 69 
+
+Asellus Australis, 24, 35 
+
+Asellus Borealis, 22, 
+24, 35 
+
+Aspidiske, 28, 39, 40 
+
+Atik, 13, 15 
+
+Atlas, A 
+
+Atria, 60 
+
+Avior, 28, 30, 39 
+
+
+Stars 
+
+Acamar, 8, 19 
+Achernar, 8, 9, 10, 19, 78 
+Acrux, 38, 49, 50 
+Acubens, 24, 35 
+Adhafera, 35 
+Adhara, 27, 29 
+
+Al Nair, 79 
+
+Albali, 66, 77 
+Albireo, 62, 63, 64 
+Alchiba, 36, 38, 47, 49 
+Alcor, 32, 43, 53 
+Alcyone, A 
+Aldebaran, 15 
+Alderamin, 61, 71, 73 
+Alfırk, 61, 71 
+
+Algedi, 66 
+
+Algenib, 5, 74 
+Algieba, 35 
+
+Algol, 2, 13 
+
+Algorab, 47 
+
+Alhena, 25 
+
+Alioth, 32, 41, 43 
+Alkaid, 32, 42, 43, 53 
+Alkalurops, 42, 53 
+Alkes, 36 
+
+Almach, 2 
+
+Alnasl, 67, 69 
+Alnilam, 14, 16 
+
+
+1232, 6, 17 
+1249, 8, 19, 20 
+I99: 1917 
+1255, 6, 8, 17, 19 
+1275, 2, 13 
+1291, 8, 19 
+1300, 6, 17 
+1302, 6, 8, 17, 19 
+1309, 17 
+
+1313, 10, 20 
+1316, 8, 19 
+1317 8, 19 
+1325, 17 
+
+1326, 8, 19 
+1332,17 
+1344, 8, 17, 19 
+1350, 8, 17, 19 
+1365, 8, 19 
+1971 L4 19 
+1374, 8, 19 
+1379, 8, 19 
+1380, 8, 19 
+1385, 17, 19 
+1386, 8, 19 
+1387, 8, 19 
+1395, 17 
+
+1398, 17, 19 
+1399, 8, 19 
+1400, 17 
+1404, 8, 19 
+1407 17 
+
+1411, 8, 19 
+1421, 17 
+
+1425, 17, 19 
+1427, 8, 19 
+1433, 8, 19 
+1448, 8, 19 
+1493, 8, 19 
+1494, 8, 19 
+1511, 20 
+
+1512, 19 
+
+1515, 8, 19 
+1518, 17 
+
+1527 8, 19 
+1532, 17, 19 
+1533, 8, 19, 0 
+1537 17, 19 
+1543, 8, 19, 20 
+1546, 8, 19, 20 
+1549, 8, 19, 20 
+1553, 8, 19, 20 
+
+
+SKy & Telescopes Pocket Sky Atlas 
+
+
+210,7 
+247,7 
+
+253 59 
+278, 3, 72 
+289, 7,9 
+300, 9 
+
+315, 3, 5 
+
+SP VATA 
+
+404, 3 
+
+428, 5,7 
+474, 5,7 
+488, 5 
+
+520, 5, 7 
+524, 5 
+
+578, 6, 7 
+584, 6, 7 
+596, 6,7 
+613, 6,8,9 
+615, 6 
+
+625, 8, 9 
+660, 4 
+
+672, 2, 4 
+676, 4 
+
+685, 8, 19 
+720, 6 
+
+772, 4 
+
+779, 6 
+
+784, 2, 4 
+821, 4 
+
+864, 4 
+
+891, 2, 13 
+908, 6 
+
+925, 2, 4, 3 
+936, 4, 6 
+986, 8, 19 
+988, 6 
+1003, 2, 13 
+1022, 6 
+1023, 2, 13 
+1042, 6 
+1052, 6 
+1055, 4, 6 
+1058, 2, 13 
+1073, 4, 6 
+1084, 6 
+1087, 4, 6 
+1097, 6, 8, 17, 19 
+1156, 2, 4, 13, 15 
+1161, 2, 13 
+1187 6, 8, 17, 19 
+1201, 6, 8, 17, 19 
+
+
+Rigil Kent, 48, 50, 59 
+Ruchbah, 1, 3, 72 
+Rukbat, 69 
+
+Sabik, 56 
+Sadachbia, 75, 77 
+Sadalbari, 74 
+Sadalmelik, 75, 77 
+Sadalsuud, 75, 77 
+Sadr, 62, 73 
+
+Saiph, 16 
+
+Scheat, 72, 74 
+Schedar, 1, 3, 72 
+Seginus, 42, 53 
+Shaula, 58, 67, 69 
+Sfeliak, 63, 65 
+Sheratan, 4 
+
+Sirius, 27 
+
+Skat, 76 
+
+Spica, 47 
+
+Sterope, A 
+
+Sulafat, 63, 65 
+Syrma, 44, 46 
+Talitha, 22, 33 
+Tania Australis, 33 
+Tania Borealis, 33 
+Tarazed, 64 
+Taygeta, A 
+
+Thuban, 41, 42 
+Unukalhai, 55 
+Vega, 63 
+Vindemiatrix, 45, C 
+Wasat, 23, 25 
+Wazn, 18, 27, 29 
+Yed Posterior, 54, 55, 56 
+Yed Prior, 54, 55, 56 
+Zaniah, 45, 47 
+Zaurak, 17 
+Zavijava, 34, 36, 45 
+Zosma, 34 
+Zubenelgenubi, 46, 57 
+Zubeneschamali, 46, 57 
+
+
+Galaxies 
+[NGC] 24, 7,9, 76, 78 
+45, 7, 9, 76, 78 
+
+55, 9, 78 
+
+134, 7,9,78 
+
+147, 3, 72 
+
+150, 7,9,78 
+
+SEA 
+
+185,83, 72 
+
+
+Lesath, 58, 69 
+Maia, A 
+Marfik, 54, 56 
+Markab, 74 
+Matar, 72, 74 
+Mebsuta, 23, 25 
+Megrez, 32, 41, 43 
+Meissa, 14 
+Mekbuda, 25 
+Menkalinan, 12, 23 
+Menkar, 4, 6, 17 
+Menkent, 48, 59 
+Menkib, 13, 15 
+Merak, 31, 32, 33, 43 
+Merope, A 
+Mesartim, 4 
+Miaplacidus, 30, 40 
+Mintaka, 14, 16 
+Mira, 4, 6 
+Mirach, 3 
+Mirfak, 2, 13 
+Mirzam, 16, 27 
+Mizar, 32, 43, 53 
+Muphrid, 44 
+Muscida, 21, 22, 33 
+Nashira, 77 
+Nekkar, 42, 53 
+Nihal, 16 
+Nunki, 67, 69 
+Nusakan, 42, 53, 55 
+Peacock, 68, 70, 79 
+Phact, 16, 18, 29 
+Phecda, 31, 32, 43 
+Pherkad, 41, 51 
+Piazzi’s Flying Star, 
+62, 73 
+Pleione, A 
+Polaris, 1, 11, 21, 31, 41, 
+51, 61, 71 
+Pollux, 22, 23, 24, 25 
+Porrima, 45, 47 
+Procyon, 25 
+Propus, 12, 14, 23, 25 
+Proxima Centauri, 48, 
+50, 59 
+Rasalas, 33, 35 
+Rasalgethi, 54 
+Rasalhague, 54 
+Rastaban, 52, 63 
+Regulus, 35 
+Rigel, 16 
+
+
+3655, 34 
+
+3665, 32 
+
+3672, 36 
+
+3675, 32, 3 
+
+3681, 34 
+
+3684, 34 
+
+3686, 34 
+
+3690, 31, 32, 43 
+3705, 34 
+
+3717, 36, 38, 49 
+3718, 32, 43 
+
+3726, 32, 43 
+
+3729, 32, 43 
+
+3738, 31, 32, 3 
+3756, 31, 32, 43 
+3780, 31, 32, 43 
+3810, 34, 45 
+
+3813, 32, 34, 43 
+3877 32, 43 
+
+3887 36, 47 
+
+3893, 32, 43 
+
+3898, 31, 32, 43 
+3900, 32, 34, 5 
+3904, 36, 38, 47, 49 
+3912, 32, 34, 5 
+3923, 36, 38, 47, 49 
+3938, 32, 43 
+
+3941, 32, 43 
+
+3945, 31, 32, 41, 43 
+3949, 32, 3 
+
+3953, 32, 43 
+
+3962, 36, 47 
+
+3981, 36, 47 
+
+3982, 31, 32, 43 
+3998, 31, 32, 43 
+4013, 32, 43 
+
+4026, 32, 43 
+
+4027, 36, 47 
+
+4030, 34, 36, 45, 47 
+4036, 31, 32, 41, 43 
+4038, 36, 47 
+
+4039, 36, 47 
+
+4041, 31, 32, 41, 43 
+4051, 32, 43 
+
+4062, 32, 34, 43, 45 
+4064, 34, 45, C 
+4085, 32, 43 
+
+4088, 32, 43 
+
+4096, 32, 43 
+
+4100, 32, 43 
+
+4102, 32, 43 
+
+
+3227 34, 5 
+3239, 34, 5 
+3245, 33, 34, 5 
+3250, 38, 39 
+3256, 38, 39 
+3261, 38, 9 
+3277 33, 34 
+3294, 33, 34 
+3310, 22, 33 
+3311, 36, 38 
+3319, 33 
+
+3338, 34 
+
+3344, 34 
+
+3347 38 
+
+3348, 31, 41 
+3359, 31, 33 
+3366, 38 
+
+3367 34 
+
+3370, 34 
+
+3377 34 
+
+3384, 34 
+
+3395, 33, 34 
+3412, 34 
+
+3414, 33, 34 
+3423, 34 
+
+3430, 33, 34 
+3432, 33, 34 
+3486, 33, 34 
+3489, 34 
+
+3504, 32, 33, 34 
+3507 34 
+
+3511, 36 
+
+3513, 6 
+
+3521, 34, 6 
+3557 38 
+
+3583, 32, 43 
+3585, 36, 38 
+3593, 34 
+
+3596, 34 
+
+3607, 34 
+
+3608, 34 
+
+3610, 31, 32, 43 
+3613, 31, 32, 43 
+3619, 31, 32, 3 
+3621, 36, 38 
+3626, 34 
+
+3628, 34 
+
+3631, 32, 43 
+3640, 34, 36 
+3642, 31, 32, 43 
+3646, 34 
+
+
+XV 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+2663, 26, 28, 37, 39 
+2681, 22, 33 
+2683, 22, 24, 5 
+2685, 21, 22, 31, 33 
+2715, 1, 11, 21, 31, 
+41, 51 
+2742, 21, 22, 31, 33 
+2768, 21, 22, 31, 33 
+2775, 24, 5 
+2776, 22, 33 
+2782, 22, 33 
+2784, 26, 28, 37 
+2787, 21, 31 
+2805, 21, 31, 3 
+2811, 26, 37 
+2822, 30, 40 
+2835, 26, 28, 7 
+2841, 22, 33 
+2859, 22, 33, 5 
+2903, 24, 35 
+2935, 7 
+2950, 22, 31, 3 
+2964, 22, 33, 5 
+2974, 35, 37 
+2976, 21, 31 
+2985, 21, 31 
+2986, 37 
+2997, 37,39 
+3003, 22, 33, 5 
+3027 21, 31 
+3059, 30, 40 
+3077, 31 
+3078, 37, 39 
+3079, 22, 31, 3 
+3091, 37 
+3100, 37, 39 
+3109, 37 
+3115, 7 
+3136, 40 
+3137 37, 39 
+3147 21, 31, 41 
+3162, 35 
+3166, 35, 37 
+3169, 35, 37 
+3175, 37, 39 
+3184, 33 
+3190, 35 
+3193, 35 
+3198, 33 
+3223, 37, 39 
+3226, 34, 5 
+
+
+NGC] 1559, 19, 20 
+
+1560, 1, 11, 21 
+
+1566, 8, 19, 20 
+
+1569, 11 
+
+1574, 8, 19, 20, 29 
+
+1596, 8, 18, 19, 20, 29 
+
+1600, 17 
+
+1617 8, 18, 19, 20, 29 
+
+1637 15, 16, 17 
+
+1672, 18, 20 
+
+1679, 16, 18 
+
+1688, 18, 20 
+
+1700, 16 
+
+1703, 18, 20 
+
+1744, 16, 18 
+
+1792, 18 
+
+1808, 18 
+
+1832, 16 
+
+1947 18, 20 
+
+1961, 11, 21 
+
+1964, 16 
+
+2090, 16, 18, 27, 29 
+
+2139, 16, 18, 27, 29 
+
+2146, 1, 11, 21, 31, 
+41, 71 
+
+2188, 16, 18, 27, 29 
+
+2196, 16, 18, 27, 29 
+
+2217 16, 18, 27, 29 
+
+2268, 1, 11, 21, 31, 41, 
+51, 61, 71 
+
+2276, 1, 11, 21, 31, 41, 
+51, 61, 71 
+
+2280, 27, 29 
+
+2292, 27, 9 
+
+2295: 9 
+
+2300, 1, 11, 21, 31, 41, 
+51, 61, 71 
+
+2336, 1, 11, 21, 31, 41 
+
+2366, 21 
+
+2403, 21 
+
+2442, 30 
+
+2500, 22 
+
+2525, 6 
+
+2537 22 
+
+2541, 22 
+
+2549, 21, 22, 33 
+
+2559, 26, 28 
+
+2566, 26, 28 
+
+2613, 26, 28 
+
+2655, 1, 11, 21, 31, 
+41, 51 
+
+
+5078, 47, 49 
+5084, 47 
+
+S101, 47, 49 
+5102, 49 
+
+5128, 48, 49 
+S161, 47, 48, 49 
+5170, 47 
+
+5195, 32, 43 
+5204, 32, 41, 43, 53 
+5247, 46, 47 
+5248, 44 
+
+5253, 46, 48 
+5266, 48, 59 
+5273, 43 
+
+
+5322, 32, 41, 42, 43, 53 
+
+
+5350, 42, 43 
+
+5350, 42, 43 
+
+5353, 42, 43 
+
+5363, 44 
+
+5364, 44 
+
+5371, 42, 53 
+
+5377 42, 53 
+
+5383, 42, 53 
+
+5395, 42 
+
+5408, 48, 59 
+
+5419, 46, 48, 59 
+5427, 44, 46 
+
+5448, 42, 53 
+
+5473, 32, 42, 53 
+5474, 32, 42, 53 
+5483, 48, 59 
+
+5530, 48, 59 
+
+5557 42, 53 
+
+5566, 44, 46 
+
+5576, 44, 46 
+
+5584, 44, 46, 57 
+5585, 32, 41, 42, 53 
+5631, 41, 42, 53 
+5638, 44, 46, 57 
+5643, 48, 59 
+
+5668, 44, 46, 57 
+5676, 42, 53 
+
+5678, 41, 42, 53 
+5689, 42, 53 
+
+5701, 44, 55, 57 
+5713, 44, 46, 55, 57 
+5728, 46, 57 
+
+5746, 44, 46, 55, 57 
+5775, 44, 46, 55, 57 
+5786, 48, 59 
+
+5792, 44, 46, 55, 57 
+
+
+4665, 45, 47 
+4666, 45, 47 
+4684, 45, 47 
+4689, 45, C 
+4691, 45, 47 
+4694, 45, C 
+4696, 38, 49 
+4697, 45, 47 
+4698, 45, C 
+4699, 47 
+4700, 47 
+4709, 38, 49 
+4710, 45, C 
+4713, 45 
+4725, 32, 5 
+4731, 45, 47 
+4742, 47 
+4750, 31, 41 
+4753, 45, 47 
+4754, 45, C 
+4762, 45, C 
+4772, 45, 47 
+4775, 45, 47 
+4781, 47 
+4800, 32, 43 
+4802, 47 
+4818, 47 
+4835, 38, 49 
+4845, 45, 47 
+4856, 47 
+4866, 45, C 
+4889, 32, 43, 5 
+4900, 45, 47 
+4902, 47 
+4930, 49 
+4936, 47, 49 
+4939, 47 
+4941, 45, 47 
+4945, 38, 49 
+4958, 47 
+4976, 38, 49 
+4981, 45, 47 
+4984, 47 
+4995, 47 
+5005, 32, 43 
+5018, 47 
+5033, 32, 43 
+5044, 47 
+5054, 47 
+SO61, 47, 49 
+5068, 47 
+
+
+XVİ 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+4438, 45, C 
+4442, 45, C 
+4448, 32, 43, 5 
+4449, 32, 43 
+4450, 45, C 
+4457, 45, 47 
+4459, 45, C 
+4461, 45, C 
+4473, 45, C 
+4477, 45, C 
+4478, 45, C 
+4485, 32, 43 
+4487, 47 
+
+4490, 32, 43 
+4494, 32, 43, 5 
+4496A, 45, 47 
+4503, 45, C 
+4504, 45, 47 
+4517 45, 47 
+4526, 45, C 
+4527 45, 47 
+4535, 45, C 
+4536, 45, 47 
+4546, 45, 47 
+4550, 45, C 
+4559, 32, 43, 5 
+4564, 45, C 
+4565, 32, 43, 5 
+4567 45, C 
+4568, 45, C 
+4570, 45, C 
+4571, 45, C 
+4589, 31, 41 
+4592, 45, 47 
+4593, 45, 47 
+4596, 45, C 
+4605, 32, 41, 43 
+4608, 45, C 
+4612, 45, C 
+4618, 32, 43 
+4631, 32, 43, 45 
+4632, 45, 47 
+4636, 45, 47 
+4638, 45, C 
+4639, 45, C 
+4643, 45, 47 
+4647, 45, C 
+4651, 45, C 
+4654, 45, C 
+4656, 32, 43, 45 
+4660, 45, C 
+
+
+[NGC] 4105, 36, 38, 
+47, 49 
+
+4111, 32, 43 
+
+4123, 34, 45, 47 
+
+4124, 34, 45, C 
+
+4125, 31, 32, 41, 43 
+
+4136, 32, 34, 43, 45 
+
+4138, 32, 43 
+
+4143, 32, 43 
+
+4144, 32, 43 
+
+4145, 32, 43 
+
+4150, 32, 34, 43, 45 
+
+4151, 32, 43 
+
+4157, 32, 43 
+
+4168, 34, 45, C 
+
+4178, 45, C 
+
+4179, 45, 47 
+
+4203, 32, 34, 43 
+
+4212, 45, C 
+
+4214, 32, 43 
+
+4216, 45, C 
+
+4217, 32, 43 
+
+4220, 32, 43 
+
+4236, 31, 41 
+
+4242, 32, 43 
+
+4244, 32, 43 
+
+4245, 32, 34, 43, 45 
+
+4251, 32, 34, 43, 5 
+
+4261, 45 
+
+4267, 45, C 
+
+4273, 45 
+
+4274, 32, 34, 43, 5 
+
+4278, 32, 34, 43, 5 
+
+4281, 45 
+
+4293, 45, C 
+
+4298, 45, C 
+
+4314, 32, 34, 43, 5 
+
+4340, 45, C 
+
+4346, 32, 43 
+
+4350, 45, C 
+
+4365, 45, C 
+
+4371, 45, C 
+
+4373, 38, 49 
+
+4388, 45, C 
+
+4394, 45, C 
+
+4395, 32, 43 
+
+4414, 32, 43, 45 
+
+4417, 45, C 
+
+4419, 45, C 
+
+4429, 45, C 
+
+4435, 45, C 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+/NGC] 5812, 44, 46, 57 7145, 68, 79 ESO 97-13, 50 M33, 2, 3, 4,5 
+5813, 44, 46, 55, 57 7177 15 ESO 121-6, 18, 29, 30 M49, 45, C 
+5838, 46, 55, 57 7184, 77 ESO 137-18, 58, 60 M51, 32, 43 
+5846, 46, 55, 57 7192, 79, 80 ESO 137-34, 48, 58, 60 M58, 45, C 
+5850, 46, 55, 57 7205, 68, 79, 80 ESO 138-10, 58, 60 M59, 45, C 
+5866, 42, 51, 53 7213, 79 ESO 185-54, 68, 70, 79 M60, 45, C 
+5879, 42, 51, 53 7217 173,75 ESO 208-21, 28, 29 M61, 45, 47 
+5903, 46, 57, 59 7314, 76, 79 ESO 213-11, 28, 39 M63, 32, 43 
+5907, 42, 51, 53 7329, 80 ESO 221-26, 48, 59 M64, 45 
+S5921 55, 57 PAS N RL: DES: ESO 270-17, 48, 59 M65, 34 
+5962, 55 7332, 74 ESO 274-1, 48, 59 M66, 34 
+5970, 55 7377, 16 ESO 383-87 46, 48 M74, 4,5 
+5982, 42, 51, 53 7410, 78 Fornax A, 8, 19 M77, 4, 6 
+5985, 42, 51, 53 7412, 78 Fornax Dwarf, 6, 8, 19 M81, 21, 31 
+6015, 42, 51, 53 7418, 78 JC 10,1, 3, 72 M82, 21, 31 
+6118, 54, 56 7424, 78 IC 239, 2,13 M83, 46, 47, 48 
+6140, 51 7448, 74 IC 342, 1, 11 M84, 45, C 
+6156, 58, 60 7457, 72, 74 IC 356, 1, 11 M85, 45, C 
+6207 52 7462, 78 IC 1029, 42, 53 M86, 45, C 
+6215, 58, 60 7479, 74 IC 1459, 78 M87 45, C 
+6217, 31, 41, 51, 61, 71 7496, 9, 78 IC 1613, 5,7 M88, 45, C 
+6221, 58, 60 7507, 76, 78 IC 1727, 2,4 M89, 45, C 
+6300, 58, 60 7531, 9, 78 IC 1954, 8, 19 M90, 45, C 
+6340, 51, 61 7552, 9, 78 IC 2006, 19 M91, 45, C 
+6384, 54 7556, 74, 76 IC 2051, 10, 20, 30, 40, M94, 32, 43 
+6412, 41, 51, 61 7582, 9, 78 50, 60, 70, 80 M95, 34 
+6438, 10, 20, 30, 40, 50, 7590, 9, 78 IC 2469, 26, 28, 37, 39 M96, 34 
+60, 70, 80 7599, 9, 78 IC 2574, 31 M98, 34, 45, C 
+6482, 52, 54, 63, 65 7606, 76 IC 3370, 38, 49 M99, 45, C 
+6503, 51, 61 7619, 74 IC 3896, 38, 49 M100, 45, C 
+6643, 51, 61 7626, 74 IC 4296, 46, 47, 48 M101, 32, 42, 53 
+6684, 70 7640, 3, 72 IC 4402, 48, 59 M104, 47 
+6744, 70 7689, 9, 78 IC 4444, 48, 59 M105, 34 
+6753, 58, 69, 70 7713, 9, 78 IC 4662, 60, 70 M106, 32, 43 
+6814, 66 7721, 76 IC 4797, 58, 69 M108, 31, 32, 33, 43 
+6822, 66 7723, 76 IC 4889, 68, 79 M109, 32, 43 
+6861, 68, 79 7727, 16 IC 4901, 68, 70, 79 M110, 3, 72 
+6868, 68, 79 7741, 3, 5, 72, 74 IC 5052, 70, 80 MCG-1-24-1, 26, 37 
+6876, 70, 80 7793, 7,9, 76, 78 IC 5152, 68, 79 MCG-1-26-30, 37 
+6902, 68, 79 7814, 5, 74 IC 5201, 79 MCG-2-15-11, 16 
+6907, 66, 68 Andromeda Galaxy, IC 5250, 78, 79, 80 MCG-2-34-6, 47 
+6925, 66, 68, 77 3, 72 IC 5267 78 MCG-3-1-15, 7, 76 
+6943, 70, 80 Antennae, 36, 47 IC 5325, 9, 78 Sculptor Dwarf, 7, 9 
+6946, 61, 62, 73 Barnard’s Galaxy, 66 IC 5328, 9, 78 Siamese Twins, C 
+6951, 61, 71 Black-Eye Galaxy, 45 C5332, 978 Small Magellanic Cloud, 
+7041, 68, 79 Bode'’s Nebulae, 21, 31 II Zw 5, 4, 6 10, 20, 80 
+7049, 68, 79 Centaurus A, 48, 49 Large Magellanic Cloud, Sombrero Galaxy, 47 
+7083, 79, 80 Copeland's Septet, 20, 30, D Spindle Galaxy, 37 
+7090, 68, 79 34, 45 Leo Triplet, 34 Stephan’s Quintet, 72, 
+7141, 68, 79, 80 ESO 27-1, 10, 20, 50, 60, M31, 3,72 74, 75 
+7144, 68, 79 70, 80 M32, 3,72 Sunflower Galaxy, 32, 43 
+
+
+Xviİi 
+
+
+6268, 58 
+6281, 58 
+6322, 58, 69 
+
+
+6383, 56, 58, 67, 69 
+6416, 56, 58, 67, 69 
+6425, 56, 58, 67, 69 
+6451, 56, 58, 67, 69 
+
+
+6520, 67, 69 
+6530, 67, 69 
+6546, 67, 69 
+6568, 67, 69 
+6583, 67, 69 
+6595, 67 
+6604, 67 
+6633, 65 
+6645, 67 
+6664, 67 
+6709, 65 
+6716, 67 
+6755, 65 
+6756, 65 
+6791, 63 
+
+
+6800, 62, 63, 64, 65 
+
+
+6802, 64 
+6811, 62 
+6819, 62 
+6823, 62, 64 
+6830, 62, 64 
+6834, 62, 64 
+6866, 62, 73 
+6871, 62 
+6882, 62, 64 
+6883, 62 
+6885, 62, 64 
+6910, 62, 73 
+
+
+6939, 61, 62, 73 
+6940, 62, 64, 73 
+
+
+7023, 61, 71 
+7039, 62, 73 
+7044, 62, 73 
+7062, 62, 73 
+7063, 62, 73 
+7082, 62, 73 
+7086, 62, 73 
+7128, 62, 73 
+7142, 71, 73 
+7160, 71,73 
+7209, 62, 73 
+7295, 71,79 
+7243, 62, 73 
+729672,173 
+
+
+Sky & Telescopes Pocket Sky Atlas 
+
+
+2539, 26 
+
+2546, 26, 28 
+2547 28, 39 
+2567 26, 28 
+2571, 26, 28 
+2579, 26, 28, 39 
+2627 26, 28, 37, 9 
+2669, 28, 39 
+2670, 28, 39 
+2910, 28, 39 
+3114, 28, 39, 40 
+3228, 28; 39 
+
+
+3247, 28, 38, 39, 40, 49 
+
+
+3293, 38, 39, 40, 49 
+3324, 38, 40, 49 
+3330, 28, 38, 49 
+3532, 38, 40, 49 
+3572, 38, 40, 49 
+3680, 38, 49 
+
+3766, 38, 40, 49 
+4103, 38, 40, 49, 50 
+4349, 38, 49, 50 
+4463, 38, 40, 49, 50 
+4609, 38, 49, 50 
+4755, 38, 49, 50 
+
+
+5138, 38, 48, 49, 50, 59 
+
+
+5281, 48, 50 
+5316, 48, 50, 59 
+5460, 48, 59 
+5606, 48, 50, 59 
+5617, 48, 50, 59 
+5662, 48, 50, 59 
+5749, 48, 50, 59 
+5822, 48, 59, 60 
+5823, 48, 59, 60 
+6025, 48, 58, 59, 60 
+6067, 48, 58 
+6087, 48, 58, 60 
+6124, 58 
+
+6134, 58 
+
+6167 58 
+
+6169, 58 
+
+6178, 58 
+
+6193, 58 
+
+6200, 58 
+
+6208, 58, 69 
+6231, 58 
+
+6242, 58 
+
+6250, 58, 69 
+6253, 58, 69 
+6259, 58, 69 
+
+
+XvViÎİİ 
+
+
+2129, 12, 14, 23, 5 
+2158, 12, 14,23, 25 
+
+
+2169, 14, 25 
+
+
+2175, 12, 14, 23, 5 
+2186, 14, 16, 25 
+
+
+2194, 14, 25 
+2204, 16, 27 
+2215, 16, 7 
+A PP 
+2244, 25 
+2251, 5 
+2252, 5 
+2254, 5 
+2264, 25 
+2266, 23, 25 
+2281, 12, 23 
+2286, 25, 27 
+2301, 25, 27 
+2304, 5 
+I129, 27 
+2324, 25, 7 
+3 7 
+2343, 27 
+2345, 27 
+2993, 27 
+2354, 27, 9 
+2355, 25 
+2360, 27 
+2362, 27, 29 
+2367 27 
+2374, 27 
+2384, 27 
+2395, 5 
+2396, 27 
+2414, 27 
+2420, 23, 5 
+2421, 26, 7 
+2423, 26, 27 
+
+
+2439, 26, 27, 28 
+
+
+2451, 26, 28 
+2467, 26, 28 
+2477, 28 
+2479, 26 
+2482, 26, 28 
+2483, 26, 28 
+2489, 26, 28 
+2506, 26 
+2509, 26 
+
+
+2516, 28, 30, 39 
+
+
+2527, 26, 28 
+2533, 26, 28 
+
+
+The Eyes, C 
+UGC 4305, 21, 31 
+UGC 5373, 35, 37 
+UGC 5470, 35 
+UGC 6887 34, 45 
+UGC 10822, 51, 52, 63 
+Whirlpool Galaxy, 
+32, 43 
+Wild's Triplet, 34, 36, 45 
+
+
+Open Clusters i 
+[NGC] 129, 1,3,72 
+136, 1, 3, 72 
+188, 1, 11, 21, 31, 41, 51, 
+61, 71 
+2251372 
+DL L372 
+381, 1, 3, 72 
+436, 13,72 
+#LI72 
+559, 1,2,3 
+637 1,2 
+654, 1,2 
+659, 1,2 
+663, 1,2 
+744, 2, 13 
+7522 
+869, 1, 2, 3 
+884, 1, 2, 13 
+957, 1, 2,13 
+OF 2, L1 
+1245, 2, 13 
+1342, 2, 13 
+1444, 2, 83 
+1502, 11, 13 
+1513, 2,13 
+1528, 2, 3 
+1545, 2, 13 
+1582, 12,16 
+1647, 14, 15 
+1662, 14, 15 
+1664, 12 
+1746, 12, 14 
+1778, 12, 14 
+1807, 14 
+1817, 14 
+1857 12 
+1893, 12, 14 
+1907, 12, 14 
+1981, 16, B 
+2126, 12, 23 
+
+
+362, 10, 20, 80 
+419, 10, 20, 80 
+1261, 8, 19, 20 
+1786, 20, D 
+1835, 20, 30, D 
+1851, 18 
+
+1978, 20, 30, D 
+2210, 20, 30, D 
+2298, 27, 9 
+2419, 23 
+
+2808, 30, 39, 40 
+3201, 39 
+
+4147, 34, 45, C 
+4372, 40, 50 
+4833, 40, 50 
+5053, 45 
+
+5139, 48, 49, 59 
+5286, 48, 59 
+5466, 42, 44 
+5634, 44, 46, 57 
+5694, 46, 48, 57, 59 
+5824, 46, 48, 57, 59 
+5897, 46, 57 
+5927, 48, 59 
+5946, 48, 59 
+5986, 59 
+
+6101, 50, 60, 70 
+6139, 58 
+
+6144, 56, 58 
+6229, 52 
+
+6235, 56 
+
+6284, 56, 58 
+6287, 56 
+
+6293, 56, 58 
+6304, 56, 58 
+6316, 56, 58 
+6325, 56, 58 
+6342, 56 
+
+6352, 58, 69 
+6355, 56, 58, 67 
+6356, 56 
+
+6362, 60, 70 
+6366, 54, 56 
+6388, 58, 69 
+6397, 58, 69 
+6401, 56, 58, 67 
+6426, 54, 65, 67 
+6440, 56, 67, 69 
+6441, 58, 67, 69 
+6453, 58, 67, 69 
+6496, 58, 69 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+M93, 26, 28 
+
+M103, 1,2, 3, 72 
+
+Mel 66, 29 
+
+Mel 71, 26, 27 
+
+Mel 101, 38, 40 
+
+Mel 105, 38, 40 
+
+Mel 227, 10, 50, 60, 
+70, 80 
+
+Mrk 6, 1, 2, 13 
+
+Mrk 18, 28, 39 
+
+Pazmino'’s Cluster, 2, 
+11, 13 
+
+Pismis 4, 28, 39 
+
+Pismis 6, 28, 39 
+
+Pismis 16, 28, 39 
+
+Pismis 20, 48, 59, 60 
+
+Pleiades, 13, 15, A 
+
+Praesepe (see Beehive 
+Cluster) 
+
+Ru 44, 26, 28 
+
+Ru 55, 26, 28 
+
+Ru 93, 38, 40, 49 
+
+Ru 98, 38, 40, 50 
+
+Ru 108, 38, 48, 49, 50, 59 
+
+Southern Pleiades, 
+38, 40 
+
+Steph 1, 63 
+
+Stock 1, 62, 64 
+
+SOCK; lA, 13 
+
+Stock 13, 38, 40, 49 
+
+Stock 14, 38, 40, 49, 50 
+
+Stock 23, 2, 11, 13 
+
+TFZ2 H2AB 
+
+THES DILS 
+
+TF 22929 
+
+Tr 10, 28, 39 
+
+Tr 14, 38, 40, 49 
+
+Tr 15, 38, 40, 49 
+
+Tr 16, 38, 40, 49 
+
+Tr 21, 48, 49, 50 
+
+Tr 22, 48, 50, 59 
+
+Tr 27, 56, 58, 67, 69 
+
+Tr 28, 56, 58, 67, 69 
+
+Tr 29, 58, 69 
+
+Wild Duck Cluster, 
+65, 67 
+
+
+Globular Clusters 
+47 Tucanae, 10, 80 @ 
+[NGC] 104, 10, 80 
+
+288, 7,9 
+
+
+XİX 
+
+
+Hogg 10, 38, 40, 49 
+
+Hogg 18, 48, 59 
+
+Hogg 22, 58 
+
+Hyades, 15 
+
+IC 348, 13, 5 
+
+IC 1369, 62, 73 
+
+IC 1396, 62, 71, 73 
+
+IC 1805, 1, 2, 13 
+
+IC 1848, 1, 2, 11, 13 
+
+IC 2391, 28, 39 
+
+IC 2395, 28, 39 
+
+IC 2488, 28, 39, 40 
+
+IC 2581, 28, 38, 39, 
+40, 49 
+
+IC 2602, 38, 40 
+
+IC 2714, 38, 40 
+
+
+IC 2944, 38, 40, 49, 50 
+
+
+IC 4651, 58, 69 
+IC 4665, 54, 65 
+IC 4756, 65 
+
+IC 4996, 62, 73 
+IC 5146, 62, 73 
+
+
+Jewel Box, 38, 49, 50 
+
+
+Kemble’s Cascade, 
+11, 13 
+
+Lynga 2, 48, 50, 59 
+
+M6, 56, 58, 67, 69 
+
+MZ, 58, 67, 69 
+
+M11, 65, 67 
+
+M16, 67 
+
+M18, 67 
+
+M21, 67, 69 
+
+M23, 67 
+
+M25, 67 
+
+M26, 67 
+
+M29, 62, 73 
+
+M34, 2, 13 
+
+M35, 12, 14, 23, 25 
+
+M36, 12, 14 
+
+M37, 12, 14, 23, 5 
+
+M38, 12, 14 
+
+M39, 62, 73 
+
+M41, 27 
+
+M44, 24, 35 
+
+M45, 13, 15, A 
+
+M46, 26, 27 
+
+M47, 26, 27 
+
+M48, 26 
+
+M50, 27 
+
+M52, 3, 71, 72 
+
+M67, 24, 35 
+
+
+[NGC] 7380, 3, 71, 72 
+
+S103; 71,72 
+
+7686, 3, 72 
+
+7789; B71, 72 
+
+Z290; L3, 21-72 
+
+Basel 6, 62 
+
+Beehive Cluster, 24, 35 
+
+Berk 86, 62, 73 
+
+Biur 2, 62 
+
+Blanco 1, 7, 9, 76, 78 
+
+Brocchi’s Cluster, 64, 65 
+
+Butterfly Cluster, 56, 58, 
+67, 69 
+
+CF33, 1,2; 11,13 
+
+Cr 34, 1, 2, 11, 13 
+
+Cr 62, 12 
+
+Cr 69, 14 
+
+Cr 89, 14, 23, 25 
+
+Cr 91, 14, 25, 27 
+
+Cr 96, 25, 27 
+
+Cr 97 25 
+
+Cr 106, 25 
+
+CF I102 25 
+
+CFrI1l1,25 
+
+Cr 121.23529 
+
+C132 2729 
+
+CF 135,2729 
+
+Cr 140, 27, 29 
+
+Cr 185, 26, 28, 39 
+
+Cr 197 28, 39 
+
+Cr 228, 38, 40, 49 
+
+Cr 232, 38, 40, 49 
+
+Cr 234, 38, 40, 49 
+
+Cr 236, 38, 40, 49 
+
+Cr 240, 38, 40, 49 
+
+Cr 272, 38, 48, 49, 50 
+
+Cr 292, 48, 59, 60 
+
+Cr 299, 48, 58 
+
+Cr 316, 58 
+
+Cr 338, 58, 69 
+
+Cr 350, 54, 65, 67 
+
+Cr 367 67, 69 
+
+Cr 394, 67 
+
+Cr 399, 64, 65 
+
+Cr 401, 64, 66 
+
+Cr 419, 62, 73 
+
+Cr 463, 1, 11 
+
+Do 25, 25, 27 
+
+Double Cluster, 1, 2, 13 
+
+Harvard 5, 38, 49, 50 
+
+Harvard 20, 64 
+
+
+Ced 59, 14 
+
+Ced 62, 14, 23, 25 
+
+Ced 90, 27 
+
+Ced 122, 48, 49, 50 
+
+Ced 174, 62 
+
+Ced 199, 71,73 
+
+Ced 211, 7, 76 
+
+Ced 214, 1,71 
+
+Cocoon Nebula, 62, 73 
+
+Crab Nebula, 14 
+
+Crescent Nebula, 62, 73 
+
+Eagle Nebula, 67 
+
+Eta (N) Carinae Nebula, 
+38, 40, 49 
+
+Flaming Star Nebula, 
+12, 14 
+
+Footprint Nebula, 62, 
+64 
+
+Gum l1, 27 
+
+Gum 15, 28, 39 
+
+Gum 17, 28, 39 
+
+Gum 23, 28, 39 
+
+Gum 25, 28, 39 
+
+Hinds Variable Nebula, 
+15 
+
+Hubble's Variable 
+Nebula, 25 
+
+IC 59, 1,3, 72 
+
+IC 63, 1, 3, 72 
+
+IC 348, 13, 15 
+
+IC 349, A 
+
+IC 353, 13, 5 
+
+IC 359, 13, 5 
+
+IC 360, 13, 15 
+
+IC 405, 12, 14 
+
+IC 410, 12, 14 
+
+IC 417 12, 14 
+
+IC 423, 14, 16 
+
+IC 426, 14, 16 
+
+IC 430, 16 
+
+IC 434, 14, 16, B 
+
+IC 435, 14, 16, B 
+
+IC 443, 14, 23, 25 
+
+IC 444, 14, 23, 25 
+
+IC 446, 14, 25 
+
+IC 448, 25 
+
+IC 466, 25, 27 
+
+IC 468, 27 
+
+IC 1274, 67, 69 
+
+IC 1275, 67, 69 
+
+IC 1283-4, 67 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+2261, 25 
+
+2264, 25 
+
+2282; 25,7 
+
+231627 
+
+235927 
+
+2467, 26, 28 
+
+2579, 26, 28, 9 
+
+2626, 28, 39 
+
+3199, 28, 39, 40, 49 
+
+3247, 28, 38, 39, 40, 49 
+
+3293, 28, 38, 39, 40, 49 
+
+3324, 38, 40, 49 
+
+3372, 38, 40, 49 
+
+3572, 38, 40, 49 
+
+3579, 38, 40, 49 
+
+3603, 38, 40, 49 
+
+5367 48, 59 
+
+6188, 58 
+
+6281, 58 
+
+6334, 58, 67 
+
+6357, 56, 58, 67, 69 
+
+6383, 56, 58, 67, 69 
+
+6526, 67, 69 
+
+6559, 67, 69 
+
+6589, 67 
+
+6595, 67 
+
+6611, 67 
+
+6726-7, 67, 69 
+
+6729, 67, 69 
+
+6813, 62, 64 
+
+6820, 62, 64 
+
+6888, 62, 73 
+
+6914, 62, 73 
+
+6960, 62, 64, 73, 5 
+
+6992, 62, 64, 73, 5 
+
+6995, 62, 64, 73, 5 
+
+7000, 62, 73 
+
+7023, 61, 71 
+
+7129,2173 
+
+7380, 3, 71, 72 
+
+75383:7172 
+
+O3 S72 
+
+7822; 1; 71 
+
+Barnard’s Loop, 14, 16 
+
+Bubble Nebula, 3, 71, 72 
+
+Bug Nebula, 58 
+
+California Nebula, 
+13, 15 
+
+Cave Nebula, 71, 72 
+
+Cé 33,12,13, 5 
+
+Ced 34, 15 
+
+
+XX 
+
+
+M79, 16, 18 
+
+M80, 56 
+
+M92, 52, 63 
+
+M107 56 
+
+Omega (0) Centauri, 48, 
+49, 59 
+
+Pal 11, 66 
+
+
+Bright Nebulae 
+[NGC] 206, 3, 72 
+1L 
+
+460, 10, 20, 80 
+896, 1,2 
+
+1333, 2, 4, 13, 5 
+1432, A 
+
+1435, A 
+
+1491, 2, 13 
+
+1499, 13, 15 
+1554-5, 5 
+
+1579, 12, 13, 5 
+1624, 12 
+
+1763, 20, D 
+1788, 14, 16 
+1929/34-6, 20, 30, D 
+1931, 12, 14 
+1955, 20, 30, D 
+1966, 20, 30, D 
+1973, B 
+
+1975, B 
+
+1977 B 
+
+1980, B 
+
+1999, 16 
+
+2014, 20, 30, D 
+2018, 20, 30, D 
+2023, B 
+
+2024, 14, 16, B 
+2048, 20, 30, D 
+2070, 20, 30, D 
+2071, 14, 16 
+2074, 20, 30, D 
+2077-80, 20, 30, D 
+2149, 16, 27 
+2170, 16, 27 
+2174-5, 12, 14, 23, 5 
+2182, 16, 25, 7 
+2183, 16, 25, 7 
+2185, 16, 25, 7 
+2195, 14, 25 
+2237-8/46, 25 
+2245, 5 
+
+2247 5 
+
+
+[NGC] 6517, 67 
+6522, 67, 69 
+6528, 67, 69 
+6535, 65, 67 
+6539, 67 
+6540, 67, 69 
+6541, 58, 69 
+6544, 67, 69 
+6553, 67, 69 
+6558, 67, 69 
+6569, 67, 69 
+6584, 58, 69 
+6624, 67, 69 
+6638, 67, 69 
+6642, 67, 69 
+6652, 67, 69 
+6712, 67 
+6717 67, 69 
+6723, 67, 69 
+6752, 69, 70 
+6760, 65, 67 
+6934, 64 
+7006, 64, 75 
+IC 1276, 65, 67 
+IC 4499, 30, 40, 50, 60, 
+70, 80 
+M2, 75,77 
+M3, 43, 44 
+M4, 56, 58 
+M5, 55, 57 
+M9, 56 
+M10, 54, 56 
+M12, 54, 56 
+M13, 52 
+M14, 54, 56, 67 
+M15, 75 
+M19, 56, 58 
+M22, 67, 69 
+M28, 67, 69 
+M30, 77 
+M53, 45 
+M54, 67, 69 
+M55, 66, 68 
+M56, 63, 65 
+M62, 56, 58 
+M68, 47, 49 
+M69, 67, 69 
+M70, 67, 69 
+M71, 64 
+M72, 66, 77 
+M75, 66 
+
+
+B61, 56 
+
+B63, 56 
+
+B64, 56 
+
+B67a, 56 
+
+B68, 56, 58 
+B83a, 56, 67 
+B84, 56, 67 
+B84a, 67 
+
+B86, 67, 69 
+B87, 58, 67, 69 
+B90, 67, 69 
+B91, 67, 69 
+B92, 67 
+
+B93, 67 
+
+B95, 67 
+
+B97, 67 
+
+B103, 65, 67 
+B112, 67 
+B118, 67 
+B133, 67 
+B134, 65, 67 
+B139, 65, 66, 67 
+B142-3, 64 
+B148-9, 61, 62, 71, 73 
+B150, 61, 71, 73 
+B152, 61, 71, 73 
+B164, 62, 73 
+B168, 62, 73 
+B228, 57, 59 
+B244, 56, 58 
+B252, 56, 58 
+B256, 56, 58 
+B257 58, 67, 69 
+B259, 56 
+
+B263, 58, 69 
+B283, 56, 58, 67, 69 
+B287, 58, 67, 69 
+B303, 67, 69 
+B312, 67 
+
+B314, 67 
+
+B318, 65, 67 
+B334/336-7, 64 
+B346, 62, 73 
+B362, 62, 73 
+B364, 62, 73 
+
+Be 84, 15 
+
+Be 135, 29 
+
+Be 142, 30, 40, 50, 60 
+Be 149, 58, 59 
+Coalsack, 38, 49, 50 
+Cone Nebula, 25 
+
+
+Sky & Telescope’s Pocket Sky Atlas 
+
+
+vdB 8, 1, 11 
+
+vdB 14, 2, 11, 13 
+
+vdB 15, 2, 11, 13 
+
+vdB 16, 2, 4, 13, 5 
+
+vdB 23, A 
+
+vdB 24, 2, 13 
+
+vdB 26, 15 
+
+vdB 29, 12, 14, 15 
+
+vdB 31, 12, 14 
+
+vdB 37, 14 
+
+vdB 38, 14 
+
+vdB 49, 14, 16 
+
+vdB 96, 27, 29 
+
+vdB 97 27 
+
+vdB 98, 26, 27, 28, 29 
+
+vdB 107, 56, 58 
+
+vdB 111, 54, 56 
+
+vdB 123, 65, 67 
+
+vdB 126, 62, 63, 64, 65 
+
+vydB 128, 62, 64 
+
+vdB 133, 62, 73 
+
+vdB 140, 62, 71, 73 
+
+vdB 143, 61, 71 
+
+vdB 145, 62, 73 
+
+vdB 152, 61, 71 
+
+vdBH 63, 50, 60 
+
+vdBH 65a, 48, 50, 59, 60 
+
+vdBH 81, 58, 69 
+
+Veil Nebula, 62, 64, 
+73, 75 
+
+Witch Head Nebula, 16 
+
+
+Dark Nebulae 7` 
+B5, 13, 15 
+B8/9/11/13, 2, 13 
+B12,2,12,13 
+B26-8, 12, 14 
+B29, 12, 14 
+B30-2/225, 14 
+B33, B 
+
+B34, 12, 14, 23 
+B35, 14 
+
+B36, 14 
+
+B40, 56 
+
+B41/43, 56 
+
+B46, 56 
+
+B48, 58 
+
+B50, 56, 58 
+
+B53, 56, 58 
+
+B57, 56 
+
+B58, 58, 69 
+
+
+RCW 58, 38, 40 
+RCW 102, 48, 58 
+RCW 103, 48, 58 
+RCW 104, 58 
+RCW 106, 58 
+RCW 126, 58, 67 
+Rosette Nebula, 25 
+Sh2-1, 56, 57, 59 
+Sh2-3, 58 
+Sh2-5, 58, 69 
+Sh2-9, 56, 58 
+Sh2-13, 56, 58, 67 
+Sh2-16, 56, 58, 67, 69 
+Sh2-35, 67 
+Sh2-46, 67 
+Sh2-53, 67 
+Sh2-55, 67 
+Sh2-64, 65, 67 
+Sh2-72, 65, 67 
+SHh2-82, 64 
+Sh2-84, 64 
+Sh2-88, 62, 64 
+Sh2-90, 62, 64 
+Sh2-101, 62 
+Sh2-104, 62, 73 
+Sh2-108, 62, 73 
+Sh2-112, 62, 73 
+SH2-115, 62, 73 
+SHh2-129; 61, 71, 73 
+Sh2-132, 71, 72, 3 
+Sh2-155, 71, 72 
+Sh2-157, 3, 71, 72 
+Sh2-188, 1, 2, 3, 72 
+Sh2-205, 2, 13 
+Sh2-223, 12 
+Sh2-224, 12, 23 
+Sh2-231, 12, 14, 23 
+Sh2-235, 12, 14, 23 
+Sh2-241, 12, 14, 23, 25 
+Sh2-247, 12, 14, 23, 25 
+Sh2-261, 14, 25 
+Sh2-282, 25, 27 
+Sh2-294, 27 
+Sh2-301, 27 
+Sh2-302, 27 
+Sh2-307, 27 
+Simeis 147 12, 14 
+Tarantula Nebula (30 
+Doradus), 20, 30, D 
+Trifid Nebula, 67, 69 
+vdB 1,1,3, 72 
+
+
+IC 1287, 67 
+
+IC 1311, 62,73 
+
+IC 1396, 62, 71, 73 
+
+IC 1470, 3, 71, 72 
+
+IC 1660, 10, 20, 80 
+
+IC 1795,12 
+
+IC 1805, 1, 2, 13 
+
+IC 1848, 1, 2, 11, 13 
+
+IC 1871, 1,2, 11, 13 
+
+IC 2087, 12, 15 
+
+IC 2118, 16 
+
+IC 2162, 14, 25 
+
+IC 2169, 14, 25 
+
+C2177 27 
+
+IC 2944/8, 38, 40, 49, 50 
+
+IC 2966, 38, 40, 50 
+
+IC 4592, 56 
+
+IC 4601, 56 
+
+IC 4603, 56, 58 
+
+IC 4604, 56 
+
+IC 4628, 58 
+
+IC 4684, 67, 69 
+
+IC 4685, 67, 69 
+
+IC 4701, 67 
+
+IC 4715, 67 
+
+IC 4812, 67, 69 
+
+IC 4954-5, 62, 64 
+
+IC 5068, 62, 73 
+
+IC 5070, 62, 73 
+
+IC 5076, 62, 73 
+
+IC 5146, 62, 73 
+
+Lagoon Nebula, 67, 69 
+
+LH 114, 20, 30, D 
+
+Lowers Nebula, 14, 25 
+
+Ml, 14 
+
+M1-92, 62, 64 
+
+M8, 67, 69 
+
+Ml16, 67 
+
+M17 67 
+
+M20, 67, 69 
+
+M42, 16, B 
+
+M43, 16, B 
+
+M78, 14, 16 
+
+Maia Nebula, A 
+
+Merope Nebula, A 
+
+North America Nebula, 
+62, 73 
+
+Omega Nebula, 67 
+
+Orion Nebula, 16, B 
+
+Pelican Nebula, 62, 73 
+
+RCW 50, 28, 39, 40, 49 
+
+
+Other 
+
+M24 (star cloud), 67 
+
+M40 (double star), 32, 
+41, 43 
+
+M73 (asterism), 66, 77 
+
+3C 273 (quasar), 45, 47 
+
+Center of Coma Galaxy 
+Cluster, 32, 43, 45 
+
+Galactic Center, 56, 58, 
+67, 69 
+
+North Ecliptic Pole, 
+51, 61 
+
+North Galactic Pole, 32, 
+43, 45 
+
+South Ecliptic Pole, 20, 
+30, D 
+
+South Galactic Pole, 7, 9 
+
+
+SKy & Telescope’s Pocket Sky Atlas 
+
+
+Blue Snowball, 3, 72 
+
+Box Nebula, 56 
+
+Dumbbell Nebula, 62, 
+64 
+
+Egg Nebula, 62, 73 
+
+Eskimo Nebula, 25 
+
+Ghost of Jupiter, 36, 37 
+
+Helix Nebula, 76, 77 
+
+IC289, 12,11,13 
+
+IC 351, 13, 5 
+
+IC 418, 16 
+
+IC 2149, 12, 23 
+
+IC 2448, 30, 40 
+
+IC 2501, 28, 39, 40 
+
+IC 3568, 11, 21, 31, 41, 
+51, 61, 71 
+
+IC 4191, 50 
+
+IC 4406, 48, 59 
+
+IC 4593, 55 
+
+IC 4634, 56 
+
+IC 4699, 58, 69 
+
+IC 4776, 67, 69 
+
+JC 4997, 64 
+
+IC 5148, 79 
+
+J900, 14, 25 
+
+Little Dumbbell, 2, 13 
+
+Little Gemi, 66 
+
+M27, 62, 64 
+
+M57, 63, 65 
+
+M76, 2, 13 
+
+M97, 32, 43 
+
+Medusa Nebula, 25 
+
+Owi Nebula, 32, 43 
+
+PK 1-6.2, 67, 69 
+
+PK 3-14.11, 67, 69 
+
+PK 38+12.1, 65 
+
+PK 51+9.1, 63, 65 
+
+PK 64+5.1, 62, 64 
+
+PK 72-171, 62, 64, 15 
+
+PK 80-6.1, 62, 73 
+
+PK 158+171, 12, 21, 23 
+
+PK 205+14.1, 25 
+
+PK 219+31.1, 24, 35 
+
+PK 264-8.1, 28, 39 
+
+PK 303+40.1, 47 
+
+PK 307-4.1, 50 
+
+PK 322-2.1, 48, 59, 60 
+
+PK 342-14.1, 58, 69 
+
+PK 352-7.1, 58, 69 
+
+Ring Nebula, 63, 65 
+
+Saturn Nebula, 77 
+
+
+Xxİİ 
+
+
+2371-2, 23, 5 
+
+2392, 5 
+
+2438, 26, 27 
+
+2440, 26, 27 
+
+2867, 28, 39, 40 
+
+3132, 39 
+
+3195, 10, 20, 30, 40, 
+50, 60 
+
+3211, 39, 40 
+
+3242, 36, 37 
+
+3699, 38, 40, 49 
+
+3918, 38, 40, 49 
+
+4361, 47 
+
+5189, 50 
+
+5307 48, 59 
+
+5882, 48, 59 
+
+6153, 58 
+
+6210, 52, 54 
+
+6302, 58 
+
+6309, 56 
+
+6326, 58, 69 
+
+6337, 58, 69 
+
+6369, 56, 58, 67 
+
+6445, 56, 67, 69 
+
+6537 67 
+
+6543, 51, 61 
+
+6567, 67 
+
+6572, 65 
+
+6629, 67, 69 
+
+6644, 67, 69 
+
+6741, 65, 67 
+
+6751, 65, 67 
+
+6781, 65 
+
+6790, 64, 65, 66 
+
+6803, 64 
+
+6804, 64 
+
+6818, 66 
+
+6826, 62, 73 
+
+6886, 62, 64 
+
+6891, 64 
+
+6905, 62, 64 
+
+7008, 62, 73 
+
+7009, 77 
+
+7027, 62, 73 
+
+7048, 62, 73 
+
+7293,7677 
+
+7662, 3, 72 
+
+Blinking Planetary, 
+62, 73 
+
+Blue Planetary, 38, 
+40, 49 
+
+
+Dark Doodad, 40, 50 
+
+Horsehead Nebula, B 
+
+LDN 134, 55, 57 
+
+LDN 219, 56, 67 
+
+LDN 443, 67 
+
+LDN 557 65, 67 
+
+LDN 564, 65, 67 
+
+LDN 567, 65, 67 
+
+LDN 581, 65, 67 
+
+LDN 582, 65, 67 
+
+LDN 617 65, 67 
+
+LDN 663, 64 
+
+LDN 673, 65 
+
+LDN 684, 64, 65 
+
+LDN 970, 62, 73 
+
+LDN 1151, 71,73 
+
+LDN 1164, 71, 73 
+
+LDN 1470, 13, 15 
+
+LDN 1622, 14, 16 
+
+LDN 1682, 56, 58 
+
+LDN 1710, 56, 58, 67 
+
+LDN 1773, 56, 58, 67 
+
+Northern Coalsack, 
+62, 73 
+
+Sa 156, 30, 40, 50, 
+60, 70 
+
+Sa 172, 48, 50, 59, 60 
+
+SL 4, 28, 39 
+
+SL 7 58, 59 
+
+SL 8, 58 
+
+SL 11, 59 
+
+SL 15, 58 
+
+SL 17 58 
+
+SL 18, 58 
+
+SL 24, 56, 58 
+
+SL 25, 58 
+
+SL 26, 58, 69 
+
+SL 28, 58, 69 
+
+SL 42, 67, 69 
+
+Pipe Nebula, 56, 58, 67 
+
+Snake Nebula, 56, 58, 67 
+
+Triple Cave, 64 
+
+
+Planetary Nebulae 
+[NGC] 40, 1,71 
+
+246, 7 
+
+1360, 17, 19 
+
+1501, 2, 11, 13 
+
+1514, 13, 15 
+
+1535, 17 
+
+2022, 14 
+
+
+Objects in the Caldwell Catalog 
+
+
+C (Caldwell) numbers alone. While C 
+numbers are not used in this atlas, these 
+objects can be found on the charts by 
+means of their corresponding NGC, IC, 
+or other designation listed below. 
+
+Bold type is used to indicate any 
+chart that shows the object well (that is, 
+
+
+C84 (5286), 48, 59 
+
+C85 (IC 2391), 28, 39 
+
+C86 (6397), 58, 69 
+
+C87 (1261), 8, 19, 20 
+
+C88 (5823), 48, 59, 60 
+
+C89 (6087), 48, 58, 60 
+
+C90 (2867), 28, 39, 0 
+
+C91 (3532), 38, 40, 49 
+
+C92, Carinae Nebula 
+(3372), 38, 40, 49 
+
+C93 (6752), 69, 70 
+
+C94, Jewel Box (4755), 
+38, 49, 50 
+
+C95 (6025), 48, 58, 
+59, 60 
+
+C96 (2516), 28, 30, 39 
+
+C97 (3766), 38, 40, 49 
+
+C98 (4609, in Coalsack), 
+38, 49, 50 
+
+C99, Coalsack, 38, 49, 50 
+
+C100 (IC 2944), 38, 40, 
+49, 50 
+
+C101 (6744), 70 
+
+C102, Southern Pleiades 
+(IC 2602), 38, 40 
+
+C103, Tarantula Nebula 
+(30 Doradus, 2070), 
+20, 30, D 
+
+C104 (362), 10, 20, 80 
+
+C105 (4833), 40, 50 
+
+C106, 47 Tucanae (104), 
+10, 80 
+
+C107 (6101), 50, 60, 70 
+
+C108 (4372), 40, 50 
+
+C109 (3195), 10, 20, 30, 
+40, 50, 60 
+
+
+not too near an edge). 
+
+
+(6822), 66 
+
+C58 (2360), 27 
+
+C59, Ghost of Jupiter 
+(3242), 36, 37 
+
+C60, northern galaxy 
+(4038) of Antennae, 
+36, 47 
+
+C61, southern galaxy 
+(4039) of Antennae, 
+36, 47 
+
+C62 (247), 7 
+
+C63, Helix Nebula 
+(7293); 16,7 
+
+C64 (2362), 27, 29 
+
+C65 (253), 7,9 
+
+C66 (5694), 46, 48, 
+57, 59 
+
+C67 (1097), 6, 8, 17, 19 
+
+C68 (6729), 67, 69 
+
+C69, Bug Nebula 
+(6302), 58 
+
+C70 (300), 9 
+
+C71 (2477), 28 
+
+C72 (55), 9, 78 
+
+C73 (1851), 18 
+
+C74 (3132), 39 
+
+C75 (6124), 58 
+
+C76 (6231), 58 
+
+C77 Centaurus A 
+(5128), 48, 49 
+
+C78 (6541), 58, 69 
+
+C79 (3201), 39 
+
+C80, mw Centauri (5139), 
+48, 49, 59 
+
+C81 (6352), 58, 69 
+
+C82 (6193), 58 
+
+C83 (4945), 38, 49 
+
+
+XXİii 
+
+
+Patrick Moore, Britain’s renowned 
+popularizer of astronomy, compiled the 
+Caldwell Catalog of 109 deep-sky objects 
+in 1995. Some are just as spectacular as 
+the best Messier objects; others are astro- 
+
+
+physically intriguing. 
+
+
+The Go To mounts of many telescopes 
+allow objects to be located using their 
+
+
+C30 (7331D, 72, 74,15 
+
+C31 (IC 405), 12, 14 
+
+C32 4631), 32, 43, 45 
+
+C33, eastern Veil 
+Nebula (6992/5), 62, 
+64, 73, 75 
+
+C34, western Veil 
+Nebula (6960), 62, 
+64, 73, 5 
+
+C35 (4889), 32, 43, 45 
+
+C36 (4559), 32, 43, 45 
+
+C37 (6885), 62, 64 
+
+C38 (4565), 32, 43, 45 
+
+C39, Eskimo Nebula 
+(2392), 25 
+
+C40 (3626), 34 
+
+C41, Hyades, 15 
+
+C42 (7006), 64, 75 
+
+C43 (7814), 5, 74 
+
+C44 (7479), 74 
+
+C45 (5248), 44 
+
+C46, Hubble's Variable 
+Nebula (2261), 25 
+
+C47 (6934), 64 
+
+C48 (2775), 24, 35 
+
+C49, Rosette Nebula 
+(2237-8/46), 25 
+
+C50 (2244, in Rosette), 
+25 
+
+C51 (IC 1613), 5,7 
+
+C52 (4697), 45, 47 
+
+C53 (3115), 37 
+
+C54 (2506), 26 
+
+C55, Saturn Nebula 
+(7009), 77 
+
+C56 (246), 7 
+
+C57 Barnard’s Galaxy 
+
+
+C1 (188), 1, 11, 21, 31, 
+41, 51, 61, 71 
+
+C2 (40), 1, 71 
+
+C3 (4236), 31, 41 
+
+C4 (7023), 61, 71 
+
+C5 (IC 342), 1, 11 
+
+C6 (6543), 51, 61 
+
+C7 (2403), 21 
+
+C8 (559), 1, 2, 3 
+
+C9, Cave Nebula (Sh2- 
+159) ZE, 72 
+
+C10 (663), 1, 2 
+
+C11, Bubble Nebula 
+(7635), 3, 71, 72 
+
+C12 (6946), 61, 62, 73 
+
+C13 (457), 1, 3, 72 
+
+C14, Double Cluster 
+(869/884), 1, 2, 13 
+
+C15, Blinking Planetary 
+(6826), 62, 73 
+
+C16 (7243), 62, 73 
+
+CIZ (L247). 3; 72 
+
+C18 (185), 3, 72 
+
+C19, Cocoon Nebula (IC 
+5146), 62, 73 
+
+C20, North America 
+Nebula (7000), 62, 73 
+
+C21 (4449), 32, 43 
+
+C22 )7662(), 3, 72 
+
+C23 (891), 2, 13 
+
+C24 (1275), 2, 13 
+
+C25 (2419), 23 
+
+C26 (4244), 32, 43 
+
+C27 Crescent Nebula 
+(6888), 62, 73 
+
+C٥28 )752(), 2 
+
+C29 (5005), 32, 43 
+
+
+Objects in the Messier Catalog 
+
+
+tion. Listed below, in parentheses, is the 
+corresponding NGC or IC designation for 
+
+
+most of these objects. 
+
+
+Bold type is used to indicate any chart 
+that shows the object well (not too near 
+
+
+M82 (3034), 21, 31 
+M83 (5236), 46, 47, 48 
+M84 (4374), 45, C 
+M85 (4382), 45, C 
+M86 (4406), 45, C 
+M87 (4486), 45, C 
+M88 (4501), 45, C 
+M89 (4552), 45, C 
+M90 (4569), 45, C 
+M91 (4548), 45, C 
+M92 (6341), 52, 63 
+M93 (2447), 26, 28 
+M94 (4736), 32, 43 
+M95 (3351), 34 
+M96 (3368), 34 
+M97, Owl Nebula 
+(3587), 32, 43 
+M98 (4192), 34, 45, C 
+M99 (4254), 45, C 
+M100 (4321), 45, C 
+M101 (5457), 32, 42, 53 
+M103 (581), 1, 2, 3, 72 
+M104, Sombrero Galaxy 
+(4594), 47 
+M105 (3379), 34 
+M106 (4258), 32, 43 
+M107 (6171), 56 
+M108 (3556), 31, 32, 
+33, 43 
+M109 (3992), 32, 43 
+M110 (205), 3, 72 
+
+
+an edge). 
+
+
+M53 (5024), 45 
+M54 (6715), 67, 69 
+M55 (6809), 66, 68 
+M56 (6779), 63, 65 
+MSZ Ring Nebula 
+(6720), 63, 65 
+M58 (4579), 45, C 
+M59 (4621), 45, C 
+M60 (4649), 45, C 
+M61 (4303), 45, 47 
+M62 (6266), 56, 58 
+M63, Sunflower Galaxy 
+(5055), 32, 43 
+M64, Black-Eye Galaxy 
+(4826), 45 
+M65 (3623), 34 
+M66 (3627), 34 
+M67 (2682), 24, 35 
+M68 (4590), 47, 49 
+M69 (6637), 67, 69 
+M70 (6681), 67, 69 
+M71 (6838), 64 
+M72 (6981), 66, 77 
+M73 (clump of four 
+stars), 66, 77 
+M74 (628), 4, 5 
+M75 (6864), 66 
+M76, Little Dumbbell 
+(650-1), 2, 13 
+M77 (1068), 4, 6 
+M78 (2068), 14, 16 
+M79 (1904), 16, 18 
+M80 (6093), 56 
+M81 (3031), 21, 31 
+
+
+Many of the best deep-sky showpieces 
+were first tabulated by French comet 
+hunter Charles Messier (1730-1817) or his 
+collaborator, Pierre Méchain (1744-1805). 
+In this atlas the Messier (M) number 
+takes precedence over any other designa- 
+
+
+M27, Dumbbell Nebula 
+(6853), 62, 64 
+
+M28 (6626), 67, 69 
+
+M29 (6913), 62, 73 
+
+M30 (7099), 77 
+
+M31, Andromeda 
+Galaxy (224), 3, 72 
+
+M32 (221), 3, 72 
+
+M33 (598), 2, 3, 4, 5 
+
+M34 (1039), 2, 13 
+
+M35 (2168), 12, 14, 
+23, 25 
+
+M36 (1960), 12, 14 
+
+M37 (2099), 12, 14, 
+23,25 
+
+M38 (1912), 12, 14 
+
+M39 (7092), 62, 73 
+
+M40 (a double star), 32, 
+41, 43 
+
+M41 (2287), 27 
+
+M42, Orion Nebula 
+(1976), 16, B 
+
+M43 (1982), 16, B 
+
+M44, Beehive Cluster 
+(2632), 24, 5 
+
+M45, Pleiades, 13, 15, A 
+
+M46 (2437), 26, 27 
+
+M47 (2422), 26, 27 
+
+M48 (2548), 26 
+
+M49 (4472), 45, C 
+
+M50 (2323), 27 
+
+M51, Whirlpool Galaxy 
+(5194-5), 32, 43 
+
+M52 (7654), 3, 71, 72 
+
+
+XXIV 
+
+
+M1, Crab Nebula (1952), 
+14 
+
+M2 (7089), 75, 77 
+
+M3 (5272), 43, 44 
+
+M4 (6121), 56, 58 
+
+M5 (5904), 55, 57 
+
+M6, Butterfly Cluster 
+(6405), 56, 58, 67, 69 
+
+M7 (6475), 58, 67, 69 
+
+M8, Lagoon Nebula 
+(6523), 67, 69 
+
+M9 (6333), 56 
+
+M10 (6254), 54, 56 
+
+Mill, Wild Duck Cluster 
+(6705), 65, 67 
+
+M12 (6218), 54, 56 
+
+M13, Hercules Cluster 
+(6205), 52 
+
+M14 (6402), 54, 56, 67 
+
+M15 (7078), 75 
+
+M16, Eagle Nebula 
+(6611), 67 
+
+M17 Omega Nebula 
+(6618), 67 
+
+M18 (6613), 67 
+
+M19 (6273), 56, 58 
+
+M20, Trifid Nebula 
+(6514), 67, 69 
+
+M21 (6531), 67, 69 
+
+M22 (6656), 67, 69 
+
+M23 (6494), 67 
+
+M24 (star cloud), 67 
+
+M25 (IC 4725), 67 
+
+M26 (6694), 67 
+
+
+(G¬—v sey) 22s) 
+
+
+0 4 O8 3ıey2 dn-as0|5 
+
+
+342 
+: uaam3aq de|ı2۸0 
+\ ajqezıs e sı alay] 
+
+aus ‘y6noı axe‏ ذ 
+
+
+sUO!2201 `Se|3E 
+
+ay3 ur sıaqunu 
+
+69 89 6/ <*B/| ep o ep 
+
+sıaquınu an 
+2 ٤ q E 
+NIYVLILIDYS 3neyjeuoy 
+
+ور 
+
+“2 
+
+
+~~ f || N2 
+9% L9 LL 9L 
+2y 
+rib ود‎ 
+2 I EE ا‎ 
+x xT 1o0nb3 a 2 <i 
+٠ i AY کک‎ 
+S|S9° P9 SL E 
+0 e: 23d 
+. WAT ف‎ 
+S3I1N23H | lee f? snNDA2» 
+ر‎ 0 
+
+
+ر 
+
+
+xX £ en3 33 
+
+
+. VN2 
+
+
+ن 
+
+
+i 
+SINYD 
+
+
+yrs 9T 4: 1: ZÞ 
+
+
+SAINYOIII, 2 
+
+
+.SnYnv1 
+
+
+7 
+
+
+Astronomy / Star Guides 
+
+
+Perfect for experienced stargazers and beginners 
+alike, Sky & Telescope’s Pocket Sky Atlas will 
+have you exploring the heavens in no time! 
+
+
+mu MR 
+
+
+7 
+1 
+
+
+Sky Publishing’s celestial atlases are the standard by which all other star 
+atlases have been judged for a half century. Now we've raised the bar with our 
+new Pocket Sky Atlas. There has never been such a wonderfully detailed atlas 
+so handy to take on trips and use at the telescope, thanks to its compact size, 
+convenient spiral-bound design, and easy-to-read labels. The charts show both 
+constellation boundaries and stick figures to help you find your way. 
+
+
+۳ 
+ا 
+ا 
+س 
+2 
+
+
+Features of this 80-chart atlas: 
+
+
+« More than 30,000 stars 
+individually sized according 
+to their relative brightness 
+
+
+SE[V AS 722904 s,9do2s27aL 9» YS 
+
+
+» 1,500 deep-sky objects color- 
+coded by type, including 675 
+galaxies oriented as they are 
+
+
+u wl WÊ wı î 
+
+
+1 
+2 
+۳ 
+BI 
+ا‎ 
+۳ 
+E 
+٤ 
+
+
+oO 
+
+I TF OAS in the sk 7 
+. F SMA. 4 
+: yS « Labels legible even in dim light 0 
+e Fits in a glove compartment, ë 
+
+so you need never leave home < 
+
+without it 
+
+n 
+انسر‎ 
+
+- 
+
+- 
+
+3 2 
+
+م 
+
+مجسني 
+
+US $19.95 / Canada $29.95 1 
+ISON 1-99120299-231 
+Roger Sinnott is a senior editor of Sky & 51995 » 
+
+Telescope magazine. He coauthored the ب‎ 
+
+two-volume Sky Catalogue 2000.0. 1n 1997, BS 
+
+he collaborated with Michael Perryman ک‎ 
+
+ت of the European Space Agency on the‏ ك 
+
+S| Millennium Star Atlas, the most detailed 2 
+
+S| all-sky atlas ever printed. Minor planet - SEN FENSEEENN 5 
+
+Î 3706 Sinnott is named in Roger's honor. 2 
+
+n‏ ل 
+
+° 
+
+3 
+
+
+Front-cover art Cover design by 
+from The Star Atlas, Gregg Dinderman 
+J. Hevelius (1690) 
+
+
